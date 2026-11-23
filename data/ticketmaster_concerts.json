@@ -1,763 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-11-21T14:15:21.529308Z",
-  "total_concerts": 376,
+  "scraped_at": "2026-11-23T17:27:33.309853Z",
+  "total_concerts": 356,
   "concerts": [
-    {
-      "date": "2026-11-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Absolutely",
-        "Anna Luna",
-        "Chezile",
-        "CHVRCHES",
-        "CMAT",
-        "Daniel Caesar",
-        "Durand Jones & The Indications",
-        "Fcukers",
-        "Friko",
-        "Gorillaz",
-        "Grace Ives",
-        "Hot Milk",
-        "James Blake",
-        "JMSN",
-        "Mumford & Sons",
-        "Olive Jones",
-        "RIP Magic",
-        "SOFIA ISELLA",
-        "The Kooks",
-        "Thee Sinseers",
-        "Violet Grohl",
-        "Yung Lean",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Darianna Everett",
-        "MS*Gloom",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Absolutely, Anna Luna, Chezile, CHVRCHES, CMAT, Daniel Caesar, Durand Jones & The Indications, Fcukers, Friko, Gorillaz, Grace Ives, Hot Milk, James Blake, JMSN, Mumford & Sons, Olive Jones, RIP Magic, SOFIA ISELLA, The Kooks, Thee Sinseers, Violet Grohl, Yung Lean, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Darianna Everett, MS*Gloom, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/abono-general-3-dias-corona-capital-mexico-20-11-2026/event/14006499D700B533",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-3-dias-corona-capital-mexico-20-11-2026/event/14006499D700B533",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Absolutely",
-        "Anna Luna",
-        "Chezile",
-        "CHVRCHES",
-        "CMAT",
-        "Daniel Caesar",
-        "Durand Jones & The Indications",
-        "Fcukers",
-        "Friko",
-        "Gorillaz",
-        "Grace Ives",
-        "Hot Milk",
-        "James Blake",
-        "JMSN",
-        "Mumford & Sons",
-        "Olive Jones",
-        "RIP Magic",
-        "SOFIA ISELLA",
-        "The Kooks",
-        "Thee Sinseers",
-        "Violet Grohl",
-        "Yung Lean",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Darianna Everett",
-        "MS*Gloom",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Absolutely, Anna Luna, Chezile, CHVRCHES, CMAT, Daniel Caesar, Durand Jones & The Indications, Fcukers, Friko, Gorillaz, Grace Ives, Hot Milk, James Blake, JMSN, Mumford & Sons, Olive Jones, RIP Magic, SOFIA ISELLA, The Kooks, Thee Sinseers, Violet Grohl, Yung Lean, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Darianna Everett, MS*Gloom, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/abono-comfort-pass-banamex-corona-capital-mexico-20-11-2026/event/14006499D8B1B7DC",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-comfort-pass-banamex-corona-capital-mexico-20-11-2026/event/14006499D8B1B7DC",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Absolutely",
-        "Anna Luna",
-        "Chezile",
-        "CHVRCHES",
-        "CMAT",
-        "Daniel Caesar",
-        "Durand Jones & The Indications",
-        "Fcukers",
-        "Friko",
-        "Gorillaz",
-        "Grace Ives",
-        "Hot Milk",
-        "James Blake",
-        "JMSN",
-        "Mumford & Sons",
-        "Olive Jones",
-        "RIP Magic",
-        "SOFIA ISELLA",
-        "The Kooks",
-        "Thee Sinseers",
-        "Violet Grohl",
-        "Yung Lean",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Darianna Everett",
-        "MS*Gloom",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Absolutely, Anna Luna, Chezile, CHVRCHES, CMAT, Daniel Caesar, Durand Jones & The Indications, Fcukers, Friko, Gorillaz, Grace Ives, Hot Milk, James Blake, JMSN, Mumford & Sons, Olive Jones, RIP Magic, SOFIA ISELLA, The Kooks, Thee Sinseers, Violet Grohl, Yung Lean, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Darianna Everett, MS*Gloom, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/abono-banamex-plus-corona-capital-2026-mexico-20-11-2026/event/14006499E967D4F2",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-banamex-plus-corona-capital-2026-mexico-20-11-2026/event/14006499E967D4F2",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Time Warp"
-      ],
-      "artist_display": "Time Warp",
-      "url": "https://www.ticketmaster.com.mx/abono-general-time-warp-mexico-20-11-2026/event/14006497EE433B9B",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-time-warp-mexico-20-11-2026/event/14006497EE433B9B",
-      "venue": "Expo Santa Fe",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Time Warp"
-      ],
-      "artist_display": "Time Warp",
-      "url": "https://www.ticketmaster.com.mx/abono-banamex-stage-vip-time-warp-mexico-20-11-2026/event/14006498D856EE30",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-banamex-stage-vip-time-warp-mexico-20-11-2026/event/14006498D856EE30",
-      "venue": "Expo Santa Fe",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "MS*Gloom"
-      ],
-      "artist_display": "Corona Capital, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, MS*Gloom",
-      "url": "https://www.ticketmaster.com.mx/individual-general-corona-capital-2026-mexico-21-11-2026/event/14006499FB2DF28E",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-corona-capital-2026-mexico-21-11-2026/event/14006499FB2DF28E",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "MS*Gloom"
-      ],
-      "artist_display": "Corona Capital, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, MS*Gloom",
-      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-corona-capital-mexico-21-11-2026/event/14006499FC7EF53A",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-corona-capital-mexico-21-11-2026/event/14006499FC7EF53A",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Baby Queen",
-        "Balu Brigada",
-        "Børns",
-        "Dope Lemon",
-        "Jordana",
-        "Maisie Peters",
-        "Militarie Gun",
-        "Mother Mother",
-        "New Constellations",
-        "Peaches",
-        "Pierce The Veil",
-        "Princess Chelsea",
-        "Quarters",
-        "Rikas",
-        "Sawyer Hill",
-        "Strawberry Guy",
-        "The Hellp",
-        "The Offspring",
-        "Twenty One Pilots",
-        "Underworld",
-        "We Are Scientists",
-        "Σtella",
-        "MS*Gloom"
-      ],
-      "artist_display": "Corona Capital, Baby Queen, Balu Brigada, Børns, Dope Lemon, Jordana, Maisie Peters, Militarie Gun, Mother Mother, New Constellations, Peaches, Pierce The Veil, Princess Chelsea, Quarters, Rikas, Sawyer Hill, Strawberry Guy, The Hellp, The Offspring, Twenty One Pilots, Underworld, We Are Scientists, Σtella, MS*Gloom",
-      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-corona-capital-2026-mexico-21-11-2026/event/14006499F53FE84A",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-corona-capital-2026-mexico-21-11-2026/event/14006499F53FE84A",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Time Warp"
-      ],
-      "artist_display": "Time Warp",
-      "url": "https://www.ticketmaster.com.mx/individual-banamex-stage-vip-time-warp-mexico-21-11-2026/event/14006498D7BFED38",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-stage-vip-time-warp-mexico-21-11-2026/event/14006498D7BFED38",
-      "venue": "Expo Santa Fe",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Time Warp"
-      ],
-      "artist_display": "Time Warp",
-      "url": "https://www.ticketmaster.com.mx/individual-general-time-warp-mexico-21-11-2026/event/14006498DA90F29C",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-time-warp-mexico-21-11-2026/event/14006498DA90F29C",
-      "venue": "Expo Santa Fe",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-21-11-2026/event/3D006562F2FE87C1",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-21-11-2026/event/3D006562F2FE87C1",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Sala Principal Bellas Artes"
-      ],
-      "artist_display": "Sala Principal Bellas Artes",
-      "url": "https://www.ticketmaster.com.mx/48-fimnme-cnmo-tambuco-concierto-de-mexico-cdmx-21-11-2026/event/3D00652AA2454265",
-      "ticket_url": "https://www.ticketmaster.com.mx/48-fimnme-cnmo-tambuco-concierto-de-mexico-cdmx-21-11-2026/event/3D00652AA2454265",
-      "venue": "Palacio de Bellas Artes",
-      "location": "México CDMX, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "La marimba teje un puente entre México y Japón"
-      ],
-      "artist_display": "La marimba teje un puente entre México y Japón",
-      "url": "https://www.ticketmaster.com.mx/la-marimba-teje-un-puente-entre-mexico-21-11-2026/event/3D0064FDFA588641",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-marimba-teje-un-puente-entre-mexico-21-11-2026/event/3D0064FDFA588641",
-      "venue": "TEATRO SERGIO MAGAÑA",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "World"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Ciclo NY Jazz All Stars"
-      ],
-      "artist_display": "Ciclo NY Jazz All Stars",
-      "url": "https://www.ticketmaster.com.mx/abono-ciclo-de-jazz-mexico-21-11-2026/event/3D0064A8C13C7BF8",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-ciclo-de-jazz-mexico-21-11-2026/event/3D0064A8C13C7BF8",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Jazz"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Christian Sands",
-        "Ciclo NY Jazz All Stars"
-      ],
-      "artist_display": "Christian Sands, Ciclo NY Jazz All Stars",
-      "url": "https://www.ticketmaster.com.mx/christian-sands-quartet-mexico-21-11-2026/event/3D00642992AA291E",
-      "ticket_url": "https://www.ticketmaster.com.mx/christian-sands-quartet-mexico-21-11-2026/event/3D00642992AA291E",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Jazz"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Benny"
-      ],
-      "artist_display": "Benny",
-      "url": "https://www.ticketmaster.com.mx/benny-mexico-21-11-2026/event/140064F28F5641F8",
-      "ticket_url": "https://www.ticketmaster.com.mx/benny-mexico-21-11-2026/event/140064F28F5641F8",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Cuarteto de Nos"
-      ],
-      "artist_display": "Cuarteto de Nos",
-      "url": "https://www.ticketmaster.com.mx/cuarteto-de-nos-ciudad-de-mexico-21-11-2026/event/140064FCADEF9CF1",
-      "ticket_url": "https://www.ticketmaster.com.mx/cuarteto-de-nos-ciudad-de-mexico-21-11-2026/event/140064FCADEF9CF1",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Angeles Azules"
-      ],
-      "artist_display": "Los Angeles Azules",
-      "url": "https://www.ticketmaster.com.mx/los-angeles-azules-ciudad-de-mexico-21-11-2026/event/3D0064F28F9D2986",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-angeles-azules-ciudad-de-mexico-21-11-2026/event/3D0064F28F9D2986",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Javier Corcobado"
-      ],
-      "artist_display": "Javier Corcobado",
-      "url": "https://www.ticketmaster.com.mx/javier-corcobado-40-aniversario-lado-b-ciudad-de-mexico-21-11-2026/event/3D00653EBCFA6E60",
-      "ticket_url": "https://www.ticketmaster.com.mx/javier-corcobado-40-aniversario-lado-b-ciudad-de-mexico-21-11-2026/event/3D00653EBCFA6E60",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-21-11-2026/event/3D006562F30587CA",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-21-11-2026/event/3D006562F30587CA",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Malcriada"
-      ],
-      "artist_display": "Malcriada",
-      "url": "https://www.ticketmaster.com.mx/malcriada-mexico-21-11-2026/event/14006488A27778BB",
-      "ticket_url": "https://www.ticketmaster.com.mx/malcriada-mexico-21-11-2026/event/14006488A27778BB",
-      "venue": "Pabellón del Palacio de los Deportes",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Punk"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Playa Limbo"
-      ],
-      "artist_display": "Playa Limbo",
-      "url": "https://www.ticketmaster.com.mx/playa-limbo-en-el-cantoral-donde-mexico-21-11-2026/event/3D0064B9AAD84EF2",
-      "ticket_url": "https://www.ticketmaster.com.mx/playa-limbo-en-el-cantoral-donde-mexico-21-11-2026/event/3D0064B9AAD84EF2",
-      "venue": "El Cantoral ",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Kalimba"
-      ],
-      "artist_display": "Kalimba",
-      "url": "https://www.ticketmaster.com.mx/kalimba-christmas-soul-mexico-21-11-2026/event/3D0064E7E8084DD1",
-      "ticket_url": "https://www.ticketmaster.com.mx/kalimba-christmas-soul-mexico-21-11-2026/event/3D0064E7E8084DD1",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/individual-general-corona-capital-2026-mexico-22-11-2026/event/14006499FB2EF290",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-corona-capital-2026-mexico-22-11-2026/event/14006499FB2EF290",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-corona-capital-mexico-22-11-2026/event/14006499FC7FF53C",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-corona-capital-mexico-22-11-2026/event/14006499FC7FF53C",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "Corona Capital",
-        "Angine de Poitrine",
-        "Bad Suns",
-        "BUNT.",
-        "Ela Minus",
-        "Freak Slug",
-        "Good Kid",
-        "Johnny Marr",
-        "Lil Yachty",
-        "Lola Young",
-        "Loyle Carner",
-        "Manic Street Preachers",
-        "Moyka",
-        "Ninajirachi",
-        "PURITY RING",
-        "Ratboys",
-        "Rev Run",
-        "Roar",
-        "Santigold",
-        "The Black Crowes",
-        "The Strokes",
-        "The xx",
-        "Tipling Rock",
-        "Tricky",
-        "Céline Dessberg"
-      ],
-      "artist_display": "Corona Capital, Angine de Poitrine, Bad Suns, BUNT., Ela Minus, Freak Slug, Good Kid, Johnny Marr, Lil Yachty, Lola Young, Loyle Carner, Manic Street Preachers, Moyka, Ninajirachi, PURITY RING, Ratboys, Rev Run, Roar, Santigold, The Black Crowes, The Strokes, The xx, Tipling Rock, Tricky, Céline Dessberg",
-      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-corona-capital-2026-mexico-22-11-2026/event/14006499F53FE84C",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-corona-capital-2026-mexico-22-11-2026/event/14006499F53FE84C",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "Piaf Symphonique"
-      ],
-      "artist_display": "Piaf Symphonique",
-      "url": "https://www.ticketmaster.com.mx/piaf-sinfonico-mexico-22-11-2026/event/3D0064C584B428C2",
-      "ticket_url": "https://www.ticketmaster.com.mx/piaf-sinfonico-mexico-22-11-2026/event/3D0064C584B428C2",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Chanson Francaise"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "LP"
-      ],
-      "artist_display": "LP",
-      "url": "https://www.ticketmaster.com.mx/lp-ciudad-de-mexico-22-11-2026/event/3D0064AFB130A07E",
-      "ticket_url": "https://www.ticketmaster.com.mx/lp-ciudad-de-mexico-22-11-2026/event/3D0064AFB130A07E",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "source": "ticketmaster",
-      "artists": [
-        "Grupo G"
-      ],
-      "artist_display": "Grupo G",
-      "url": "https://www.ticketmaster.com.mx/grupo-g-permanencia-tour-mexico-22-11-2026/event/3D00650DE7AC94F0",
-      "ticket_url": "https://www.ticketmaster.com.mx/grupo-g-permanencia-tour-mexico-22-11-2026/event/3D00650DE7AC94F0",
-      "venue": "El Cantoral ",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-11-23",
       "source": "ticketmaster",
@@ -2286,11 +1532,9 @@
       "date": "2026-12-05",
       "source": "ticketmaster",
       "artists": [
-        "I Love Dance",
-        "Alicia Villarreal",
-        "Lucero"
+        "I Love Dance"
       ],
-      "artist_display": "I Love Dance, Alicia Villarreal, Lucero",
+      "artist_display": "I Love Dance",
       "url": "https://www.ticketmaster.com.mx/i-love-dance-cdmx-palcos-ciudad-de-mexico-05-12-2026/event/3D00655F80FE29E5",
       "ticket_url": "https://www.ticketmaster.com.mx/i-love-dance-cdmx-palcos-ciudad-de-mexico-05-12-2026/event/3D00655F80FE29E5",
       "venue": "Estadio Alfredo Harp Helú",
@@ -2300,11 +1544,9 @@
       "date": "2026-12-05",
       "source": "ticketmaster",
       "artists": [
-        "I Love Dance",
-        "Alicia Villarreal",
-        "Lucero"
+        "I Love Dance"
       ],
-      "artist_display": "I Love Dance, Alicia Villarreal, Lucero",
+      "artist_display": "I Love Dance",
       "url": "https://www.ticketmaster.com.mx/i-love-dance-cdmx-ciudad-de-mexico-05-12-2026/event/3D0065128FE12400",
       "ticket_url": "https://www.ticketmaster.com.mx/i-love-dance-cdmx-ciudad-de-mexico-05-12-2026/event/3D0065128FE12400",
       "venue": "Estadio Alfredo Harp Helú",
@@ -4532,6 +3774,42 @@
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-19-02-2027/event/1400657381253085",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-19-02-2027/event/1400657381253085",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-19",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-19-02-2027/event/1400657381E03242",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-19-02-2027/event/1400657381E03242",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-19",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-19-02-2027/event/14006573B37DDB79",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-19-02-2027/event/14006573B37DDB79",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-19",
+      "source": "ticketmaster",
+      "artists": [
         "Daniela Spalla"
       ],
       "artist_display": "Daniela Spalla",
@@ -4590,6 +3868,42 @@
         "Dance/Electronic",
         "Amapiano"
       ]
+    },
+    {
+      "date": "2027-02-20",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-20-02-2027/event/14006573827E3383",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-20-02-2027/event/14006573827E3383",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-20",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-20-02-2027/event/1400657383B13675",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-20-02-2027/event/1400657383B13675",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-20",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-20-02-2027/event/14006573B4DDDFAF",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-20-02-2027/event/14006573B4DDDFAF",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
     },
     {
       "date": "2027-02-20",
@@ -4666,6 +3980,42 @@
       "tags": [
         "Latin"
       ]
+    },
+    {
+      "date": "2027-02-21",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-21-02-2027/event/14006573827E3385",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-21-02-2027/event/14006573827E3385",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-21",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-21-02-2027/event/1400657383B3367B",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-21-02-2027/event/1400657383B3367B",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-02-21",
+      "source": "ticketmaster",
+      "artists": [
+        "EDC Mexico"
+      ],
+      "artist_display": "EDC Mexico",
+      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-21-02-2027/event/14006573B4DEDFB3",
+      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-21-02-2027/event/14006573B4DEDFB3",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
     },
     {
       "date": "2027-02-21",
