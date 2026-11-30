@@ -1,1225 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-11-23T17:27:33.309853Z",
-  "total_concerts": 356,
+  "scraped_at": "2026-11-30T18:25:41.882360Z",
+  "total_concerts": 323,
   "concerts": [
-    {
-      "date": "2026-11-23",
-      "source": "ticketmaster",
-      "artists": [
-        "Soda Stereo"
-      ],
-      "artist_display": "Soda Stereo",
-      "url": "https://www.ticketmaster.com.mx/soda-stereo-ciudad-de-mexico-23-11-2026/event/140064BCB657E671",
-      "ticket_url": "https://www.ticketmaster.com.mx/soda-stereo-ciudad-de-mexico-23-11-2026/event/140064BCB657E671",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "source": "ticketmaster",
-      "artists": [
-        "Love of Lesbian"
-      ],
-      "artist_display": "Love of Lesbian",
-      "url": "https://www.ticketmaster.com.mx/love-of-lesbian-mexico-24-11-2026/event/14006505C153BCC6",
-      "ticket_url": "https://www.ticketmaster.com.mx/love-of-lesbian-mexico-24-11-2026/event/14006505C153BCC6",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "source": "ticketmaster",
-      "artists": [
-        "Babasonicos"
-      ],
-      "artist_display": "Babasonicos",
-      "url": "https://www.ticketmaster.com.mx/babasonicos-ciudad-de-mexico-25-11-2026/event/14006497BA56AD8F",
-      "ticket_url": "https://www.ticketmaster.com.mx/babasonicos-ciudad-de-mexico-25-11-2026/event/14006497BA56AD8F",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "source": "ticketmaster",
-      "artists": [
-        "Love of Lesbian"
-      ],
-      "artist_display": "Love of Lesbian",
-      "url": "https://www.ticketmaster.com.mx/love-of-lesbian-ciudad-de-mexico-25-11-2026/event/3D006473F1D8966D",
-      "ticket_url": "https://www.ticketmaster.com.mx/love-of-lesbian-ciudad-de-mexico-25-11-2026/event/3D006473F1D8966D",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "source": "ticketmaster",
-      "artists": [
-        "Giant Rooks"
-      ],
-      "artist_display": "Giant Rooks",
-      "url": "https://www.ticketmaster.com.mx/giant-rooks-mexico-25-11-2026/event/140064A395A941C3",
-      "ticket_url": "https://www.ticketmaster.com.mx/giant-rooks-mexico-25-11-2026/event/140064A395A941C3",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Hayley Williams",
-        "Annie DiRusso"
-      ],
-      "artist_display": "Hayley Williams, Annie DiRusso",
-      "url": "https://www.ticketmaster.com.mx/the-hayley-williams-show-numerado-ciudad-de-mexico-26-11-2026/event/3D0064A6A4695E8E",
-      "ticket_url": "https://www.ticketmaster.com.mx/the-hayley-williams-show-numerado-ciudad-de-mexico-26-11-2026/event/3D0064A6A4695E8E",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Hayley Williams",
-        "Annie DiRusso"
-      ],
-      "artist_display": "Hayley Williams, Annie DiRusso",
-      "url": "https://www.ticketmaster.com.mx/the-hayley-williams-show-general-de-ciudad-de-mexico-26-11-2026/event/3D0064A6A8196315",
-      "ticket_url": "https://www.ticketmaster.com.mx/the-hayley-williams-show-general-de-ciudad-de-mexico-26-11-2026/event/3D0064A6A8196315",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Tributo Sinfonico Tim Burton"
-      ],
-      "artist_display": "Tributo Sinfonico Tim Burton",
-      "url": "https://www.ticketmaster.com.mx/tributo-sinfonico-tim-burton-mexico-26-11-2026/event/3D006564BAB2921B",
-      "ticket_url": "https://www.ticketmaster.com.mx/tributo-sinfonico-tim-burton-mexico-26-11-2026/event/3D006564BAB2921B",
-      "venue": "Foro Red Access",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Fado"
-      ],
-      "artist_display": "Fado",
-      "url": "https://www.ticketmaster.com.mx/festival-fado-mexico-sara-correia-mexico-26-11-2026/event/3D00647A9C413DDC",
-      "ticket_url": "https://www.ticketmaster.com.mx/festival-fado-mexico-sara-correia-mexico-26-11-2026/event/3D00647A9C413DDC",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Music"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Leonardo De Lozane"
-      ],
-      "artist_display": "Leonardo De Lozane",
-      "url": "https://www.ticketmaster.com.mx/leonardo-de-lozane-ciudad-de-mexico-26-11-2026/event/3D00651AC3109F02",
-      "ticket_url": "https://www.ticketmaster.com.mx/leonardo-de-lozane-ciudad-de-mexico-26-11-2026/event/3D00651AC3109F02",
-      "venue": "Sala Pepsi Black",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Nacho Vegas"
-      ],
-      "artist_display": "Nacho Vegas",
-      "url": "https://www.ticketmaster.com.mx/nacho-vegas-mexico-26-11-2026/event/1400648881B6296D",
-      "ticket_url": "https://www.ticketmaster.com.mx/nacho-vegas-mexico-26-11-2026/event/1400648881B6296D",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "World",
-        "Trova"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Leyendas el show"
-      ],
-      "artist_display": "Leyendas el show",
-      "url": "https://www.ticketmaster.com.mx/leyendas-ciudad-de-mexico-26-11-2026/event/3D006514838B1F7C",
-      "ticket_url": "https://www.ticketmaster.com.mx/leyendas-ciudad-de-mexico-26-11-2026/event/3D006514838B1F7C",
-      "venue": "Foro Stelaris Fiesta Americana Reforma",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Helado Negro"
-      ],
-      "artist_display": "Helado Negro",
-      "url": "https://www.ticketmaster.com.mx/helado-negro-reyna-tropical-presentan-helado-ciudad-de-mexico-26-11-2026/event/3D0064D2F0967332",
-      "ticket_url": "https://www.ticketmaster.com.mx/helado-negro-reyna-tropical-presentan-helado-ciudad-de-mexico-26-11-2026/event/3D0064D2F0967332",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Helado Negro"
-      ],
-      "artist_display": "Helado Negro",
-      "url": "https://www.ticketmaster.com.mx/helado-negro-reyna-tropical-presentan-helado-ciudad-de-mexico-26-11-2026/event/3D0064D2F1D973CD",
-      "ticket_url": "https://www.ticketmaster.com.mx/helado-negro-reyna-tropical-presentan-helado-ciudad-de-mexico-26-11-2026/event/3D0064D2F1D973CD",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Homenaje Definitvo a Las Leyendas"
-      ],
-      "artist_display": "Homenaje Definitvo a Las Leyendas",
-      "url": "https://www.ticketmaster.com.mx/homenaje-definitvo-a-las-leyendas-mexico-26-11-2026/event/3D006564C0E39A86",
-      "ticket_url": "https://www.ticketmaster.com.mx/homenaje-definitvo-a-las-leyendas-mexico-26-11-2026/event/3D006564C0E39A86",
-      "venue": "Foro Red Access",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Beto Cuevas"
-      ],
-      "artist_display": "Beto Cuevas",
-      "url": "https://www.ticketmaster.com.mx/beto-cuevas-mexico-26-11-2026/event/3D0064C6940446A2",
-      "ticket_url": "https://www.ticketmaster.com.mx/beto-cuevas-mexico-26-11-2026/event/3D0064C6940446A2",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "KATSEYE"
-      ],
-      "artist_display": "KATSEYE",
-      "url": "https://www.ticketmaster.com.mx/katseye-the-wildworld-tour-ciudad-de-mexico-27-11-2026/event/140064AB8D982D1C",
-      "ticket_url": "https://www.ticketmaster.com.mx/katseye-the-wildworld-tour-ciudad-de-mexico-27-11-2026/event/140064AB8D982D1C",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Røz"
-      ],
-      "artist_display": "Røz",
-      "url": "https://www.ticketmaster.com.mx/rz-mexico-27-11-2026/event/140064A3A8E56521",
-      "ticket_url": "https://www.ticketmaster.com.mx/rz-mexico-27-11-2026/event/140064A3A8E56521",
-      "venue": "Pepsi Center",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Dance/Electronic",
-        "Amapiano"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Nasa Histoires"
-      ],
-      "artist_display": "Nasa Histoires",
-      "url": "https://www.ticketmaster.com.mx/nasa-histoires-mexico-27-11-2026/event/1400638DAB508C87",
-      "ticket_url": "https://www.ticketmaster.com.mx/nasa-histoires-mexico-27-11-2026/event/1400638DAB508C87",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Insite"
-      ],
-      "artist_display": "Insite",
-      "url": "https://www.ticketmaster.com.mx/insite-mexico-27-11-2026/event/14006528BC6577B4",
-      "ticket_url": "https://www.ticketmaster.com.mx/insite-mexico-27-11-2026/event/14006528BC6577B4",
-      "venue": "Pabellón del Palacio de los Deportes",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Caloncho"
-      ],
-      "artist_display": "Caloncho",
-      "url": "https://www.ticketmaster.com.mx/caloncho-general-de-pie-ciudad-de-mexico-27-11-2026/event/3D00647EA17229F6",
-      "ticket_url": "https://www.ticketmaster.com.mx/caloncho-general-de-pie-ciudad-de-mexico-27-11-2026/event/3D00647EA17229F6",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Caloncho"
-      ],
-      "artist_display": "Caloncho",
-      "url": "https://www.ticketmaster.com.mx/caloncho-ciudad-de-mexico-27-11-2026/event/3D00647EA85A2D3A",
-      "ticket_url": "https://www.ticketmaster.com.mx/caloncho-ciudad-de-mexico-27-11-2026/event/3D00647EA85A2D3A",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Six Sex"
-      ],
-      "artist_display": "Six Sex",
-      "url": "https://www.ticketmaster.com.mx/six-sex-presenta-ultra-cdmx-mexico-27-11-2026/event/3D00654187EF2CA9",
-      "ticket_url": "https://www.ticketmaster.com.mx/six-sex-presenta-ultra-cdmx-mexico-27-11-2026/event/3D00654187EF2CA9",
-      "venue": "Foro Puebla",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Autenticos Caligaris",
-        "Los Caligaris",
-        "Los Auténticos Decadentes"
-      ],
-      "artist_display": "Los Autenticos Caligaris, Los Caligaris, Los Auténticos Decadentes",
-      "url": "https://www.ticketmaster.com.mx/los-autenticos-caligaris-ciudad-de-mexico-27-11-2026/event/1400649EB160C549",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-autenticos-caligaris-ciudad-de-mexico-27-11-2026/event/1400649EB160C549",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Autenticos Caligaris"
-      ],
-      "artist_display": "Los Autenticos Caligaris",
-      "url": "https://www.ticketmaster.com.mx/los-autenticos-caligaris-zona-de-discapacidad-ciudad-de-mexico-27-11-2026/event/1400649EC48AF4D3",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-autenticos-caligaris-zona-de-discapacidad-ciudad-de-mexico-27-11-2026/event/1400649EC48AF4D3",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "La Cantadera"
-      ],
-      "artist_display": "La Cantadera",
-      "url": "https://www.ticketmaster.com.mx/la-cantadera-ciudad-de-mexico-27-11-2026/event/3D006514C2BF6274",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-cantadera-ciudad-de-mexico-27-11-2026/event/3D006514C2BF6274",
-      "venue": "Foro Stelaris Fiesta Americana Reforma",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Kudai",
-        "Nikki Clan"
-      ],
-      "artist_display": "Kudai, Nikki Clan",
-      "url": "https://www.ticketmaster.com.mx/nikki-clan-y-kudai-mexico-27-11-2026/event/3D0064C8F95A4D26",
-      "ticket_url": "https://www.ticketmaster.com.mx/nikki-clan-y-kudai-mexico-27-11-2026/event/3D0064C8F95A4D26",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "source": "ticketmaster",
-      "artists": [
-        "Jaime Varela"
-      ],
-      "artist_display": "Jaime Varela",
-      "url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jaime-varela-el-ciudad-de-mexico-27-11-2026/event/3D00655E81C12277",
-      "ticket_url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jaime-varela-el-ciudad-de-mexico-27-11-2026/event/3D00655E81C12277",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Anuel AA",
-        "Tito Double P",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak"
-      ],
-      "artist_display": "Flow Fest, Anuel AA, Tito Double P, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak",
-      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-coca-flow-mexico-28-11-2026/event/140064AC98ED49F2",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-coca-flow-mexico-28-11-2026/event/140064AC98ED49F2",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Anuel AA",
-        "Tito Double P",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak"
-      ],
-      "artist_display": "Flow Fest, Anuel AA, Tito Double P, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak",
-      "url": "https://www.ticketmaster.com.mx/individual-general-coca-flow-fest-2026-mexico-28-11-2026/event/140064ACAE967642",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-coca-flow-fest-2026-mexico-28-11-2026/event/140064ACAE967642",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Anuel AA",
-        "Tito Double P",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak"
-      ],
-      "artist_display": "Flow Fest, Anuel AA, Tito Double P, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak",
-      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-coca-flow-fest-mexico-28-11-2026/event/140064ACB1C07DC9",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-coca-flow-fest-mexico-28-11-2026/event/140064ACB1C07DC9",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Gera Mx"
-      ],
-      "artist_display": "Gera Mx",
-      "url": "https://www.ticketmaster.com.mx/gera-mx-mexico-28-11-2026/event/14006538AE0FA0EC",
-      "ticket_url": "https://www.ticketmaster.com.mx/gera-mx-mexico-28-11-2026/event/14006538AE0FA0EC",
-      "venue": "Pepsi Center",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Hip-Hop/Rap",
-        "Trap"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-11-2026/event/3D006562F30687CC",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-11-2026/event/3D006562F30687CC",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "La Bruja de Texcoco"
-      ],
-      "artist_display": "La Bruja de Texcoco",
-      "url": "https://www.ticketmaster.com.mx/la-bruja-de-texcoco-en-concierto-mexico-28-11-2026/event/3D006525865D1CD4",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-bruja-de-texcoco-en-concierto-mexico-28-11-2026/event/3D006525865D1CD4",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "La marimba teje un puente entre México y Japón"
-      ],
-      "artist_display": "La marimba teje un puente entre México y Japón",
-      "url": "https://www.ticketmaster.com.mx/la-marimba-teje-un-puente-entre-mexico-28-11-2026/event/3D0064FDFA588643",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-marimba-teje-un-puente-entre-mexico-28-11-2026/event/3D0064FDFA588643",
-      "venue": "TEATRO SERGIO MAGAÑA",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "World"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Ruido Ibérico"
-      ],
-      "artist_display": "Ruido Ibérico",
-      "url": "https://www.ticketmaster.com.mx/ruido-iberico-mexico-28-11-2026/event/140064BDC15FC571",
-      "ticket_url": "https://www.ticketmaster.com.mx/ruido-iberico-mexico-28-11-2026/event/140064BDC15FC571",
-      "venue": "Pabellón del Palacio de los Deportes",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Menudo"
-      ],
-      "artist_display": "Menudo",
-      "url": "https://www.ticketmaster.com.mx/claridad-vip-mg-upgrade-boleto-de-mexico-28-11-2026/event/140064F8A65B684A",
-      "ticket_url": "https://www.ticketmaster.com.mx/claridad-vip-mg-upgrade-boleto-de-mexico-28-11-2026/event/140064F8A65B684A",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Menudo"
-      ],
-      "artist_display": "Menudo",
-      "url": "https://www.ticketmaster.com.mx/menudo-mexico-28-11-2026/event/140064CAB6418670",
-      "ticket_url": "https://www.ticketmaster.com.mx/menudo-mexico-28-11-2026/event/140064CAB6418670",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Disco Bahía"
-      ],
-      "artist_display": "Disco Bahía",
-      "url": "https://www.ticketmaster.com.mx/disco-bahia-el-rey-del-glam-mexico-28-11-2026/event/140064AFF2BFC184",
-      "ticket_url": "https://www.ticketmaster.com.mx/disco-bahia-el-rey-del-glam-mexico-28-11-2026/event/140064AFF2BFC184",
-      "venue": "Auditorio BB",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "KATSEYE"
-      ],
-      "artist_display": "KATSEYE",
-      "url": "https://www.ticketmaster.com.mx/katseye-the-wildworld-tour-ciudad-de-mexico-28-11-2026/event/140064AB8F152FA7",
-      "ticket_url": "https://www.ticketmaster.com.mx/katseye-the-wildworld-tour-ciudad-de-mexico-28-11-2026/event/140064AB8F152FA7",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Gloria Trevi"
-      ],
-      "artist_display": "Gloria Trevi",
-      "url": "https://www.ticketmaster.com.mx/gloria-trevi-celebration-ciudad-de-mexico-28-11-2026/event/3D006528D9B57097",
-      "ticket_url": "https://www.ticketmaster.com.mx/gloria-trevi-celebration-ciudad-de-mexico-28-11-2026/event/3D006528D9B57097",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-11-2026/event/3D006562F30787D1",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-11-2026/event/3D006562F30787D1",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Alive, una fiesta en el tiempo"
-      ],
-      "artist_display": "Alive, una fiesta en el tiempo",
-      "url": "https://www.ticketmaster.com.mx/alive-ciudad-de-mexico-28-11-2026/event/3D006514BFA15F35",
-      "ticket_url": "https://www.ticketmaster.com.mx/alive-ciudad-de-mexico-28-11-2026/event/3D006514BFA15F35",
-      "venue": "Foro Stelaris Fiesta Americana Reforma",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Nicho Hinojosa"
-      ],
-      "artist_display": "Nicho Hinojosa",
-      "url": "https://www.ticketmaster.com.mx/nicho-hinojosa-platanito-mexico-28-11-2026/event/3D00642BB82E6C10",
-      "ticket_url": "https://www.ticketmaster.com.mx/nicho-hinojosa-platanito-mexico-28-11-2026/event/3D00642BB82E6C10",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Jorge Muñiz"
-      ],
-      "artist_display": "Jorge Muñiz",
-      "url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-28-11-2026/event/3D00655684462D31",
-      "ticket_url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-28-11-2026/event/3D00655684462D31",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Anuel AA",
-        "Tito Double P",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs"
-      ],
-      "artist_display": "Flow Fest, Anuel AA, Tito Double P, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs",
-      "url": "https://www.ticketmaster.com.mx/abono-comfort-pass-banamex-pase-de-mexico-28-11-2026/event/140064ACA1705BED",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-comfort-pass-banamex-pase-de-mexico-28-11-2026/event/140064ACA1705BED",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs",
-        "Anuel AA",
-        "Tito Double P"
-      ],
-      "artist_display": "Flow Fest, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs, Anuel AA, Tito Double P",
-      "url": "https://www.ticketmaster.com.mx/abono-general-pase-de-2-dias-mexico-28-11-2026/event/140064AC944D40CB",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-pase-de-2-dias-mexico-28-11-2026/event/140064AC944D40CB",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-28",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Anuel AA",
-        "Tito Double P",
-        "Chencho Corleone",
-        "Manuel Turizo",
-        "Ñengo Flow",
-        "Zion",
-        "El Bogueto",
-        "Tokischa",
-        "Kevin Roldan",
-        "Ken-Y",
-        "Clarent",
-        "Noriel",
-        "Uzielito Mix",
-        "C.R.O",
-        "Eme Malafe",
-        "legallyrxx",
-        "Six Sex",
-        "Alanis Yuki",
-        "DJ Ish",
-        "Grupo Frontera",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Sinaka",
-        "Tobal MJ",
-        "Loyaltty",
-        "Seven Kayne",
-        "Ivy Wavy",
-        "DJ Blass",
-        "Lauty Gram",
-        "Denna La Pori",
-        "Flvckka",
-        "Chzter",
-        "Ikoniko",
-        "Pepo Mix",
-        "Lucas Gael",
-        "Daizak",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs"
-      ],
-      "artist_display": "Flow Fest, Anuel AA, Tito Double P, Chencho Corleone, Manuel Turizo, Ñengo Flow, Zion, El Bogueto, Tokischa, Kevin Roldan, Ken-Y, Clarent, Noriel, Uzielito Mix, C.R.O, Eme Malafe, legallyrxx, Six Sex, Alanis Yuki, DJ Ish, Grupo Frontera, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Sinaka, Tobal MJ, Loyaltty, Seven Kayne, Ivy Wavy, DJ Blass, Lauty Gram, Denna La Pori, Flvckka, Chzter, Ikoniko, Pepo Mix, Lucas Gael, Daizak, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs",
-      "url": "https://www.ticketmaster.com.mx/abono-banamex-plus-2-dias-coca-mexico-28-11-2026/event/140064AC94BE42AD",
-      "ticket_url": "https://www.ticketmaster.com.mx/abono-banamex-plus-2-dias-coca-mexico-28-11-2026/event/140064AC94BE42AD",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs"
-      ],
-      "artist_display": "Flow Fest, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs",
-      "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-coca-flow-mexico-29-11-2026/event/140064AC9AAC4CE7",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-banamex-coca-flow-mexico-29-11-2026/event/140064AC9AAC4CE7",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs"
-      ],
-      "artist_display": "Flow Fest, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs",
-      "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-coca-flow-fest-mexico-29-11-2026/event/140064ACB4B7828B",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-coca-flow-fest-mexico-29-11-2026/event/140064ACB4B7828B",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Flow Fest",
-        "Ozuna",
-        "Kali Uchis",
-        "Yandel",
-        "Trueno",
-        "Tito El Bambino",
-        "Farruko",
-        "Dei V",
-        "Alleh",
-        "J Alvarez",
-        "FloyyMenor",
-        "Kybba",
-        "YSY A",
-        "Kidd Voodoo",
-        "Natt Calma",
-        "A.Chal",
-        "Doony Graff",
-        "Mila",
-        "Martinwhite",
-        "Pablito Mix",
-        "Low Clika",
-        "Novato El Flow",
-        "Cael Roldan",
-        "Robot95",
-        "Tuli Acosta",
-        "Rivvaa",
-        "Plastikboy",
-        "Jozzee",
-        "Dam Dam",
-        "DJ Freshly",
-        "Jose Alatorre",
-        "Bvbba Dvbs"
-      ],
-      "artist_display": "Flow Fest, Ozuna, Kali Uchis, Yandel, Trueno, Tito El Bambino, Farruko, Dei V, Alleh, J Alvarez, FloyyMenor, Kybba, YSY A, Kidd Voodoo, Natt Calma, A.Chal, Doony Graff, Mila, Martinwhite, Pablito Mix, Low Clika, Novato El Flow, Cael Roldan, Robot95, Tuli Acosta, Rivvaa, Plastikboy, Jozzee, Dam Dam, DJ Freshly, Jose Alatorre, Bvbba Dvbs",
-      "url": "https://www.ticketmaster.com.mx/individual-general-coca-flow-fest-2026-mexico-29-11-2026/event/140064ACB5838443",
-      "ticket_url": "https://www.ticketmaster.com.mx/individual-general-coca-flow-fest-2026-mexico-29-11-2026/event/140064ACB5838443",
-      "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Manuel Garcia"
-      ],
-      "artist_display": "Manuel Garcia",
-      "url": "https://www.ticketmaster.com.mx/silvio-rodriguez-en-la-voz-y-mexico-29-11-2026/event/3D00644B838C1954",
-      "ticket_url": "https://www.ticketmaster.com.mx/silvio-rodriguez-en-la-voz-y-mexico-29-11-2026/event/3D00644B838C1954",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Rodrigo De La Cadena"
-      ],
-      "artist_display": "Rodrigo De La Cadena",
-      "url": "https://www.ticketmaster.com.mx/rodrigo-de-la-cadena-la-sinfonia-ciudad-de-mexico-29-11-2026/event/3D0064A786203676",
-      "ticket_url": "https://www.ticketmaster.com.mx/rodrigo-de-la-cadena-la-sinfonia-ciudad-de-mexico-29-11-2026/event/3D0064A786203676",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "Electrify",
-        "Los Daniels"
-      ],
-      "artist_display": "Electrify, Los Daniels",
-      "url": "https://www.ticketmaster.com.mx/electrify-y-los-daniels-ciudad-de-mexico-29-11-2026/event/3D00649DA67C5086",
-      "ticket_url": "https://www.ticketmaster.com.mx/electrify-y-los-daniels-ciudad-de-mexico-29-11-2026/event/3D00649DA67C5086",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "source": "ticketmaster",
-      "artists": [
-        "The Mars Volta"
-      ],
-      "artist_display": "The Mars Volta",
-      "url": "https://www.ticketmaster.com.mx/the-mars-volta-mexico-29-11-2026/event/140064D3C3209B7F",
-      "ticket_url": "https://www.ticketmaster.com.mx/the-mars-volta-mexico-29-11-2026/event/140064D3C3209B7F",
-      "venue": "Pepsi Center",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
     {
       "date": "2026-12-01",
       "source": "ticketmaster",
@@ -1317,6 +101,22 @@
       "date": "2026-12-03",
       "source": "ticketmaster",
       "artists": [
+        "Bruno Mars"
+      ],
+      "artist_display": "Bruno Mars",
+      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-03-12-2026/event/14006474D0F5BBF0",
+      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-03-12-2026/event/14006474D0F5BBF0",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "source": "ticketmaster",
+      "artists": [
         "Kalimba"
       ],
       "artist_display": "Kalimba",
@@ -1326,21 +126,6 @@
       "location": "México, Ciudad de México, Mexico",
       "tags": [
         "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "source": "ticketmaster",
-      "artists": [
-        "Harry Potter Concierto Tributo Audiovisual"
-      ],
-      "artist_display": "Harry Potter Concierto Tributo Audiovisual",
-      "url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-04-12-2026/event/3D00657194DA6B94",
-      "ticket_url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-04-12-2026/event/3D00657194DA6B94",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -1393,21 +178,6 @@
       "date": "2026-12-04",
       "source": "ticketmaster",
       "artists": [
-        "Harry Potter Concierto Tributo Audiovisual"
-      ],
-      "artist_display": "Harry Potter Concierto Tributo Audiovisual",
-      "url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-04-12-2026/event/3D00657195846CC9",
-      "ticket_url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-04-12-2026/event/3D00657195846CC9",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "source": "ticketmaster",
-      "artists": [
         "La Esfinge"
       ],
       "artist_display": "La Esfinge",
@@ -1446,6 +216,22 @@
       "artist_display": "Bruno Mars, DJ Pee .Wee",
       "url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-04-12-2026/event/14006453BC22D8B6",
       "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-04-12-2026/event/14006453BC22D8B6",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source": "ticketmaster",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "artist_display": "Bruno Mars",
+      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-04-12-2026/event/14006474D2B5BF47",
+      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-04-12-2026/event/14006474D2B5BF47",
       "venue": "Estadio GNP Seguros",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -1647,17 +433,16 @@
       "date": "2026-12-06",
       "source": "ticketmaster",
       "artists": [
-        "Joy",
-        "Jesse & Joy"
+        "Jesse & Joy",
+        "Joy"
       ],
-      "artist_display": "Joy, Jesse & Joy",
+      "artist_display": "Jesse & Joy, Joy",
       "url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-06-12-2026/event/3D00653488A814E6",
       "ticket_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-06-12-2026/event/3D00653488A814E6",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
-        "Pop",
-        "Electro Pop"
+        "Ballads/Romantic"
       ]
     },
     {
@@ -1756,6 +541,22 @@
       ]
     },
     {
+      "date": "2026-12-07",
+      "source": "ticketmaster",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "artist_display": "Bruno Mars",
+      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-07-12-2026/event/14006474D2B5BF49",
+      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-07-12-2026/event/14006474D2B5BF49",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "source": "ticketmaster",
       "artists": [
@@ -1781,6 +582,22 @@
       "artist_display": "Bruno Mars, DJ Pee .Wee",
       "url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-08-12-2026/event/14006453BC23D8BB",
       "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-08-12-2026/event/14006453BC23D8BB",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "ticketmaster",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "artist_display": "Bruno Mars",
+      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-08-12-2026/event/14006474D2B7BF4E",
+      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-08-12-2026/event/14006474D2B7BF4E",
       "venue": "Estadio GNP Seguros",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -1887,8 +704,8 @@
         "Rosy Arango"
       ],
       "artist_display": "Rosy Arango",
-      "url": "https://www.ticketmaster.com.mx/la-gran-posada-navidena-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-gran-posada-navidena-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
+      "url": "https://www.ticketmaster.com.mx/la-gran-posada-mexicana-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
+      "ticket_url": "https://www.ticketmaster.com.mx/la-gran-posada-mexicana-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
       "venue": "Teatro de la Ciudad Esperanza Iris",
       "location": "Mexico, Ciudad de México, Mexico",
       "tags": [
@@ -1947,6 +764,22 @@
       "date": "2026-12-11",
       "source": "ticketmaster",
       "artists": [
+        "Bruno Mars"
+      ],
+      "artist_display": "Bruno Mars",
+      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-11-12-2026/event/14006474D2B8BF52",
+      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-11-12-2026/event/14006474D2B8BF52",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source": "ticketmaster",
+      "artists": [
         "Vico Sanz"
       ],
       "artist_display": "Vico Sanz",
@@ -1974,21 +807,53 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "source": "ticketmaster",
+      "artists": [
+        "Jorge Muñiz"
+      ],
+      "artist_display": "Jorge Muñiz",
+      "url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-11-12-2026/event/3D006556852B2E2A",
+      "ticket_url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-11-12-2026/event/3D006556852B2E2A",
+      "venue": "El Lunario del Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "source": "ticketmaster",
       "artists": [
         "Concierto Despecho",
         "Alicia Villarreal",
         "Lucero",
-        "Daniela Romo"
+        "Daniela Romo",
+        "Mijares"
       ],
-      "artist_display": "Concierto Despecho, Alicia Villarreal, Lucero, Daniela Romo",
+      "artist_display": "Concierto Despecho, Alicia Villarreal, Lucero, Daniela Romo, Mijares",
       "url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
       "ticket_url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
       "venue": "Estadio Alfredo Harp Helú",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Latin"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "source": "ticketmaster",
+      "artists": [
+        "Mercurio",
+        "Cabaret Lunario"
+      ],
+      "artist_display": "Mercurio, Cabaret Lunario",
+      "url": "https://www.ticketmaster.com.mx/mercurio-ciudad-de-mexico-12-12-2026/event/3D00657880D41099",
+      "ticket_url": "https://www.ticketmaster.com.mx/mercurio-ciudad-de-mexico-12-12-2026/event/3D00657880D41099",
+      "venue": "El Lunario del Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Ballads/Romantic"
       ]
     },
     {
@@ -2232,6 +1097,21 @@
       "tags": [
         "Pop",
         "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "ticketmaster",
+      "artists": [
+        "Piano Bar"
+      ],
+      "artist_display": "Piano Bar",
+      "url": "https://www.ticketmaster.com.mx/piano-bar-ciudad-de-mexico-16-12-2026/event/3D006579A4933D49",
+      "ticket_url": "https://www.ticketmaster.com.mx/piano-bar-ciudad-de-mexico-16-12-2026/event/3D006579A4933D49",
+      "venue": "Foro Stelaris Fiesta Americana Reforma",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -2483,6 +1363,21 @@
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Latin"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "source": "ticketmaster",
+      "artists": [
+        "El Gran Showman (The Greatest Showman) Movie Concert"
+      ],
+      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
+      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-23-12-2026/event/3D00657A88282381",
+      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-23-12-2026/event/3D00657A88282381",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -2763,6 +1658,21 @@
       ]
     },
     {
+      "date": "2027-01-22",
+      "source": "ticketmaster",
+      "artists": [
+        "Gloria Trevi"
+      ],
+      "artist_display": "Gloria Trevi",
+      "url": "https://www.ticketmaster.com.mx/gloria-trevi-celebration-ciudad-de-mexico-22-01-2027/event/3D006578E72669D0",
+      "ticket_url": "https://www.ticketmaster.com.mx/gloria-trevi-celebration-ciudad-de-mexico-22-01-2027/event/3D006578E72669D0",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2027-01-23",
       "source": "ticketmaster",
       "artists": [
@@ -2818,7 +1728,7 @@
       "artist_display": "Black Label Society",
       "url": "https://www.ticketmaster.com.mx/black-label-society-ciudad-de-mexico-23-01-2027/event/3D00635FF41D343A",
       "ticket_url": "https://www.ticketmaster.com.mx/black-label-society-ciudad-de-mexico-23-01-2027/event/3D00635FF41D343A",
-      "venue": "Velodromo",
+      "venue": "Foro Teambro",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Rock",
@@ -3710,17 +2620,16 @@
       "date": "2027-02-14",
       "source": "ticketmaster",
       "artists": [
-        "Joy",
-        "Jesse & Joy"
+        "Jesse & Joy",
+        "Joy"
       ],
-      "artist_display": "Joy, Jesse & Joy",
+      "artist_display": "Jesse & Joy, Joy",
       "url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "ticket_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
-        "Pop",
-        "Electro Pop"
+        "Ballads/Romantic"
       ]
     },
     {
@@ -3774,37 +2683,49 @@
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-19-02-2027/event/1400657381253085",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-19-02-2027/event/1400657381253085",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-19-02-2027/event/1400657381E03242",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-19-02-2027/event/1400657381E03242",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-19-02-2027/event/14006573B37DDB79",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-19-02-2027/event/14006573B37DDB79",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-19",
@@ -3873,37 +2794,49 @@
       "date": "2027-02-20",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-20-02-2027/event/14006573827E3383",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-20-02-2027/event/14006573827E3383",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-20",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-20-02-2027/event/1400657383B13675",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-20-02-2027/event/1400657383B13675",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-20",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-20-02-2027/event/14006573B4DDDFAF",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-20-02-2027/event/14006573B4DDDFAF",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-20",
@@ -3985,37 +2918,49 @@
       "date": "2027-02-21",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-21-02-2027/event/14006573827E3385",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-comfort-pass-electric-daisy-carnival-mexico-21-02-2027/event/14006573827E3385",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-21",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-21-02-2027/event/1400657383B3367B",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-general-electric-daisy-carnival-2027-mexico-21-02-2027/event/1400657383B3367B",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-21",
       "source": "ticketmaster",
       "artists": [
-        "EDC Mexico"
+        "Electric Daisy Carnival"
       ],
-      "artist_display": "EDC Mexico",
+      "artist_display": "Electric Daisy Carnival",
       "url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-21-02-2027/event/14006573B4DEDFB3",
       "ticket_url": "https://www.ticketmaster.com.mx/individual-banamex-plus-electric-daisy-carnival-mexico-21-02-2027/event/14006573B4DEDFB3",
       "venue": "Autodromo Hnos. Rodriguez",
-      "location": "México, Ciudad de México, Mexico"
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Dance/Electronic",
+        "Amapiano"
+      ]
     },
     {
       "date": "2027-02-21",
@@ -4129,6 +3074,21 @@
       "date": "2027-02-25",
       "source": "ticketmaster",
       "artists": [
+        "Mijares"
+      ],
+      "artist_display": "Mijares",
+      "url": "https://www.ticketmaster.com.mx/mijares-sinfonico-ciudad-de-mexico-25-02-2027/event/3D006574A6CFA8A8",
+      "ticket_url": "https://www.ticketmaster.com.mx/mijares-sinfonico-ciudad-de-mexico-25-02-2027/event/3D006574A6CFA8A8",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "source": "ticketmaster",
+      "artists": [
         "Antonio Orozco"
       ],
       "artist_display": "Antonio Orozco",
@@ -4218,6 +3178,22 @@
       "tags": [
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "source": "ticketmaster",
+      "artists": [
+        "Lupita D'alessio"
+      ],
+      "artist_display": "Lupita D'alessio",
+      "url": "https://www.ticketmaster.com.mx/lupita-dalessio-ciudad-de-mexico-27-02-2027/event/3D00656C9B3B4BBA",
+      "ticket_url": "https://www.ticketmaster.com.mx/lupita-dalessio-ciudad-de-mexico-27-02-2027/event/3D00656C9B3B4BBA",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
       ]
     },
     {
@@ -4425,6 +3401,22 @@
       "date": "2027-03-06",
       "source": "ticketmaster",
       "artists": [
+        "Arch Enemy"
+      ],
+      "artist_display": "Arch Enemy",
+      "url": "https://www.ticketmaster.com.mx/arch-enemy-mexico-06-03-2027/event/1400657385BE3AE0",
+      "ticket_url": "https://www.ticketmaster.com.mx/arch-enemy-mexico-06-03-2027/event/1400657385BE3AE0",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Metal",
+        "Nu-Metal"
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "source": "ticketmaster",
+      "artists": [
         "Hakuna Group Music"
       ],
       "artist_display": "Hakuna Group Music",
@@ -4484,6 +3476,21 @@
       ]
     },
     {
+      "date": "2027-03-09",
+      "source": "ticketmaster",
+      "artists": [
+        "Vilma Palma e Vampiros"
+      ],
+      "artist_display": "Vilma Palma e Vampiros",
+      "url": "https://www.ticketmaster.com.mx/vilma-palma-e-vampiros-mexico-09-03-2027/event/14006572EE896683",
+      "ticket_url": "https://www.ticketmaster.com.mx/vilma-palma-e-vampiros-mexico-09-03-2027/event/14006572EE896683",
+      "venue": "Teatro Metropolitan",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2027-03-11",
       "source": "ticketmaster",
       "artists": [
@@ -4521,7 +3528,6 @@
         "Bacilos",
         "Bandalos Chinos",
         "Barry B",
-        "Camilo Septimo",
         "Carlos Ares",
         "Carolina Durante",
         "Dromedarios Magicos",
@@ -4550,9 +3556,12 @@
         "The Skatalites",
         "The Wookies",
         "Tino El Pingüino",
-        "Ximena Sariñana"
+        "Ximena Sariñana",
+        "Belafonte Sensacional",
+        "Niña Polaca",
+        "Zurdok"
       ],
-      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Camilo Septimo, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana",
+      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana, Belafonte Sensacional, Niña Polaca, Zurdok",
       "url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-platino-pase-ciudad-de-mexico-13-03-2027/event/14006562AF744B63",
       "ticket_url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-platino-pase-ciudad-de-mexico-13-03-2027/event/14006562AF744B63",
       "venue": "Estadio GNP Seguros",
@@ -4568,7 +3577,6 @@
         "Bacilos",
         "Bandalos Chinos",
         "Barry B",
-        "Camilo Septimo",
         "Carlos Ares",
         "Carolina Durante",
         "Dromedarios Magicos",
@@ -4597,9 +3605,12 @@
         "The Skatalites",
         "The Wookies",
         "Tino El Pingüino",
-        "Ximena Sariñana"
+        "Ximena Sariñana",
+        "Belafonte Sensacional",
+        "Niña Polaca",
+        "Zurdok"
       ],
-      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Camilo Septimo, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana",
+      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana, Belafonte Sensacional, Niña Polaca, Zurdok",
       "url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-boxes-pase-ciudad-de-mexico-13-03-2027/event/14006562AAAB451F",
       "ticket_url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-boxes-pase-ciudad-de-mexico-13-03-2027/event/14006562AAAB451F",
       "venue": "Estadio GNP Seguros",
@@ -4615,7 +3626,6 @@
         "Bacilos",
         "Bandalos Chinos",
         "Barry B",
-        "Camilo Septimo",
         "Carlos Ares",
         "Carolina Durante",
         "Dromedarios Magicos",
@@ -4644,9 +3654,12 @@
         "The Skatalites",
         "The Wookies",
         "Tino El Pingüino",
-        "Ximena Sariñana"
+        "Ximena Sariñana",
+        "Belafonte Sensacional",
+        "Niña Polaca",
+        "Zurdok"
       ],
-      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Camilo Septimo, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana",
+      "artist_display": "Vive Latino, Andres Cepeda, Attaque 77, Bacilos, Bandalos Chinos, Barry B, Carlos Ares, Carolina Durante, Dromedarios Magicos, Ed Maverick, Epica, Inspector, Jumbo, Kasabian, Kase.O, La Gusana Ciega, LA LOM, La M.O.D.A.: Salvavida (De las Balas Perdidas), La Santa Cecilia, Latin Mafia, Laureano Brizuela, Leo Rizzi, Los Auténticos Decadentes, Los Vaguens, Mi Banda El Mexicano, Milo J, Modelo, Ozomatli, Paloma Morphy, Polymarch, Residente, The Skatalites, The Wookies, Tino El Pingüino, Ximena Sariñana, Belafonte Sensacional, Niña Polaca, Zurdok",
       "url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-general-pase-ciudad-de-mexico-13-03-2027/event/1400655DB65F93A3",
       "ticket_url": "https://www.ticketmaster.com.mx/vive-latino-2027-abono-general-pase-ciudad-de-mexico-13-03-2027/event/1400655DB65F93A3",
       "venue": "Estadio GNP Seguros",
@@ -4753,6 +3766,22 @@
       "artist_display": "Kid Francescoli",
       "url": "https://www.ticketmaster.com.mx/kid-francescoli-a-kind-wave-tour-mexico-21-03-2027/event/3D006497BA5F837D",
       "ticket_url": "https://www.ticketmaster.com.mx/kid-francescoli-a-kind-wave-tour-mexico-21-03-2027/event/3D006497BA5F837D",
+      "venue": "Foro Puebla",
+      "location": "Mexico, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "source": "ticketmaster",
+      "artists": [
+        "Julia Wolf"
+      ],
+      "artist_display": "Julia Wolf",
+      "url": "https://www.ticketmaster.com.mx/julia-wolf-mexico-22-03-2027/event/3D006574C881F1AB",
+      "ticket_url": "https://www.ticketmaster.com.mx/julia-wolf-mexico-22-03-2027/event/3D006574C881F1AB",
       "venue": "Foro Puebla",
       "location": "Mexico, Ciudad de México, Mexico",
       "tags": [
@@ -4939,6 +3968,22 @@
       "date": "2027-04-01",
       "source": "ticketmaster",
       "artists": [
+        "La Habitacion Roja"
+      ],
+      "artist_display": "La Habitacion Roja",
+      "url": "https://www.ticketmaster.com.mx/la-habitacion-roja-mexico-01-04-2027/event/14006572D007101E",
+      "ticket_url": "https://www.ticketmaster.com.mx/la-habitacion-roja-mexico-01-04-2027/event/14006572D007101E",
+      "venue": "Teatro Metropolitan",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "source": "ticketmaster",
+      "artists": [
         "Cypress Hill"
       ],
       "artist_display": "Cypress Hill",
@@ -5049,6 +4094,21 @@
       "date": "2027-04-17",
       "source": "ticketmaster",
       "artists": [
+        "Juanes"
+      ],
+      "artist_display": "Juanes",
+      "url": "https://www.ticketmaster.com.mx/juanes-ciudad-de-mexico-17-04-2027/event/1400657AEA06692E",
+      "ticket_url": "https://www.ticketmaster.com.mx/juanes-ciudad-de-mexico-17-04-2027/event/1400657AEA06692E",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-04-17",
+      "source": "ticketmaster",
+      "artists": [
         "Metric",
         "Broken Social Scene",
         "Stars"
@@ -5087,6 +4147,21 @@
       "artist_display": "Espinoza Paz",
       "url": "https://www.ticketmaster.com.mx/espinoza-paz-mariachi-sinfonico-ciudad-de-mexico-21-04-2027/event/3D006518B86836B7",
       "ticket_url": "https://www.ticketmaster.com.mx/espinoza-paz-mariachi-sinfonico-ciudad-de-mexico-21-04-2027/event/3D006518B86836B7",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-04-23",
+      "source": "ticketmaster",
+      "artists": [
+        "Emmanuel & Mijares"
+      ],
+      "artist_display": "Emmanuel & Mijares",
+      "url": "https://www.ticketmaster.com.mx/emmanuel-mijares-ciudad-de-mexico-23-04-2027/event/3D006578AD1C36B6",
+      "ticket_url": "https://www.ticketmaster.com.mx/emmanuel-mijares-ciudad-de-mexico-23-04-2027/event/3D006578AD1C36B6",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -5283,6 +4358,22 @@
       ]
     },
     {
+      "date": "2027-05-10",
+      "source": "ticketmaster",
+      "artists": [
+        "Gipsy Kings by André Reyes"
+      ],
+      "artist_display": "Gipsy Kings by André Reyes",
+      "url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-mexico-10-05-2027/event/3D006572A5426087",
+      "ticket_url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-mexico-10-05-2027/event/3D006572A5426087",
+      "venue": "La Maraka",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "World",
+        "Flamenco"
+      ]
+    },
+    {
       "date": "2027-05-12",
       "source": "ticketmaster",
       "artists": [
@@ -5457,6 +4548,22 @@
       ]
     },
     {
+      "date": "2027-05-22",
+      "source": "ticketmaster",
+      "artists": [
+        "Mon Laferte"
+      ],
+      "artist_display": "Mon Laferte",
+      "url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
+      "ticket_url": "https://www.ticketmaster.com.mx/mon-laferte-ciudad-de-mexico-22-05-2027/event/14006573F09EF600",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
       "date": "2027-05-23",
       "source": "ticketmaster",
       "artists": [
@@ -5547,6 +4654,22 @@
       ]
     },
     {
+      "date": "2027-06-03",
+      "source": "ticketmaster",
+      "artists": [
+        "Within Temptation"
+      ],
+      "artist_display": "Within Temptation",
+      "url": "https://www.ticketmaster.com.mx/within-temptation-through-fire-ashes-tour-mexico-03-06-2027/event/14006572AB32A67F",
+      "ticket_url": "https://www.ticketmaster.com.mx/within-temptation-through-fire-ashes-tour-mexico-03-06-2027/event/14006572AB32A67F",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Metal",
+        "Nu-Metal"
+      ]
+    },
+    {
       "date": "2027-06-05",
       "source": "ticketmaster",
       "artists": [
@@ -5560,6 +4683,21 @@
       "tags": [
         "Rock",
         "Alternative Rock"
+      ]
+    },
+    {
+      "date": "2027-06-05",
+      "source": "ticketmaster",
+      "artists": [
+        "Lasso"
+      ],
+      "artist_display": "Lasso",
+      "url": "https://www.ticketmaster.com.mx/lasso-mexico-05-06-2027/event/1400656EB96938BC",
+      "ticket_url": "https://www.ticketmaster.com.mx/lasso-mexico-05-06-2027/event/1400656EB96938BC",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Ballads/Romantic"
       ]
     },
     {
@@ -5779,6 +4917,30 @@
         "Hip-Hop/Rap",
         "Trap"
       ]
+    },
+    {
+      "date": "2027-09-11",
+      "source": "ticketmaster",
+      "artists": [
+        "Vans Warped Tour"
+      ],
+      "artist_display": "Vans Warped Tour",
+      "url": "https://www.ticketmaster.com.mx/abono-plus-2-dias-vans-warped-mexico-11-09-2027/event/14006572E2594342",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-plus-2-dias-vans-warped-mexico-11-09-2027/event/14006572E2594342",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
+    },
+    {
+      "date": "2027-09-11",
+      "source": "ticketmaster",
+      "artists": [
+        "Vans Warped Tour"
+      ],
+      "artist_display": "Vans Warped Tour",
+      "url": "https://www.ticketmaster.com.mx/abono-general-2-dias-vans-warped-mexico-11-09-2027/event/14006572ACE7AAE3",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-2-dias-vans-warped-mexico-11-09-2027/event/14006572ACE7AAE3",
+      "venue": "Autodromo Hnos. Rodriguez",
+      "location": "México, Ciudad de México, Mexico"
     },
     {
       "date": "2027-09-12",
