@@ -1,8 +1,8 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-11-30T18:25:41.882360Z",
-  "total_concerts": 323,
+  "scraped_at": "2026-12-02T01:17:19.541915Z",
+  "total_concerts": 331,
   "concerts": [
     {
       "date": "2026-12-01",
@@ -829,9 +829,11 @@
         "Alicia Villarreal",
         "Lucero",
         "Daniela Romo",
-        "Mijares"
+        "Mijares",
+        "Maria Jose",
+        "Yuri"
       ],
-      "artist_display": "Concierto Despecho, Alicia Villarreal, Lucero, Daniela Romo, Mijares",
+      "artist_display": "Concierto Despecho, Alicia Villarreal, Lucero, Daniela Romo, Mijares, Maria Jose, Yuri",
       "url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
       "ticket_url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
       "venue": "Estadio Alfredo Harp Helú",
@@ -1417,8 +1419,8 @@
         "Esto Sí es Despecho: Myriam - Natalia Sosa- Aranza - Sheyla"
       ],
       "artist_display": "Esto Sí es Despecho: Myriam - Natalia Sosa- Aranza - Sheyla",
-      "url": "https://www.ticketmaster.com.mx/eso-si-es-despecho-fin-de-mexico-31-12-2026/event/3D0065139509247A",
-      "ticket_url": "https://www.ticketmaster.com.mx/eso-si-es-despecho-fin-de-mexico-31-12-2026/event/3D0065139509247A",
+      "url": "https://www.ticketmaster.com.mx/eso-si-es-despecho-show-cena-mexico-31-12-2026/event/3D0065139509247A",
+      "ticket_url": "https://www.ticketmaster.com.mx/eso-si-es-despecho-show-cena-mexico-31-12-2026/event/3D0065139509247A",
       "venue": "La Maraka",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -2589,21 +2591,6 @@
       "date": "2027-02-13",
       "source": "ticketmaster",
       "artists": [
-        "Pimpinela"
-      ],
-      "artist_display": "Pimpinela",
-      "url": "https://www.ticketmaster.com.mx/pimpinela-ciudad-de-mexico-13-02-2027/event/3D006563B07364A4",
-      "ticket_url": "https://www.ticketmaster.com.mx/pimpinela-ciudad-de-mexico-13-02-2027/event/3D006563B07364A4",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2027-02-13",
-      "source": "ticketmaster",
-      "artists": [
         "Kabah"
       ],
       "artist_display": "Kabah",
@@ -3522,6 +3509,21 @@
       "date": "2027-03-13",
       "source": "ticketmaster",
       "artists": [
+        "Nicho Hinojosa"
+      ],
+      "artist_display": "Nicho Hinojosa",
+      "url": "https://www.ticketmaster.com.mx/nicho-hinojosa-ciudad-de-mexico-13-03-2027/event/3D00657903FA96EE",
+      "ticket_url": "https://www.ticketmaster.com.mx/nicho-hinojosa-ciudad-de-mexico-13-03-2027/event/3D00657903FA96EE",
+      "venue": "El Lunario del Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "source": "ticketmaster",
+      "artists": [
         "Vive Latino",
         "Andres Cepeda",
         "Attaque 77",
@@ -3739,6 +3741,22 @@
       "tags": [
         "World",
         "Flamenco"
+      ]
+    },
+    {
+      "date": "2027-03-20",
+      "source": "ticketmaster",
+      "artists": [
+        "Farruko"
+      ],
+      "artist_display": "Farruko",
+      "url": "https://www.ticketmaster.com.mx/farruko-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
+      "ticket_url": "https://www.ticketmaster.com.mx/farruko-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Reggaeton"
       ]
     },
     {
@@ -3965,6 +3983,22 @@
       ]
     },
     {
+      "date": "2027-03-30",
+      "source": "ticketmaster",
+      "artists": [
+        "Castlevania Orchestral Concert"
+      ],
+      "artist_display": "Castlevania Orchestral Concert",
+      "url": "https://www.ticketmaster.com.mx/castlevania-mexico-30-03-2027/event/14006573B585E213",
+      "ticket_url": "https://www.ticketmaster.com.mx/castlevania-mexico-30-03-2027/event/14006573B585E213",
+      "venue": "Teatro Metropolitan",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
       "date": "2027-04-01",
       "source": "ticketmaster",
       "artists": [
@@ -4047,6 +4081,22 @@
       "date": "2027-04-10",
       "source": "ticketmaster",
       "artists": [
+        "Yngwie Malmsteen"
+      ],
+      "artist_display": "Yngwie Malmsteen",
+      "url": "https://www.ticketmaster.com.mx/yngwie-malmsteen-sinfonico-mexico-10-04-2027/event/1400657BA57CC6D2",
+      "ticket_url": "https://www.ticketmaster.com.mx/yngwie-malmsteen-sinfonico-mexico-10-04-2027/event/1400657BA57CC6D2",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Metal",
+        "Nu-Metal"
+      ]
+    },
+    {
+      "date": "2027-04-10",
+      "source": "ticketmaster",
+      "artists": [
         "YOSHI"
       ],
       "artist_display": "YOSHI",
@@ -4088,6 +4138,21 @@
       "tags": [
         "Rock",
         "Alternative Rock"
+      ]
+    },
+    {
+      "date": "2027-04-17",
+      "source": "ticketmaster",
+      "artists": [
+        "Juanes"
+      ],
+      "artist_display": "Juanes",
+      "url": "https://www.ticketmaster.com.mx/juanes-nivel-a-ciudad-de-mexico-17-04-2027/event/1400657EAFD95E02",
+      "ticket_url": "https://www.ticketmaster.com.mx/juanes-nivel-a-ciudad-de-mexico-17-04-2027/event/1400657EAFD95E02",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
       ]
     },
     {
@@ -4343,6 +4408,21 @@
       ]
     },
     {
+      "date": "2027-05-09",
+      "source": "ticketmaster",
+      "artists": [
+        "Pimpinela"
+      ],
+      "artist_display": "Pimpinela",
+      "url": "https://www.ticketmaster.com.mx/pimpinela-ciudad-de-mexico-09-05-2027/event/3D006563B07364A4",
+      "ticket_url": "https://www.ticketmaster.com.mx/pimpinela-ciudad-de-mexico-09-05-2027/event/3D006563B07364A4",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2027-05-10",
       "source": "ticketmaster",
       "artists": [
@@ -4364,8 +4444,8 @@
         "Gipsy Kings by André Reyes"
       ],
       "artist_display": "Gipsy Kings by André Reyes",
-      "url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-mexico-10-05-2027/event/3D006572A5426087",
-      "ticket_url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-mexico-10-05-2027/event/3D006572A5426087",
+      "url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-show-mexico-10-05-2027/event/3D006572A5426087",
+      "ticket_url": "https://www.ticketmaster.com.mx/gipsy-kings-by-andre-reyes-show-mexico-10-05-2027/event/3D006572A5426087",
       "venue": "La Maraka",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -4451,6 +4531,37 @@
       "location": "México, Ciudad de México, Mexico",
       "tags": [
         "Other"
+      ]
+    },
+    {
+      "date": "2027-05-15",
+      "source": "ticketmaster",
+      "artists": [
+        "Los Rumberos"
+      ],
+      "artist_display": "Los Rumberos",
+      "url": "https://www.ticketmaster.com.mx/los-rumberos-mexico-15-05-2027/event/1400657C8FFB77A6",
+      "ticket_url": "https://www.ticketmaster.com.mx/los-rumberos-mexico-15-05-2027/event/1400657C8FFB77A6",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-05-15",
+      "source": "ticketmaster",
+      "artists": [
+        "Paulo Londra"
+      ],
+      "artist_display": "Paulo Londra",
+      "url": "https://www.ticketmaster.com.mx/paulo-londra-ciudad-de-mexico-15-05-2027/event/1400656990F53B20",
+      "ticket_url": "https://www.ticketmaster.com.mx/paulo-londra-ciudad-de-mexico-15-05-2027/event/1400656990F53B20",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Trap"
       ]
     },
     {
@@ -4988,6 +5099,21 @@
       "tags": [
         "Pop",
         "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-09-17",
+      "source": "ticketmaster",
+      "artists": [
+        "Alex Ubago"
+      ],
+      "artist_display": "Alex Ubago",
+      "url": "https://www.ticketmaster.com.mx/alex-ubago-ciudad-de-mexico-17-09-2027/event/3D00656EC2566F85",
+      "ticket_url": "https://www.ticketmaster.com.mx/alex-ubago-ciudad-de-mexico-17-09-2027/event/3D00656EC2566F85",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Ballads/Romantic"
       ]
     },
     {
