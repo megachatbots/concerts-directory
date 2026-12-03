@@ -1,25 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-02T01:17:19.541915Z",
-  "total_concerts": 331,
+  "scraped_at": "2026-12-03T06:18:50.020651Z",
+  "total_concerts": 336,
   "concerts": [
-    {
-      "date": "2026-12-01",
-      "source": "ticketmaster",
-      "artists": [
-        "Yuri"
-      ],
-      "artist_display": "Yuri",
-      "url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
-      "ticket_url": "https://www.ticketmaster.com.mx/yuri-ciudad-de-mexico-01-12-2026/event/3D00650DBC7A62D4",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
     {
       "date": "2026-12-02",
       "source": "ticketmaster",
@@ -565,6 +549,22 @@
       "artist_display": "ATARASHII GAKKO!",
       "url": "https://www.ticketmaster.com.mx/atarashii-gakko-ciudad-de-mexico-08-12-2026/event/3D0064A989482C1E",
       "ticket_url": "https://www.ticketmaster.com.mx/atarashii-gakko-ciudad-de-mexico-08-12-2026/event/3D0064A989482C1E",
+      "venue": "Velodromo",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "ticketmaster",
+      "artists": [
+        "ATARASHII GAKKO!"
+      ],
+      "artist_display": "ATARASHII GAKKO!",
+      "url": "https://www.ticketmaster.com.mx/atarashii-gakko-general-b-ciudad-de-mexico-08-12-2026/event/3D006581F8DC8BA8",
+      "ticket_url": "https://www.ticketmaster.com.mx/atarashii-gakko-general-b-ciudad-de-mexico-08-12-2026/event/3D006581F8DC8BA8",
       "venue": "Velodromo",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -2607,16 +2607,16 @@
       "date": "2027-02-14",
       "source": "ticketmaster",
       "artists": [
-        "Jesse & Joy",
+        "Jesse y Joy",
         "Joy"
       ],
-      "artist_display": "Jesse & Joy, Joy",
+      "artist_display": "Jesse y Joy, Joy",
       "url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "ticket_url": "https://www.ticketmaster.com.mx/jesse-joy-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
-        "Ballads/Romantic"
+        "Latin"
       ]
     },
     {
@@ -3481,6 +3481,22 @@
       "date": "2027-03-11",
       "source": "ticketmaster",
       "artists": [
+        "BABYMONSTER"
+      ],
+      "artist_display": "BABYMONSTER",
+      "url": "https://www.ticketmaster.com.mx/babymonster-ciudad-de-mexico-11-03-2027/event/14006550A6CF82B7",
+      "ticket_url": "https://www.ticketmaster.com.mx/babymonster-ciudad-de-mexico-11-03-2027/event/14006550A6CF82B7",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "K-Pop"
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "source": "ticketmaster",
+      "artists": [
         "Bad Religion"
       ],
       "artist_display": "Bad Religion",
@@ -3750,8 +3766,8 @@
         "Farruko"
       ],
       "artist_display": "Farruko",
-      "url": "https://www.ticketmaster.com.mx/farruko-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
-      "ticket_url": "https://www.ticketmaster.com.mx/farruko-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
+      "url": "https://www.ticketmaster.com.mx/farruko-resurge-tour-2027-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
+      "ticket_url": "https://www.ticketmaster.com.mx/farruko-resurge-tour-2027-ciudad-de-mexico-20-03-2027/event/14006574B3468DE7",
       "venue": "Palacio de los Deportes",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -4189,6 +4205,22 @@
       ]
     },
     {
+      "date": "2027-04-17",
+      "source": "ticketmaster",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-ciudad-de-mexico-17-04-2027/event/1400657E97953869",
+      "ticket_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-ciudad-de-mexico-17-04-2027/event/1400657E97953869",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
       "date": "2027-04-18",
       "source": "ticketmaster",
       "artists": [
@@ -4201,6 +4233,22 @@
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Latin"
+      ]
+    },
+    {
+      "date": "2027-04-18",
+      "source": "ticketmaster",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-ciudad-de-mexico-18-04-2027/event/1400657E98B539E5",
+      "ticket_url": "https://www.ticketmaster.com.mx/backstreet-boys-into-the-millennium-ciudad-de-mexico-18-04-2027/event/1400657E98B539E5",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
       ]
     },
     {
@@ -4765,6 +4813,21 @@
       ]
     },
     {
+      "date": "2027-05-28",
+      "source": "ticketmaster",
+      "artists": [
+        "Kenia Os"
+      ],
+      "artist_display": "Kenia Os",
+      "url": "https://www.ticketmaster.com.mx/kenia-os-ciudad-de-mexico-28-05-2027/event/1400657BA170B875",
+      "ticket_url": "https://www.ticketmaster.com.mx/kenia-os-ciudad-de-mexico-28-05-2027/event/1400657BA170B875",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2027-06-03",
       "source": "ticketmaster",
       "artists": [
@@ -5203,6 +5266,22 @@
       "artist_display": "Rels B",
       "url": "https://www.ticketmaster.com.mx/rels-b-flakk-tour-2027-ciudad-de-mexico-13-10-2027/event/1400657385113996",
       "ticket_url": "https://www.ticketmaster.com.mx/rels-b-flakk-tour-2027-ciudad-de-mexico-13-10-2027/event/1400657385113996",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Trap"
+      ]
+    },
+    {
+      "date": "2027-10-15",
+      "source": "ticketmaster",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.ticketmaster.com.mx/rels-b-flakk-tour-2027-ciudad-de-mexico-15-10-2027/event/14006573851339A0",
+      "ticket_url": "https://www.ticketmaster.com.mx/rels-b-flakk-tour-2027-ciudad-de-mexico-15-10-2027/event/14006573851339A0",
       "venue": "Palacio de los Deportes",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
