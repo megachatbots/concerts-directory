@@ -1,133 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-11T22:54:34.934879Z",
-  "total_concerts": 338,
+  "scraped_at": "2026-12-12T21:36:33.073852Z",
+  "total_concerts": 332,
   "concerts": [
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Rosy Arango"
-      ],
-      "artist_display": "Rosy Arango",
-      "url": "https://www.ticketmaster.com.mx/la-gran-posada-mexicana-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-gran-posada-mexicana-rosy-arango-mexico-11-12-2026/event/3D00656F93EF68B1",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Gorillaz"
-      ],
-      "artist_display": "Gorillaz",
-      "url": "https://www.ticketmaster.com.mx/gorillaz-ciudad-de-mexico-11-12-2026/event/1400655DC425ABEC",
-      "ticket_url": "https://www.ticketmaster.com.mx/gorillaz-ciudad-de-mexico-11-12-2026/event/1400655DC425ABEC",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Maria Jose"
-      ],
-      "artist_display": "Maria Jose",
-      "url": "https://www.ticketmaster.com.mx/maria-jose-ciudad-de-mexico-11-12-2026/event/3D0064FBA9F52B14",
-      "ticket_url": "https://www.ticketmaster.com.mx/maria-jose-ciudad-de-mexico-11-12-2026/event/3D0064FBA9F52B14",
-      "venue": "Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Bruno Mars",
-        "DJ Pee .Wee"
-      ],
-      "artist_display": "Bruno Mars, DJ Pee .Wee",
-      "url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-11-12-2026/event/14006453BC25D8C3",
-      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-the-romantic-tour-ciudad-de-mexico-11-12-2026/event/14006453BC25D8C3",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Bruno Mars"
-      ],
-      "artist_display": "Bruno Mars",
-      "url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-11-12-2026/event/14006474D2B8BF52",
-      "ticket_url": "https://www.ticketmaster.com.mx/bruno-mars-zona-de-discapacidad-auditiva-ciudad-de-mexico-11-12-2026/event/14006474D2B8BF52",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Vico Sanz"
-      ],
-      "artist_display": "Vico Sanz",
-      "url": "https://www.ticketmaster.com.mx/vico-sanz-i-viajera-mexico-11-12-2026/event/3D006566B898CA0A",
-      "ticket_url": "https://www.ticketmaster.com.mx/vico-sanz-i-viajera-mexico-11-12-2026/event/3D006566B898CA0A",
-      "venue": "Foro Red Access",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Francisco Cespedes"
-      ],
-      "artist_display": "Francisco Cespedes",
-      "url": "https://www.ticketmaster.com.mx/francisco-cespedes-mexico-11-12-2026/event/3D0064638B282790",
-      "ticket_url": "https://www.ticketmaster.com.mx/francisco-cespedes-mexico-11-12-2026/event/3D0064638B282790",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "source": "ticketmaster",
-      "artists": [
-        "Jorge Muñiz"
-      ],
-      "artist_display": "Jorge Muñiz",
-      "url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-11-12-2026/event/3D006556852B2E2A",
-      "ticket_url": "https://www.ticketmaster.com.mx/cabaret-lunario-presenta-jorge-muniz-con-ciudad-de-mexico-11-12-2026/event/3D006556852B2E2A",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-12-12",
       "source": "ticketmaster",
@@ -2138,6 +2014,21 @@
       "tags": [
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "source": "ticketmaster",
+      "artists": [
+        "Bohemia 94"
+      ],
+      "artist_display": "Bohemia 94",
+      "url": "https://www.ticketmaster.com.mx/bohemia-94-rayito-colombiano-alberto-pedraza-mexico-19-02-2027/event/3D006582B0CB56D3",
+      "ticket_url": "https://www.ticketmaster.com.mx/bohemia-94-rayito-colombiano-alberto-pedraza-mexico-19-02-2027/event/3D006582B0CB56D3",
+      "venue": "El Cantoral ",
+      "location": "Mexico, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
       ]
     },
     {
@@ -4624,6 +4515,21 @@
       "artist_display": "Caifanes",
       "url": "https://www.ticketmaster.com.mx/caifanes-ciudad-de-mexico-29-05-2027/event/3D006583067DDA3B",
       "ticket_url": "https://www.ticketmaster.com.mx/caifanes-ciudad-de-mexico-29-05-2027/event/3D006583067DDA3B",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-06-02",
+      "source": "ticketmaster",
+      "artists": [
+        "Kalimba"
+      ],
+      "artist_display": "Kalimba",
+      "url": "https://www.ticketmaster.com.mx/kalimba-ciudad-de-mexico-02-06-2027/event/3D00658AEC2D9A1F",
+      "ticket_url": "https://www.ticketmaster.com.mx/kalimba-ciudad-de-mexico-02-06-2027/event/3D00658AEC2D9A1F",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
