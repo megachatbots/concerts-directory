@@ -1,165 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-12T21:36:33.073852Z",
-  "total_concerts": 332,
+  "scraped_at": "2026-12-15T00:37:32.105673Z",
+  "total_concerts": 325,
   "concerts": [
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Concierto Despecho",
-        "Alicia Villarreal",
-        "Lucero",
-        "Daniela Romo",
-        "Mijares",
-        "Maria Jose",
-        "Yuri"
-      ],
-      "artist_display": "Concierto Despecho, Alicia Villarreal, Lucero, Daniela Romo, Mijares, Maria Jose, Yuri",
-      "url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
-      "ticket_url": "https://www.ticketmaster.com.mx/concierto-despecho-2026-ciudad-de-mexico-12-12-2026/event/3D00653AA8EC3F99",
-      "venue": "Estadio Alfredo Harp Helú",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Mercurio",
-        "Cabaret Lunario"
-      ],
-      "artist_display": "Mercurio, Cabaret Lunario",
-      "url": "https://www.ticketmaster.com.mx/mercurio-ciudad-de-mexico-12-12-2026/event/3D00657880D41099",
-      "ticket_url": "https://www.ticketmaster.com.mx/mercurio-ciudad-de-mexico-12-12-2026/event/3D00657880D41099",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Ricardo Balderas"
-      ],
-      "artist_display": "Ricardo Balderas",
-      "url": "https://www.ticketmaster.com.mx/ricardo-balderas-fantasia-de-navidad-mexico-12-12-2026/event/3D00652BAD774A84",
-      "ticket_url": "https://www.ticketmaster.com.mx/ricardo-balderas-fantasia-de-navidad-mexico-12-12-2026/event/3D00652BAD774A84",
-      "venue": "El Cantoral ",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Motel"
-      ],
-      "artist_display": "Motel",
-      "url": "https://www.ticketmaster.com.mx/motel-mexico-12-12-2026/event/1400649794A94CFA",
-      "ticket_url": "https://www.ticketmaster.com.mx/motel-mexico-12-12-2026/event/1400649794A94CFA",
-      "venue": "Teatro Metropolitan",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Bukis"
-      ],
-      "artist_display": "Los Bukis",
-      "url": "https://www.ticketmaster.com.mx/los-bukis-la-despedida-ciudad-de-mexico-12-12-2026/event/1400652FC5999159",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-bukis-la-despedida-ciudad-de-mexico-12-12-2026/event/1400652FC5999159",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Bukis"
-      ],
-      "artist_display": "Los Bukis",
-      "url": "https://www.ticketmaster.com.mx/los-bukis-zona-de-discapacidad-auditiva-ciudad-de-mexico-12-12-2026/event/1400652FB2ED705E",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-bukis-zona-de-discapacidad-auditiva-ciudad-de-mexico-12-12-2026/event/1400652FB2ED705E",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Terricolas De Nestor Daniel"
-      ],
-      "artist_display": "Los Terricolas De Nestor Daniel",
-      "url": "https://www.ticketmaster.com.mx/los-terricolas-y-jojo-jorge-falcon-mexico-12-12-2026/event/3D006543D36E8FA3",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-terricolas-y-jojo-jorge-falcon-mexico-12-12-2026/event/3D006543D36E8FA3",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Panchos"
-      ],
-      "artist_display": "Los Panchos",
-      "url": "https://www.ticketmaster.com.mx/los-panchos-sinfonico-mexico-13-12-2026/event/3D00651AE2ECC2B0",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-panchos-sinfonico-mexico-13-12-2026/event/3D00651AE2ECC2B0",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "source": "ticketmaster",
-      "artists": [
-        "San Venus"
-      ],
-      "artist_display": "San Venus",
-      "url": "https://www.ticketmaster.com.mx/san-venus-ciudad-de-mexico-13-12-2026/event/3D006528D65E6E24",
-      "ticket_url": "https://www.ticketmaster.com.mx/san-venus-ciudad-de-mexico-13-12-2026/event/3D006528D65E6E24",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "source": "ticketmaster",
-      "artists": [
-        "San Venus"
-      ],
-      "artist_display": "San Venus",
-      "url": "https://www.ticketmaster.com.mx/experiencia-mg-con-san-venus-sin-ciudad-de-mexico-13-12-2026/event/3D006531E27FA15C",
-      "ticket_url": "https://www.ticketmaster.com.mx/experiencia-mg-con-san-venus-sin-ciudad-de-mexico-13-12-2026/event/3D006531E27FA15C",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico"
-    },
     {
       "date": "2026-12-14",
       "source": "ticketmaster",
@@ -2644,6 +2488,22 @@
       ]
     },
     {
+      "date": "2027-03-04",
+      "source": "ticketmaster",
+      "artists": [
+        "Ovi"
+      ],
+      "artist_display": "Ovi",
+      "url": "https://www.ticketmaster.com.mx/ovi-friends-mexico-04-03-2027/event/14006582865B393C",
+      "ticket_url": "https://www.ticketmaster.com.mx/ovi-friends-mexico-04-03-2027/event/14006582865B393C",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Reggaeton"
+      ]
+    },
+    {
       "date": "2027-03-05",
       "source": "ticketmaster",
       "artists": [
@@ -4276,6 +4136,21 @@
       ]
     },
     {
+      "date": "2027-05-15",
+      "source": "ticketmaster",
+      "artists": [
+        "Nicho Hinojosa"
+      ],
+      "artist_display": "Nicho Hinojosa",
+      "url": "https://www.ticketmaster.com.mx/nicho-hinojosa-y-platanito-mexico-15-05-2027/event/3D0065898EBC35C5",
+      "ticket_url": "https://www.ticketmaster.com.mx/nicho-hinojosa-y-platanito-mexico-15-05-2027/event/3D0065898EBC35C5",
+      "venue": "La Maraka",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
       "date": "2027-05-16",
       "source": "ticketmaster",
       "artists": [
@@ -4489,6 +4364,22 @@
       "location": "Mexico, Ciudad de México, Mexico",
       "tags": [
         "Other"
+      ]
+    },
+    {
+      "date": "2027-05-28",
+      "source": "ticketmaster",
+      "artists": [
+        "Allison"
+      ],
+      "artist_display": "Allison",
+      "url": "https://www.ticketmaster.com.mx/allison-mexico-28-05-2027/event/1400657EA4114C89",
+      "ticket_url": "https://www.ticketmaster.com.mx/allison-mexico-28-05-2027/event/1400657EA4114C89",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Rock",
+        "Alternative Rock"
       ]
     },
     {
