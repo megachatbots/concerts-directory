@@ -1,225 +1,9 @@
 {
   "source": "songkick",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-15T00:37:29.859576Z",
-  "total_concerts": 250,
+  "scraped_at": "2026-12-18T12:00:18.397488Z",
+  "total_concerts": 341,
   "concerts": [
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Panteon Rococo"
-      ],
-      "artist_display": "Panteon Rococo",
-      "url": "https://www.songkick.com/concerts/43357114-panteon-rococo-at-estadio-gnp-seguros",
-      "venue": "Estadio GNP Seguros",
-      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
-      "location": "Estadio GNP Seguros,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Ely GuerraLa Texana and Caroh"
-      ],
-      "artist_display": "Ely GuerraLa Texana and Caroh",
-      "url": "https://www.songkick.com/concerts/43562139-ely-guerra-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Mousse T.Monsieur Van Pratt and Yasmin"
-      ],
-      "artist_display": "Mousse T.Monsieur Van Pratt and Yasmin",
-      "url": "https://www.songkick.com/concerts/43504596-mousse-t-at-foro-niebla",
-      "venue": "Foro Niebla",
-      "venue_url": "https://www.songkick.com/venues/4379084-foro-niebla",
-      "location": "Foro Niebla,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Comisario Pantera"
-      ],
-      "artist_display": "Comisario Pantera",
-      "url": "https://www.songkick.com/concerts/43471785-comisario-pantera-at-rockotitlan",
-      "venue": "Rockotitlán",
-      "venue_url": "https://www.songkick.com/venues/91351-rockotitlan",
-      "location": "Rockotitlán,Naucalpan, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Dulce López and ISAVELI LAINA"
-      ],
-      "artist_display": "Dulce López and ISAVELI LAINA",
-      "url": "https://www.songkick.com/concerts/43503047-dulce-lopez-at-teatro-maria-tereza-montoya",
-      "venue": "Teatro Maria Tereza Montoya",
-      "venue_url": "https://www.songkick.com/venues/4670455-teatro-maria-tereza-montoya",
-      "location": "Teatro Maria Tereza Montoya,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "Skates Mx"
-      ],
-      "artist_display": "Skates Mx",
-      "url": "https://www.songkick.com/concerts/43543441-skates-mx-at-gato-calavera",
-      "venue": "Gato Calavera",
-      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
-      "location": "Gato Calavera,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-26",
-      "source": "songkick",
-      "artists": [
-        "AntidopingOhmyjah Reggae and Ohmyjah"
-      ],
-      "artist_display": "AntidopingOhmyjah Reggae and Ohmyjah",
-      "url": "https://www.songkick.com/concerts/43558283-antidoping-at-foro-cultural-hilvana",
-      "venue": "Foro Cultural Hilvana",
-      "venue_url": "https://www.songkick.com/venues/4071029-foro-cultural-hilvana",
-      "location": "Foro Cultural Hilvana,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-27",
-      "source": "songkick",
-      "artists": [
-        "Dulce López and ISAVELI LAINA"
-      ],
-      "artist_display": "Dulce López and ISAVELI LAINA",
-      "url": "https://www.songkick.com/concerts/43503785-dulce-lopez-at-teatro-maria-tereza-montoya",
-      "venue": "Teatro Maria Tereza Montoya",
-      "venue_url": "https://www.songkick.com/venues/4670455-teatro-maria-tereza-montoya",
-      "location": "Teatro Maria Tereza Montoya,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-28",
-      "source": "songkick",
-      "artists": [
-        "MalcriadaMalcriada (MX), Japonica, Japónica mx, and japonica oficial"
-      ],
-      "artist_display": "MalcriadaMalcriada (MX), Japonica, Japónica mx, and japonica oficial",
-      "url": "https://www.songkick.com/concerts/43572952-malcriada-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-29",
-      "source": "songkick",
-      "artists": [
-        "Royal ClubDr. Krapula and Dr. Tritón"
-      ],
-      "artist_display": "Royal ClubDr. Krapula and Dr. Tritón",
-      "url": "https://www.songkick.com/concerts/43554959-royal-club-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-30",
-      "source": "songkick",
-      "artists": [
-        "Princesa Alba"
-      ],
-      "artist_display": "Princesa Alba",
-      "url": "https://www.songkick.com/concerts/43572953-princesa-alba-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-31",
-      "source": "songkick",
-      "artists": [
-        "Myriam"
-      ],
-      "artist_display": "Myriam",
-      "url": "https://www.songkick.com/concerts/43385789-myriam-at-la-maraka",
-      "venue": "La Maraka",
-      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
-      "location": "La Maraka,Mexico City, Mexico"
-    },
-    {
-      "date": "2026-12-31",
-      "source": "songkick",
-      "artists": [
-        "Mystery Affair"
-      ],
-      "artist_display": "Mystery Affair",
-      "url": "https://www.songkick.com/concerts/43559927-mystery-affair-at-bardo-speakeasy",
-      "venue": "Bardo Speakeasy",
-      "venue_url": "https://www.songkick.com/venues/4623849-bardo-speakeasy",
-      "location": "Bardo Speakeasy,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-02",
-      "source": "songkick",
-      "artists": [
-        "DorianKokó Cecé and Nacho Quirarte"
-      ],
-      "artist_display": "DorianKokó Cecé and Nacho Quirarte",
-      "url": "https://www.songkick.com/concerts/43572954-dorian-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-03",
-      "source": "songkick",
-      "artists": [
-        "Orquesta AnacaonaAnacaona and Marrasa"
-      ],
-      "artist_display": "Orquesta AnacaonaAnacaona and Marrasa",
-      "url": "https://www.songkick.com/concerts/43572955-orquesta-anacaona-at-zocalo",
-      "venue": "Zócalo",
-      "venue_url": "https://www.songkick.com/venues/102442-zocalo",
-      "location": "Zócalo,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-07",
-      "source": "songkick",
-      "artists": [
-        "Worakls"
-      ],
-      "artist_display": "Worakls",
-      "url": "https://www.songkick.com/concerts/43544613-worakls-at-looloo",
-      "venue": "LooLoo",
-      "venue_url": "https://www.songkick.com/venues/3769259-looloo",
-      "location": "LooLoo,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-08",
-      "source": "songkick",
-      "artists": [
-        "Secret AgentSys Malakian and Los Cowabungas"
-      ],
-      "artist_display": "Secret AgentSys Malakian and Los Cowabungas",
-      "url": "https://www.songkick.com/concerts/43502158-secret-agent-at-gato-calavera",
-      "venue": "Gato Calavera",
-      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
-      "location": "Gato Calavera,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-09",
-      "source": "songkick",
-      "artists": [
-        "Blaze Bayley"
-      ],
-      "artist_display": "Blaze Bayley",
-      "url": "https://www.songkick.com/concerts/43516633-blaze-bayley-at-foro-veintiocho",
-      "venue": "Foro Veintiocho",
-      "venue_url": "https://www.songkick.com/venues/4416868-foro-veintiocho",
-      "location": "Foro Veintiocho,Mexico City, Mexico"
-    },
     {
       "date": "2027-01-09",
       "source": "songkick",
@@ -368,6 +152,18 @@
       "date": "2027-01-15",
       "source": "songkick",
       "artists": [
+        "HipogrifosPERROFLECHA"
+      ],
+      "artist_display": "HipogrifosPERROFLECHA",
+      "url": "https://www.songkick.com/concerts/43582079-hipogrifos-at-pub-de-floki",
+      "venue": "Pub de Floki",
+      "venue_url": "https://www.songkick.com/venues/4590090-pub-de-floki",
+      "location": "Pub de Floki,Coacalco, Mexico"
+    },
+    {
+      "date": "2027-01-15",
+      "source": "songkick",
+      "artists": [
         "The Shelter (MX)Friend of a Friend"
       ],
       "artist_display": "The Shelter (MX)Friend of a Friend",
@@ -447,6 +243,18 @@
       "venue": "Donde Quieras Drinks (DQD)",
       "venue_url": "https://www.songkick.com/venues/3627079-donde-quieras-drinks",
       "location": "Donde Quieras Drinks (DQD),Ecatepec, Mexico"
+    },
+    {
+      "date": "2027-01-17",
+      "source": "songkick",
+      "artists": [
+        "DLD"
+      ],
+      "artist_display": "DLD",
+      "url": "https://www.songkick.com/concerts/43582135-dld-at-auditorio-alfredo-del-mazo",
+      "venue": "Auditorio Alfredo del Mazo",
+      "venue_url": "https://www.songkick.com/venues/2090404-auditorio-alfredo-del-mazo",
+      "location": "Auditorio Alfredo del Mazo,Nezahualcóyotl, Mexico"
     },
     {
       "date": "2027-01-18",
@@ -800,18 +608,6 @@
       "date": "2027-01-30",
       "source": "songkick",
       "artists": [
-        "Junior H"
-      ],
-      "artist_display": "Junior H",
-      "url": "https://www.songkick.com/concerts/43233270-junior-h-at-estadio-ciudad-de-los-deportes",
-      "venue": "Estadio Ciudad de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
-      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-01-30",
-      "source": "songkick",
-      "artists": [
         "Fuerza Regida"
       ],
       "artist_display": "Fuerza Regida",
@@ -905,16 +701,16 @@
       "location": "La Maraka,Mexico City, Mexico"
     },
     {
-      "date": "2027-01-31",
+      "date": "2027-01-30",
       "source": "songkick",
       "artists": [
-        "Junior H"
+        "Azermedoth Metal Fest III 2027Septicem, Rain in Blood, Thy Mist, Maledictvs, Sadovulvah, Daedalux, Oldeyetemple, and Luciferian Pact"
       ],
-      "artist_display": "Junior H",
-      "url": "https://www.songkick.com/concerts/43304581-junior-h-at-estadio-ciudad-de-los-deportes",
-      "venue": "Estadio Ciudad de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
-      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
+      "artist_display": "Azermedoth Metal Fest III 2027Septicem, Rain in Blood, Thy Mist, Maledictvs, Sadovulvah, Daedalux, Oldeyetemple, and Luciferian Pact",
+      "url": "https://www.songkick.com/festivals/3790044-azermedoth-metal-fest-iii/id/43256601-azermedoth-metal-fest-iii-2027",
+      "venue": "Zombie Diner Tlalpan",
+      "venue_url": "https://www.songkick.com/venues/4462163-zombie-diner-tlalpan",
+      "location": "Zombie Diner Tlalpan,Mexico City, Mexico"
     },
     {
       "date": "2027-01-31",
@@ -1136,13 +932,13 @@
       "date": "2027-02-05",
       "source": "songkick",
       "artists": [
-        "Andrés Suárez"
+        "Bostich & FussibleNortec Collective, Bostich, and Fussible"
       ],
-      "artist_display": "Andrés Suárez",
-      "url": "https://www.songkick.com/concerts/43212637-andres-suarez-at-teatro-metropolitan",
-      "venue": "Teatro Metropólitan",
-      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
-      "location": "Teatro Metropólitan,Mexico City, Mexico"
+      "artist_display": "Bostich & FussibleNortec Collective, Bostich, and Fussible",
+      "url": "https://www.songkick.com/concerts/43574337-bostich-and-fussible-at-bajo-circuito-multiforo-urbano",
+      "venue": "Bajo Circuito Multiforo Urbano",
+      "venue_url": "https://www.songkick.com/venues/4335163-bajo-circuito-multiforo-urbano",
+      "location": "Bajo Circuito Multiforo Urbano,Mexico City, Mexico"
     },
     {
       "date": "2027-02-05",
@@ -1256,6 +1052,18 @@
       "date": "2027-02-06",
       "source": "songkick",
       "artists": [
+        "Kora (CA)"
+      ],
+      "artist_display": "Kora (CA)",
+      "url": "https://www.songkick.com/concerts/43574329-kora-ca-at-ex-hacienda-de-san-pablo-de-enmedio",
+      "venue": "Ex Hacienda de San Pablo de Enmedio",
+      "venue_url": "https://www.songkick.com/venues/4597695-ex-hacienda-de-san-pablo-de-enmedio",
+      "location": "Ex Hacienda de San Pablo de Enmedio,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-02-06",
+      "source": "songkick",
+      "artists": [
         "Lorenzo Antonio"
       ],
       "artist_display": "Lorenzo Antonio",
@@ -1299,18 +1107,6 @@
       "venue": "Gran Recinto",
       "venue_url": "https://www.songkick.com/venues/3837629-gran-recinto",
       "location": "Gran Recinto,Tlalnepantla, Mexico"
-    },
-    {
-      "date": "2027-02-06",
-      "source": "songkick",
-      "artists": [
-        "Kora (CA)"
-      ],
-      "artist_display": "Kora (CA)",
-      "url": "https://www.songkick.com/concerts/43574329-kora-ca-at-ex-hacienda-de-san-pablo-de-enmedio",
-      "venue": "Ex Hacienda de San Pablo de Enmedio",
-      "venue_url": "https://www.songkick.com/venues/4597695-ex-hacienda-de-san-pablo-de-enmedio",
-      "location": "Ex Hacienda de San Pablo de Enmedio,Mexico City, Mexico"
     },
     {
       "date": "2027-02-07",
@@ -1364,18 +1160,6 @@
       "date": "2027-02-07",
       "source": "songkick",
       "artists": [
-        "D'espairsRay"
-      ],
-      "artist_display": "D'espairsRay",
-      "url": "https://www.songkick.com/concerts/43227461-despairsray-at-la-maraka",
-      "venue": "La Maraka",
-      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
-      "location": "La Maraka,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-02-07",
-      "source": "songkick",
-      "artists": [
         "MC Davo"
       ],
       "artist_display": "MC Davo",
@@ -1383,6 +1167,18 @@
       "venue": "Doppler",
       "venue_url": "https://www.songkick.com/venues/2928958-doppler",
       "location": "Doppler,Texcoco, Mexico"
+    },
+    {
+      "date": "2027-02-07",
+      "source": "songkick",
+      "artists": [
+        "D'espairsRay"
+      ],
+      "artist_display": "D'espairsRay",
+      "url": "https://www.songkick.com/concerts/43227461-despairsray-at-la-maraka",
+      "venue": "La Maraka",
+      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
+      "location": "La Maraka,Mexico City, Mexico"
     },
     {
       "date": "2027-02-09",
@@ -1556,6 +1352,18 @@
       "date": "2027-02-12",
       "source": "songkick",
       "artists": [
+        "Serbia"
+      ],
+      "artist_display": "Serbia",
+      "url": "https://www.songkick.com/concerts/43574641-serbia-at-gran-recinto",
+      "venue": "Gran Recinto",
+      "venue_url": "https://www.songkick.com/venues/3837629-gran-recinto",
+      "location": "Gran Recinto,Tlalnepantla, Mexico"
+    },
+    {
+      "date": "2027-02-12",
+      "source": "songkick",
+      "artists": [
         "Carlos Macias"
       ],
       "artist_display": "Carlos Macias",
@@ -1575,18 +1383,6 @@
       "venue": "Teatro Metropólitan",
       "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
       "location": "Teatro Metropólitan,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-02-12",
-      "source": "songkick",
-      "artists": [
-        "Serbia"
-      ],
-      "artist_display": "Serbia",
-      "url": "https://www.songkick.com/concerts/43574641-serbia-at-gran-recinto",
-      "venue": "Gran Recinto",
-      "venue_url": "https://www.songkick.com/venues/3837629-gran-recinto",
-      "location": "Gran Recinto,Tlalnepantla, Mexico"
     },
     {
       "date": "2027-02-13",
@@ -1940,18 +1736,6 @@
       "date": "2027-02-20",
       "source": "songkick",
       "artists": [
-        "Rebel CatsBloody Benders"
-      ],
-      "artist_display": "Rebel CatsBloody Benders",
-      "url": "https://www.songkick.com/concerts/43557110-rebel-cats-at-sala-black-pepsi-center-wtc",
-      "venue": "Sala Black Pepsi Center WTC",
-      "venue_url": "https://www.songkick.com/venues/4569973-sala-black-pepsi-center-wtc",
-      "location": "Sala Black Pepsi Center WTC,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-02-20",
-      "source": "songkick",
-      "artists": [
         "Zimple"
       ],
       "artist_display": "Zimple",
@@ -1959,6 +1743,18 @@
       "venue": "House of Vans",
       "venue_url": "https://www.songkick.com/venues/3083404-house-of-vans",
       "location": "House of Vans,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-02-20",
+      "source": "songkick",
+      "artists": [
+        "Rebel CatsBloody Benders"
+      ],
+      "artist_display": "Rebel CatsBloody Benders",
+      "url": "https://www.songkick.com/concerts/43557110-rebel-cats-at-sala-black-pepsi-center-wtc",
+      "venue": "Sala Black Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/4569973-sala-black-pepsi-center-wtc",
+      "location": "Sala Black Pepsi Center WTC,Mexico City, Mexico"
     },
     {
       "date": "2027-02-20",
@@ -1976,13 +1772,13 @@
       "date": "2027-02-20",
       "source": "songkick",
       "artists": [
-        "Ricardo Caballero"
+        "Argovia"
       ],
-      "artist_display": "Ricardo Caballero",
-      "url": "https://www.songkick.com/concerts/43478624-ricardo-caballero-at-la-maraka",
-      "venue": "La Maraka",
-      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
-      "location": "La Maraka,Mexico City, Mexico"
+      "artist_display": "Argovia",
+      "url": "https://www.songkick.com/concerts/43546723-argovia-at-rebel-rebel-el-club-del-rock-and-roll",
+      "venue": "Rebel Rebel / El Club del Rock & Roll",
+      "venue_url": "https://www.songkick.com/venues/4470855-rebel-rebel-el-club-del-rock-and-roll",
+      "location": "Rebel Rebel / El Club del Rock & Roll,Mexico City, Mexico"
     },
     {
       "date": "2027-02-20",
@@ -2000,21 +1796,21 @@
       "date": "2027-02-20",
       "source": "songkick",
       "artists": [
-        "Argovia"
+        "Aguadulce"
       ],
-      "artist_display": "Argovia",
-      "url": "https://www.songkick.com/concerts/43546723-argovia-at-rebel-rebel-el-club-del-rock-and-roll",
-      "venue": "Rebel Rebel / El Club del Rock & Roll",
-      "venue_url": "https://www.songkick.com/venues/4470855-rebel-rebel-el-club-del-rock-and-roll",
-      "location": "Rebel Rebel / El Club del Rock & Roll,Mexico City, Mexico"
+      "artist_display": "Aguadulce",
+      "url": "https://www.songkick.com/concerts/43576236-aguadulce-at-foro-indie-rocks",
+      "venue": "Foro Indie Rocks!",
+      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
+      "location": "Foro Indie Rocks!,Mexico City, Mexico"
     },
     {
       "date": "2027-02-20",
       "source": "songkick",
       "artists": [
-        "Festival Dängo 2027Kinky, Motel, Porter, Hello Seahorse!, Comisario Pantera, La Texana, Insite, and Resorte"
+        "Festival Dängo 2027Kinky, DLD, Motel, Porter, Hello Seahorse!, Comisario Pantera, La Texana, and Insite"
       ],
-      "artist_display": "Festival Dängo 2027Kinky, Motel, Porter, Hello Seahorse!, Comisario Pantera, La Texana, Insite, and Resorte",
+      "artist_display": "Festival Dängo 2027Kinky, DLD, Motel, Porter, Hello Seahorse!, Comisario Pantera, La Texana, and Insite",
       "url": "https://www.songkick.com/festivals/3697370-dango/id/43545217-festival-dngo-2027",
       "venue": "Rancho La Ventilla",
       "venue_url": "https://www.songkick.com/venues/2050234-rancho-la-ventilla",
@@ -2120,9 +1916,9 @@
       "date": "2027-02-25",
       "source": "songkick",
       "artists": [
-        "La Roux"
+        "La RouxKyle Dion"
       ],
-      "artist_display": "La Roux",
+      "artist_display": "La RouxKyle Dion",
       "url": "https://www.songkick.com/concerts/43430521-la-roux-at-pabellon-del-palacio-de-los-deportes",
       "venue": "Pabellón del Palacio de los Deportes",
       "venue_url": "https://www.songkick.com/venues/1551083-pabellon-del-palacio-de-los-deportes",
@@ -2240,6 +2036,18 @@
       "date": "2027-02-26",
       "source": "songkick",
       "artists": [
+        "Lupita D'Alessio"
+      ],
+      "artist_display": "Lupita D'Alessio",
+      "url": "https://www.songkick.com/concerts/43516902-lupita-dalessio-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-02-26",
+      "source": "songkick",
+      "artists": [
         "The Iron Maidens"
       ],
       "artist_display": "The Iron Maidens",
@@ -2252,25 +2060,13 @@
       "date": "2027-02-26",
       "source": "songkick",
       "artists": [
-        "Raul Di Blasio"
+        "Sad Breakfast"
       ],
-      "artist_display": "Raul Di Blasio",
-      "url": "https://www.songkick.com/concerts/43385790-raul-di-blasio-at-la-maraka",
-      "venue": "La Maraka",
-      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
-      "location": "La Maraka,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-02-26",
-      "source": "songkick",
-      "artists": [
-        "Lupita D'Alessio"
-      ],
-      "artist_display": "Lupita D'Alessio",
-      "url": "https://www.songkick.com/concerts/43516902-lupita-dalessio-at-auditorio-nacional",
-      "venue": "Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
-      "location": "Auditorio Nacional,Mexico City, Mexico"
+      "artist_display": "Sad Breakfast",
+      "url": "https://www.songkick.com/concerts/43579729-sad-breakfast-at-central-belgica",
+      "venue": "Central Bélgica",
+      "venue_url": "https://www.songkick.com/venues/4627316-central-belgica",
+      "location": "Central Bélgica,Mexico City, Mexico"
     },
     {
       "date": "2027-02-26",
@@ -2295,6 +2091,18 @@
       "venue": "Arena CDMX",
       "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
       "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-02-27",
+      "source": "songkick",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist_display": "Tame Impala",
+      "url": "https://www.songkick.com/concerts/43577995-tame-impala-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
     },
     {
       "date": "2027-02-27",
@@ -2379,18 +2187,6 @@
       "venue": "Foro Veintiocho",
       "venue_url": "https://www.songkick.com/venues/4416868-foro-veintiocho",
       "location": "Foro Veintiocho,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-02-27",
-      "source": "songkick",
-      "artists": [
-        "Lupita D'Alessio"
-      ],
-      "artist_display": "Lupita D'Alessio",
-      "url": "https://www.songkick.com/concerts/43544322-lupita-dalessio-at-auditorio-nacional",
-      "venue": "Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
-      "location": "Auditorio Nacional,Mexico City, Mexico"
     },
     {
       "date": "2027-02-27",
@@ -2501,6 +2297,18 @@
       "location": "Auditorio Nacional,Mexico City, Mexico"
     },
     {
+      "date": "2027-03-04",
+      "source": "songkick",
+      "artists": [
+        "Ovi"
+      ],
+      "artist_display": "Ovi",
+      "url": "https://www.songkick.com/concerts/43575186-ovi-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
       "date": "2027-03-05",
       "source": "songkick",
       "artists": [
@@ -2540,6 +2348,18 @@
       "date": "2027-03-05",
       "source": "songkick",
       "artists": [
+        "Bengala"
+      ],
+      "artist_display": "Bengala",
+      "url": "https://www.songkick.com/concerts/43574629-bengala-at-donde-quieras-drinks",
+      "venue": "Donde Quieras Drinks (DQD)",
+      "venue_url": "https://www.songkick.com/venues/3627079-donde-quieras-drinks",
+      "location": "Donde Quieras Drinks (DQD),Ecatepec, Mexico"
+    },
+    {
+      "date": "2027-03-05",
+      "source": "songkick",
+      "artists": [
         "Jacinto"
       ],
       "artist_display": "Jacinto",
@@ -2573,436 +2393,1708 @@
       "location": "Pepsi Center WTC,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-05",
+      "date": "2027-04-18",
       "source": "songkick",
       "artists": [
-        "Bengala"
+        "Chant Duplantier"
       ],
-      "artist_display": "Bengala",
-      "url": "https://www.songkick.com/concerts/43574629-bengala-at-donde-quieras-drinks",
-      "venue": "Donde Quieras Drinks (DQD)",
-      "venue_url": "https://www.songkick.com/venues/3627079-donde-quieras-drinks",
-      "location": "Donde Quieras Drinks (DQD),Ecatepec, Mexico"
+      "artist_display": "Chant Duplantier",
+      "url": "https://www.songkick.com/concerts/43565543-chant-duplantier-at-private-event",
+      "venue": "Private Event",
+      "venue_url": "https://www.songkick.com/venues/52033-private-event",
+      "location": "Private Event,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-05",
+      "date": "2027-04-19",
       "source": "songkick",
       "artists": [
-        "Love The 90s Mexico 2027Haddaway, Robin S, Corona, Black Box, Ultra Naté, Sonique, Whigfield, and Safri Duo"
+        "Chant Duplantier"
       ],
-      "artist_display": "Love The 90s Mexico 2027Haddaway, Robin S, Corona, Black Box, Ultra Naté, Sonique, Whigfield, and Safri Duo",
-      "url": "https://www.songkick.com/festivals/3734766-love-the-90s-mexico/id/43373052-love-the-90s-mexico-2027",
-      "venue": "Estadio Fray Nano de Beisbol",
-      "venue_url": "https://www.songkick.com/venues/4588267-estadio-fray-nano-de-beisbol",
-      "location": "Estadio Fray Nano de Beisbol,Mexico City, Mexico"
+      "artist_display": "Chant Duplantier",
+      "url": "https://www.songkick.com/concerts/43565544-chant-duplantier-at-private-event",
+      "venue": "Private Event",
+      "venue_url": "https://www.songkick.com/venues/52033-private-event",
+      "location": "Private Event,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-05",
+      "date": "2027-04-20",
       "source": "songkick",
       "artists": [
-        "Dollfest 2027Vondré, Las Decapitadas, Seiren, Fulgor, Stereo Animal, I Don't Wear Pink, and Yuno (MX)"
+        "Backstreet Boys"
       ],
-      "artist_display": "Dollfest 2027Vondré, Las Decapitadas, Seiren, Fulgor, Stereo Animal, I Don't Wear Pink, and Yuno (MX)",
-      "url": "https://www.songkick.com/festivals/3697301-dollfest/id/43507476-dollfest-2027",
-      "venue": "Gato Calavera",
-      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
-      "location": "Gato Calavera,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Interpol and Queens of the Stone AgeThe Black Angels"
-      ],
-      "artist_display": "Interpol and Queens of the Stone AgeThe Black Angels",
-      "url": "https://www.songkick.com/concerts/43421451-interpol-at-estadio-ciudad-de-los-deportes",
-      "venue": "Estadio Ciudad de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
-      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "SYMLJosé y el Toro"
-      ],
-      "artist_display": "SYMLJosé y el Toro",
-      "url": "https://www.songkick.com/concerts/43402784-syml-at-teatro-metropolitan",
-      "venue": "Teatro Metropólitan",
-      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
-      "location": "Teatro Metropólitan,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Arch Enemy"
-      ],
-      "artist_display": "Arch Enemy",
-      "url": "https://www.songkick.com/concerts/43538262-arch-enemy-at-pepsi-center-wtc",
-      "venue": "Pepsi Center WTC",
-      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
-      "location": "Pepsi Center WTC,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "El Trono de Mexico"
-      ],
-      "artist_display": "El Trono de Mexico",
-      "url": "https://www.songkick.com/concerts/43487184-el-trono-de-mexico-at-palacio-de-los-deportes",
-      "venue": "Palacio de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
-      "location": "Palacio de los Deportes,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Cecilio G"
-      ],
-      "artist_display": "Cecilio G",
-      "url": "https://www.songkick.com/concerts/43501630-cecilio-g-at-el-taller",
-      "venue": "El Taller",
-      "venue_url": "https://www.songkick.com/venues/4481818-el-taller",
-      "location": "El Taller,Cuautitlán Izcalli, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Hakuna Group Music"
-      ],
-      "artist_display": "Hakuna Group Music",
-      "url": "https://www.songkick.com/concerts/43502375-hakuna-group-music-at-auditorio-nacional",
-      "venue": "Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
-      "location": "Auditorio Nacional,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Cacomixtle"
-      ],
-      "artist_display": "Cacomixtle",
-      "url": "https://www.songkick.com/concerts/43527294-cacomixtle-at-foro-indie-rocks",
-      "venue": "Foro Indie Rocks!",
-      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
-      "location": "Foro Indie Rocks!,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Cosey MuellerLacquer"
-      ],
-      "artist_display": "Cosey MuellerLacquer",
-      "url": "https://www.songkick.com/concerts/43534948-cosey-mueller-at-el-desconocido",
-      "venue": "El Desconocido",
-      "venue_url": "https://www.songkick.com/venues/4641098-el-desconocido",
-      "location": "El Desconocido,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "Solitario Mondragón"
-      ],
-      "artist_display": "Solitario Mondragón",
-      "url": "https://www.songkick.com/concerts/43545520-solitario-mondragon-at-foro-clean-car",
-      "venue": "Foro Clean Car",
-      "venue_url": "https://www.songkick.com/venues/4672670-foro-clean-car",
-      "location": "Foro Clean Car,Ecatepec, Mexico"
-    },
-    {
-      "date": "2027-03-06",
-      "source": "songkick",
-      "artists": [
-        "I love Reggaeton 2027De La Ghetto, Kevin Roldan, Alexis y Fido, Ivy Queen, Trébol Clan, Jory Boy, Alexis & Fido, and Baby Rasta y Gringo"
-      ],
-      "artist_display": "I love Reggaeton 2027De La Ghetto, Kevin Roldan, Alexis y Fido, Ivy Queen, Trébol Clan, Jory Boy, Alexis & Fido, and Baby Rasta y Gringo",
-      "url": "https://www.songkick.com/festivals/3747840-i-love-reggaeton/id/43454127-i-love-reggaeton-2027",
-      "venue": "Estadio Fray Nano de Beisbol",
-      "venue_url": "https://www.songkick.com/venues/4588267-estadio-fray-nano-de-beisbol",
-      "location": "Estadio Fray Nano de Beisbol,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-09",
-      "source": "songkick",
-      "artists": [
-        "Vilma Palma e VampirosVilma Palma"
-      ],
-      "artist_display": "Vilma Palma e VampirosVilma Palma",
-      "url": "https://www.songkick.com/concerts/43536273-vilma-palma-e-vampiros-at-teatro-metropolitan",
-      "venue": "Teatro Metropólitan",
-      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
-      "location": "Teatro Metropólitan,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-09",
-      "source": "songkick",
-      "artists": [
-        "Los Calzones"
-      ],
-      "artist_display": "Los Calzones",
-      "url": "https://www.songkick.com/concerts/43535734-los-calzones-at-lunario-del-auditorio-nacional",
-      "venue": "Lunario Del Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
-      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-11",
-      "source": "songkick",
-      "artists": [
-        "Bad Religion"
-      ],
-      "artist_display": "Bad Religion",
-      "url": "https://www.songkick.com/concerts/43512874-bad-religion-at-pabellon-del-palacio-de-los-deportes",
-      "venue": "Pabellón del Palacio de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/1551083-pabellon-del-palacio-de-los-deportes",
-      "location": "Pabellón del Palacio de los Deportes,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-11",
-      "source": "songkick",
-      "artists": [
-        "BABYMONSTER"
-      ],
-      "artist_display": "BABYMONSTER",
-      "url": "https://www.songkick.com/concerts/43552825-babymonster-at-palacio-de-los-deportes",
-      "venue": "Palacio de los Deportes",
-      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
-      "location": "Palacio de los Deportes,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-11",
-      "source": "songkick",
-      "artists": [
-        "Lorelle Meets The Obsolete"
-      ],
-      "artist_display": "Lorelle Meets The Obsolete",
-      "url": "https://www.songkick.com/concerts/43559330-lorelle-meets-the-obsolete-at-fuck-off-room",
-      "venue": "FÜCK OFF ROOM",
-      "venue_url": "https://www.songkick.com/venues/4540201-fuck-off-room",
-      "location": "FÜCK OFF ROOM,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-12",
-      "source": "songkick",
-      "artists": [
-        "Adam BeyerJoris Voorn"
-      ],
-      "artist_display": "Adam BeyerJoris Voorn",
-      "url": "https://www.songkick.com/concerts/43571141-adam-beyer-at-fronton-bucareli",
-      "venue": "Fronton Bucareli",
-      "venue_url": "https://www.songkick.com/venues/4461516-fronton-bucareli",
-      "location": "Fronton Bucareli,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-12",
-      "source": "songkick",
-      "artists": [
-        "Cancer Bats"
-      ],
-      "artist_display": "Cancer Bats",
-      "url": "https://www.songkick.com/concerts/43499910-cancer-bats-at-gato-calavera",
-      "venue": "Gato Calavera",
-      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
-      "location": "Gato Calavera,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-12",
-      "source": "songkick",
-      "artists": [
-        "Belén Aguilera"
-      ],
-      "artist_display": "Belén Aguilera",
-      "url": "https://www.songkick.com/concerts/43180353-belen-aguilera-at-bajo-circuito-multiforo-urbano",
-      "venue": "Bajo Circuito Multiforo Urbano",
-      "venue_url": "https://www.songkick.com/venues/4335163-bajo-circuito-multiforo-urbano",
-      "location": "Bajo Circuito Multiforo Urbano,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-12",
-      "source": "songkick",
-      "artists": [
-        "Hot Freaks"
-      ],
-      "artist_display": "Hot Freaks",
-      "url": "https://www.songkick.com/concerts/43547261-hot-freaks-at-foro-indie-rocks",
-      "venue": "Foro Indie Rocks!",
-      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
-      "location": "Foro Indie Rocks!,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-12",
-      "source": "songkick",
-      "artists": [
-        "Manu Beker"
-      ],
-      "artist_display": "Manu Beker",
-      "url": "https://www.songkick.com/concerts/43560649-manu-beker-at-fuck-off-room",
-      "venue": "FÜCK OFF ROOM",
-      "venue_url": "https://www.songkick.com/venues/4540201-fuck-off-room",
-      "location": "FÜCK OFF ROOM,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-13",
-      "source": "songkick",
-      "artists": [
-        "Digitalism"
-      ],
-      "artist_display": "Digitalism",
-      "url": "https://www.songkick.com/concerts/43553848-digitalism-at-foro-indie-rocks",
-      "venue": "Foro Indie Rocks!",
-      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
-      "location": "Foro Indie Rocks!,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-13",
-      "source": "songkick",
-      "artists": [
-        "Edén Muñoz"
-      ],
-      "artist_display": "Edén Muñoz",
-      "url": "https://www.songkick.com/concerts/43535721-eden-munoz-at-monumental-plaza-de-toros-mexico",
-      "venue": "Monumental Plaza de Toros México",
-      "venue_url": "https://www.songkick.com/venues/67080-monumental-plaza-de-toros-mexico",
-      "location": "Monumental Plaza de Toros México,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-13",
-      "source": "songkick",
-      "artists": [
-        "CavaleraMax & Iggor Cavalera, Max e Iggor Cavalera, and Cavalera Conspiracy"
-      ],
-      "artist_display": "CavaleraMax & Iggor Cavalera, Max e Iggor Cavalera, and Cavalera Conspiracy",
-      "url": "https://www.songkick.com/concerts/43512413-cavalera-at-circo-volador",
-      "venue": "Circo Volador",
-      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
-      "location": "Circo Volador,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-13",
-      "source": "songkick",
-      "artists": [
-        "Nicho Hinojosa"
-      ],
-      "artist_display": "Nicho Hinojosa",
-      "url": "https://www.songkick.com/concerts/43550189-nicho-hinojosa-at-lunario-del-auditorio-nacional",
-      "venue": "Lunario Del Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
-      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
-    },
-    {
-      "date": "2027-03-13",
-      "source": "songkick",
-      "artists": [
-        "Vive Latino 2027Mötley Crüe, Kasabian, Placebo, Turnstile, Carla Morrison, Milo J, LATIN MAFIA, and Bacilos"
-      ],
-      "artist_display": "Vive Latino 2027Mötley Crüe, Kasabian, Placebo, Turnstile, Carla Morrison, Milo J, LATIN MAFIA, and Bacilos",
-      "url": "https://www.songkick.com/festivals/12951-vive-latino/id/43503659-vive-latino-2027",
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.songkick.com/concerts/43563744-backstreet-boys-at-estadio-gnp-seguros",
       "venue": "Estadio GNP Seguros",
       "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
       "location": "Estadio GNP Seguros,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-17",
+      "date": "2027-04-20",
       "source": "songkick",
       "artists": [
-        "Amaia"
+        "EmperorFaUST and Mortiis"
       ],
-      "artist_display": "Amaia",
-      "url": "https://www.songkick.com/concerts/43479811-amaia-at-lunario-del-auditorio-nacional",
-      "venue": "Lunario Del Auditorio Nacional",
-      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
-      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
+      "artist_display": "EmperorFaUST and Mortiis",
+      "url": "https://www.songkick.com/concerts/43464975-emperor-at-auditorio-bb",
+      "venue": "Auditorio BB",
+      "venue_url": "https://www.songkick.com/venues/1683588-auditorio-bb",
+      "location": "Auditorio BB,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-17",
+      "date": "2027-04-20",
       "source": "songkick",
       "artists": [
-        "Vomitory"
+        "Chant Duplantier"
       ],
-      "artist_display": "Vomitory",
-      "url": "https://www.songkick.com/concerts/43491405-vomitory-at-gato-calavera",
-      "venue": "Gato Calavera",
-      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
-      "location": "Gato Calavera,Mexico City, Mexico"
+      "artist_display": "Chant Duplantier",
+      "url": "https://www.songkick.com/concerts/43565545-chant-duplantier-at-private-event",
+      "venue": "Private Event",
+      "venue_url": "https://www.songkick.com/venues/52033-private-event",
+      "location": "Private Event,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-18",
+      "date": "2027-04-21",
       "source": "songkick",
       "artists": [
-        "Overkill"
+        "Backstreet Boys"
       ],
-      "artist_display": "Overkill",
-      "url": "https://www.songkick.com/concerts/43484671-overkill-at-circo-volador",
-      "venue": "Circo Volador",
-      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
-      "location": "Circo Volador,Mexico City, Mexico"
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.songkick.com/concerts/43566288-backstreet-boys-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-18",
+      "date": "2027-04-21",
       "source": "songkick",
       "artists": [
-        "Julio Preciado"
+        "Espinoza Paz"
       ],
-      "artist_display": "Julio Preciado",
-      "url": "https://www.songkick.com/concerts/43212633-julio-preciado-at-auditorio-nacional",
+      "artist_display": "Espinoza Paz",
+      "url": "https://www.songkick.com/concerts/43385339-espinoza-paz-at-auditorio-nacional",
       "venue": "Auditorio Nacional",
       "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
       "location": "Auditorio Nacional,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-18",
+      "date": "2027-04-21",
       "source": "songkick",
       "artists": [
-        "Ulrika Spacek"
+        "Chant Duplantier"
       ],
-      "artist_display": "Ulrika Spacek",
-      "url": "https://www.songkick.com/concerts/43560643-ulrika-spacek-at-fuck-off-room",
-      "venue": "FÜCK OFF ROOM",
-      "venue_url": "https://www.songkick.com/venues/4540201-fuck-off-room",
-      "location": "FÜCK OFF ROOM,Mexico City, Mexico"
+      "artist_display": "Chant Duplantier",
+      "url": "https://www.songkick.com/concerts/43565546-chant-duplantier-at-private-event",
+      "venue": "Private Event",
+      "venue_url": "https://www.songkick.com/venues/52033-private-event",
+      "location": "Private Event,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-18",
+      "date": "2027-04-22",
       "source": "songkick",
       "artists": [
-        "Azul Aimé"
+        "Chant Duplantier"
       ],
-      "artist_display": "Azul Aimé",
-      "url": "https://www.songkick.com/concerts/43541454-azul-aime-at-sala-sonora",
-      "venue": "Sala Sonora",
-      "venue_url": "https://www.songkick.com/venues/4646475-sala-sonora",
-      "location": "Sala Sonora,Mexico City, Mexico"
+      "artist_display": "Chant Duplantier",
+      "url": "https://www.songkick.com/concerts/43565547-chant-duplantier-at-private-event",
+      "venue": "Private Event",
+      "venue_url": "https://www.songkick.com/venues/52033-private-event",
+      "location": "Private Event,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-19",
+      "date": "2027-04-23",
       "source": "songkick",
       "artists": [
-        "JungleSports"
+        "Backstreet Boys"
       ],
-      "artist_display": "JungleSports",
-      "url": "https://www.songkick.com/concerts/43238491-jungle-at-palacio-de-los-deportes",
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.songkick.com/concerts/43566294-backstreet-boys-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-23",
+      "source": "songkick",
+      "artists": [
+        "Emmanuel"
+      ],
+      "artist_display": "Emmanuel",
+      "url": "https://www.songkick.com/concerts/43547648-emmanuel-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-23",
+      "source": "songkick",
+      "artists": [
+        "Victor Mendivil"
+      ],
+      "artist_display": "Victor Mendivil",
+      "url": "https://www.songkick.com/concerts/43560937-victor-mendivil-at-palacio-de-los-deportes",
       "venue": "Palacio de los Deportes",
       "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
       "location": "Palacio de los Deportes,Mexico City, Mexico"
     },
     {
-      "date": "2027-03-19",
+      "date": "2027-04-24",
       "source": "songkick",
       "artists": [
-        "Kanye WestYE"
+        "Backstreet Boys"
       ],
-      "artist_display": "Kanye WestYE",
-      "url": "https://www.songkick.com/concerts/43535731-kanye-west-at-estadio-banorte",
-      "venue": "Estadio Banorte",
-      "venue_url": "https://www.songkick.com/venues/52265-estadio-banorte",
-      "location": "Estadio Banorte,Mexico City, Mexico"
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.songkick.com/concerts/43569880-backstreet-boys-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-24",
+      "source": "songkick",
+      "artists": [
+        "David Bisbal"
+      ],
+      "artist_display": "David Bisbal",
+      "url": "https://www.songkick.com/concerts/43557522-david-bisbal-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-24",
+      "source": "songkick",
+      "artists": [
+        "CD9"
+      ],
+      "artist_display": "CD9",
+      "url": "https://www.songkick.com/concerts/43430155-cd9-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-24",
+      "source": "songkick",
+      "artists": [
+        "Alcalá Norte"
+      ],
+      "artist_display": "Alcalá Norte",
+      "url": "https://www.songkick.com/concerts/43237245-alcala-norte-at-foro-puebla",
+      "venue": "Foro Puebla",
+      "venue_url": "https://www.songkick.com/venues/4506135-foro-puebla",
+      "location": "Foro Puebla,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-24",
+      "source": "songkick",
+      "artists": [
+        "Pedro Capo"
+      ],
+      "artist_display": "Pedro Capo",
+      "url": "https://www.songkick.com/concerts/43489793-pedro-capo-at-lunario-del-auditorio-nacional",
+      "venue": "Lunario Del Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
+      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-24",
+      "source": "songkick",
+      "artists": [
+        "Juan Solo"
+      ],
+      "artist_display": "Juan Solo",
+      "url": "https://www.songkick.com/concerts/43507512-juan-solo-at-foro-la-paz",
+      "venue": "Foro La Paz",
+      "venue_url": "https://www.songkick.com/venues/4471031-foro-la-paz",
+      "location": "Foro La Paz,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-25",
+      "source": "songkick",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "artist_display": "Backstreet Boys",
+      "url": "https://www.songkick.com/concerts/43571391-backstreet-boys-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-26",
+      "source": "songkick",
+      "artists": [
+        "Silvio Rodríguez"
+      ],
+      "artist_display": "Silvio Rodríguez",
+      "url": "https://www.songkick.com/concerts/43414410-silvio-rodriguez-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-27",
+      "source": "songkick",
+      "artists": [
+        "Silvio Rodríguez"
+      ],
+      "artist_display": "Silvio Rodríguez",
+      "url": "https://www.songkick.com/concerts/43425104-silvio-rodriguez-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-30",
+      "source": "songkick",
+      "artists": [
+        "Till Lindemann"
+      ],
+      "artist_display": "Till Lindemann",
+      "url": "https://www.songkick.com/concerts/43512877-till-lindemann-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-30",
+      "source": "songkick",
+      "artists": [
+        "Floor Jansen"
+      ],
+      "artist_display": "Floor Jansen",
+      "url": "https://www.songkick.com/concerts/43452408-floor-jansen-at-auditorio-bb",
+      "venue": "Auditorio BB",
+      "venue_url": "https://www.songkick.com/venues/1683588-auditorio-bb",
+      "location": "Auditorio BB,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-30",
+      "source": "songkick",
+      "artists": [
+        "The Dears"
+      ],
+      "artist_display": "The Dears",
+      "url": "https://www.songkick.com/concerts/43531604-dears-at-bajo-circuito-multiforo-urbano",
+      "venue": "Bajo Circuito Multiforo Urbano",
+      "venue_url": "https://www.songkick.com/venues/4335163-bajo-circuito-multiforo-urbano",
+      "location": "Bajo Circuito Multiforo Urbano,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-04-30",
+      "source": "songkick",
+      "artists": [
+        "Lng/Sht"
+      ],
+      "artist_display": "Lng/Sht",
+      "url": "https://www.songkick.com/concerts/43502227-lngsht-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "KygoAlesso and Ian Asher"
+      ],
+      "artist_display": "KygoAlesso and Ian Asher",
+      "url": "https://www.songkick.com/concerts/43491475-kygo-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "KK's PriestBeast In Black and Tailgunner"
+      ],
+      "artist_display": "KK's PriestBeast In Black and Tailgunner",
+      "url": "https://www.songkick.com/concerts/43402628-kks-priest-at-circo-volador",
+      "venue": "Circo Volador",
+      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
+      "location": "Circo Volador,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "The Dears"
+      ],
+      "artist_display": "The Dears",
+      "url": "https://www.songkick.com/concerts/43531589-dears-at-bajo-circuito-multiforo-urbano",
+      "venue": "Bajo Circuito Multiforo Urbano",
+      "venue_url": "https://www.songkick.com/venues/4335163-bajo-circuito-multiforo-urbano",
+      "location": "Bajo Circuito Multiforo Urbano,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "Agris"
+      ],
+      "artist_display": "Agris",
+      "url": "https://www.songkick.com/concerts/43556527-agris-at-foro-la-paz",
+      "venue": "Foro La Paz",
+      "venue_url": "https://www.songkick.com/venues/4471031-foro-la-paz",
+      "location": "Foro La Paz,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "Sonorama Ribera 2027La Casa Azul, Mikel Erentxun, Angel Stanich, Sanguijuelas del Guadiana, MERINO, Comandante Twin, Sobrezero, and Whisky Caravan"
+      ],
+      "artist_display": "Sonorama Ribera 2027La Casa Azul, Mikel Erentxun, Angel Stanich, Sanguijuelas del Guadiana, MERINO, Comandante Twin, Sobrezero, and Whisky Caravan",
+      "url": "https://www.songkick.com/festivals/911194-sonorama-ribera/id/43274207-sonorama-ribera-2027",
+      "venue": "Velódromo Olímpico",
+      "venue_url": "https://www.songkick.com/venues/451101-velodromo-olimpico",
+      "location": "Velódromo Olímpico,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-01",
+      "source": "songkick",
+      "artists": [
+        "México Black Metal Chaos Fest 2027Lifelover, Thy Light, Dödsrit, Lamp of Murmuur, Night, Ultima Necat, and Invocatio"
+      ],
+      "artist_display": "México Black Metal Chaos Fest 2027Lifelover, Thy Light, Dödsrit, Lamp of Murmuur, Night, Ultima Necat, and Invocatio",
+      "url": "https://www.songkick.com/festivals/3453737-mexico-black-metal-chaos-fest/id/43443529-mxico-black-metal-chaos-fest-2027",
+      "venue": "Foro Veintiocho",
+      "venue_url": "https://www.songkick.com/venues/4416868-foro-veintiocho",
+      "location": "Foro Veintiocho,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-05",
+      "source": "songkick",
+      "artists": [
+        "Santos Bravos"
+      ],
+      "artist_display": "Santos Bravos",
+      "url": "https://www.songkick.com/concerts/43571396-santos-bravos-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-06",
+      "source": "songkick",
+      "artists": [
+        "Lng/Sht"
+      ],
+      "artist_display": "Lng/Sht",
+      "url": "https://www.songkick.com/concerts/43502228-lngsht-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-07",
+      "source": "songkick",
+      "artists": [
+        "NickelbackDon Broco"
+      ],
+      "artist_display": "NickelbackDon Broco",
+      "url": "https://www.songkick.com/concerts/43455988-nickelback-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-07",
+      "source": "songkick",
+      "artists": [
+        "Niall Horan"
+      ],
+      "artist_display": "Niall Horan",
+      "url": "https://www.songkick.com/concerts/43438672-niall-horan-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-07",
+      "source": "songkick",
+      "artists": [
+        "Centimillimental"
+      ],
+      "artist_display": "Centimillimental",
+      "url": "https://www.songkick.com/concerts/43516242-centimillimental-at-circo-volador",
+      "venue": "Circo Volador",
+      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
+      "location": "Circo Volador,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-07",
+      "source": "songkick",
+      "artists": [
+        "Lng/Sht"
+      ],
+      "artist_display": "Lng/Sht",
+      "url": "https://www.songkick.com/concerts/43502229-lngsht-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-07",
+      "source": "songkick",
+      "artists": [
+        "The Soulcasters"
+      ],
+      "artist_display": "The Soulcasters",
+      "url": "https://www.songkick.com/concerts/43561740-soulcasters-at-foro-indie-rocks",
+      "venue": "Foro Indie Rocks!",
+      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
+      "location": "Foro Indie Rocks!,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "David Guetta"
+      ],
+      "artist_display": "David Guetta",
+      "url": "https://www.songkick.com/concerts/43496143-david-guetta-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Junior H"
+      ],
+      "artist_display": "Junior H",
+      "url": "https://www.songkick.com/concerts/43233270-junior-h-at-estadio-ciudad-de-los-deportes",
+      "venue": "Estadio Ciudad de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
+      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Damien Rice"
+      ],
+      "artist_display": "Damien Rice",
+      "url": "https://www.songkick.com/concerts/43469496-damien-rice-at-auditorio-bb",
+      "venue": "Auditorio BB",
+      "venue_url": "https://www.songkick.com/venues/1683588-auditorio-bb",
+      "location": "Auditorio BB,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Hammerfall"
+      ],
+      "artist_display": "Hammerfall",
+      "url": "https://www.songkick.com/concerts/43445262-hammerfall-at-circo-volador",
+      "venue": "Circo Volador",
+      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
+      "location": "Circo Volador,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Niall Horan"
+      ],
+      "artist_display": "Niall Horan",
+      "url": "https://www.songkick.com/concerts/43458377-niall-horan-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Edith Marquez"
+      ],
+      "artist_display": "Edith Marquez",
+      "url": "https://www.songkick.com/concerts/43479819-edith-marquez-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Lng/Sht"
+      ],
+      "artist_display": "Lng/Sht",
+      "url": "https://www.songkick.com/concerts/43502230-lngsht-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-08",
+      "source": "songkick",
+      "artists": [
+        "Punkytud 2027Los Suziox, Moratory, and St. Mincer"
+      ],
+      "artist_display": "Punkytud 2027Los Suziox, Moratory, and St. Mincer",
+      "url": "https://www.songkick.com/festivals/3431522-punkytud/id/43554967-punkytud-2027",
+      "venue": "Centro Recreativo Los Pinos",
+      "venue_url": "https://www.songkick.com/venues/4097614-centro-recreativo-los-pinos",
+      "location": "Centro Recreativo Los Pinos,Tepotzotlán, Mexico"
+    },
+    {
+      "date": "2027-05-09",
+      "source": "songkick",
+      "artists": [
+        "Junior H"
+      ],
+      "artist_display": "Junior H",
+      "url": "https://www.songkick.com/concerts/43304581-junior-h-at-estadio-ciudad-de-los-deportes",
+      "venue": "Estadio Ciudad de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
+      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-09",
+      "source": "songkick",
+      "artists": [
+        "Lng/Sht"
+      ],
+      "artist_display": "Lng/Sht",
+      "url": "https://www.songkick.com/concerts/43502231-lngsht-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-09",
+      "source": "songkick",
+      "artists": [
+        "Pimpinela"
+      ],
+      "artist_display": "Pimpinela",
+      "url": "https://www.songkick.com/concerts/43502369-pimpinela-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-10",
+      "source": "songkick",
+      "artists": [
+        "El Consorcio"
+      ],
+      "artist_display": "El Consorcio",
+      "url": "https://www.songkick.com/concerts/43475356-el-consorcio-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-10",
+      "source": "songkick",
+      "artists": [
+        "Gipsy Kings by André ReyesAndré Reyes"
+      ],
+      "artist_display": "Gipsy Kings by André ReyesAndré Reyes",
+      "url": "https://www.songkick.com/concerts/43536275-gipsy-kings-by-andre-reyes-at-la-maraka",
+      "venue": "La Maraka",
+      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
+      "location": "La Maraka,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-12",
+      "source": "songkick",
+      "artists": [
+        "The Cruel Intentions"
+      ],
+      "artist_display": "The Cruel Intentions",
+      "url": "https://www.songkick.com/concerts/43397113-cruel-intentions-at-foro-1869",
+      "venue": "Foro 1869",
+      "venue_url": "https://www.songkick.com/venues/3826719-foro-1869",
+      "location": "Foro 1869,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-12",
+      "source": "songkick",
+      "artists": [
+        "An Cafe"
+      ],
+      "artist_display": "An Cafe",
+      "url": "https://www.songkick.com/concerts/43545275-an-cafe-at-foro-1869",
+      "venue": "Foro 1869",
+      "venue_url": "https://www.songkick.com/venues/3826719-foro-1869",
+      "location": "Foro 1869,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-13",
+      "source": "songkick",
+      "artists": [
+        "Phoebe BridgersChristian Lee Hutson"
+      ],
+      "artist_display": "Phoebe BridgersChristian Lee Hutson",
+      "url": "https://www.songkick.com/concerts/43515137-phoebe-bridgers-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-13",
+      "source": "songkick",
+      "artists": [
+        "La Dispute"
+      ],
+      "artist_display": "La Dispute",
+      "url": "https://www.songkick.com/concerts/43535914-la-dispute-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-14",
+      "source": "songkick",
+      "artists": [
+        "Agnes Obel"
+      ],
+      "artist_display": "Agnes Obel",
+      "url": "https://www.songkick.com/concerts/43462483-agnes-obel-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-14",
+      "source": "songkick",
+      "artists": [
+        "Kittie"
+      ],
+      "artist_display": "Kittie",
+      "url": "https://www.songkick.com/concerts/43547298-kittie-at-foro-teambro",
+      "venue": "Foro Teambro",
+      "venue_url": "https://www.songkick.com/venues/4378754-foro-teambro",
+      "location": "Foro Teambro,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-14",
+      "source": "songkick",
+      "artists": [
+        "El Mató a un Policía Motorizado"
+      ],
+      "artist_display": "El Mató a un Policía Motorizado",
+      "url": "https://www.songkick.com/concerts/43522649-el-mato-a-un-policia-motorizado-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-15",
+      "source": "songkick",
+      "artists": [
+        "Paulo Londra"
+      ],
+      "artist_display": "Paulo Londra",
+      "url": "https://www.songkick.com/concerts/43547649-paulo-londra-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-15",
+      "source": "songkick",
+      "artists": [
+        "Los Rumberos De MassachusettsLos Rumberos"
+      ],
+      "artist_display": "Los Rumberos De MassachusettsLos Rumberos",
+      "url": "https://www.songkick.com/concerts/43547651-los-rumberos-de-massachusetts-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-15",
+      "source": "songkick",
+      "artists": [
+        "EL HARAGAN Y COMPAÑIAHaragan Y Cia., Haragan Y Compania, El Haragan, Haragan, and Los Cogelones"
+      ],
+      "artist_display": "EL HARAGAN Y COMPAÑIAHaragan Y Cia., Haragan Y Compania, El Haragan, Haragan, and Los Cogelones",
+      "url": "https://www.songkick.com/concerts/43547481-el-haragan-y-compania-at-centro-civico",
+      "venue": "Centro Civico",
+      "venue_url": "https://www.songkick.com/venues/127745-centro-civico",
+      "location": "Centro Civico,Ecatepec, Mexico"
+    },
+    {
+      "date": "2027-05-16",
+      "source": "songkick",
+      "artists": [
+        "Jay Wheeler"
+      ],
+      "artist_display": "Jay Wheeler",
+      "url": "https://www.songkick.com/concerts/43449869-jay-wheeler-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-18",
+      "source": "songkick",
+      "artists": [
+        "Mass of the Fermenting Dregs"
+      ],
+      "artist_display": "Mass of the Fermenting Dregs",
+      "url": "https://www.songkick.com/concerts/43367659-mass-of-the-fermenting-dregs-at-orbe",
+      "venue": "Orbe",
+      "venue_url": "https://www.songkick.com/venues/1396323-orbe",
+      "location": "Orbe,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-19",
+      "source": "songkick",
+      "artists": [
+        "GoGo Penguin"
+      ],
+      "artist_display": "GoGo Penguin",
+      "url": "https://www.songkick.com/concerts/43574280-gogo-penguin-at-foro-indie-rocks",
+      "venue": "Foro Indie Rocks!",
+      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
+      "location": "Foro Indie Rocks!,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-20",
+      "source": "songkick",
+      "artists": [
+        "Hija de la Luna and Mecano"
+      ],
+      "artist_display": "Hija de la Luna and Mecano",
+      "url": "https://www.songkick.com/concerts/43294513-hija-de-la-luna-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "Feid"
+      ],
+      "artist_display": "Feid",
+      "url": "https://www.songkick.com/concerts/43504161-feid-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "The Limiñanas"
+      ],
+      "artist_display": "The Limiñanas",
+      "url": "https://www.songkick.com/concerts/43168757-liminanas-at-foro-indie-rocks",
+      "venue": "Foro Indie Rocks!",
+      "venue_url": "https://www.songkick.com/venues/1859763-foro-indie-rocks",
+      "location": "Foro Indie Rocks!,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "Ricky Montgomery"
+      ],
+      "artist_display": "Ricky Montgomery",
+      "url": "https://www.songkick.com/concerts/43502263-ricky-montgomery-at-lunario-del-auditorio-nacional",
+      "venue": "Lunario Del Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
+      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "Ricky Montgomery"
+      ],
+      "artist_display": "Ricky Montgomery",
+      "url": "https://www.songkick.com/concerts/43577996-ricky-montgomery-at-lunario-del-auditorio-nacional",
+      "venue": "Lunario Del Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
+      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "Hello Seahorse!"
+      ],
+      "artist_display": "Hello Seahorse!",
+      "url": "https://www.songkick.com/concerts/43560938-hello-seahorse-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-21",
+      "source": "songkick",
+      "artists": [
+        "José Madero"
+      ],
+      "artist_display": "José Madero",
+      "url": "https://www.songkick.com/concerts/43497406-jose-madero-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "Mon Laferte"
+      ],
+      "artist_display": "Mon Laferte",
+      "url": "https://www.songkick.com/concerts/43540464-mon-laferte-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "Feid"
+      ],
+      "artist_display": "Feid",
+      "url": "https://www.songkick.com/concerts/43510248-feid-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "José Madero"
+      ],
+      "artist_display": "José Madero",
+      "url": "https://www.songkick.com/concerts/43497407-jose-madero-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "HENGE"
+      ],
+      "artist_display": "HENGE",
+      "url": "https://www.songkick.com/concerts/43269636-henge-at-foro-veintiocho",
+      "venue": "Foro Veintiocho",
+      "venue_url": "https://www.songkick.com/venues/4416868-foro-veintiocho",
+      "location": "Foro Veintiocho,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "Slomosa"
+      ],
+      "artist_display": "Slomosa",
+      "url": "https://www.songkick.com/concerts/43552300-slomosa-at-multiforo-alicia",
+      "venue": "Multiforo Alicia",
+      "venue_url": "https://www.songkick.com/venues/120456-multiforo-alicia",
+      "location": "Multiforo Alicia,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-22",
+      "source": "songkick",
+      "artists": [
+        "HadadanzaFYR"
+      ],
+      "artist_display": "HadadanzaFYR",
+      "url": "https://www.songkick.com/concerts/43234140-hadadanza-at-circo-volador",
+      "venue": "Circo Volador",
+      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
+      "location": "Circo Volador,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-23",
+      "source": "songkick",
+      "artists": [
+        "Feid"
+      ],
+      "artist_display": "Feid",
+      "url": "https://www.songkick.com/concerts/43515134-feid-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-25",
+      "source": "songkick",
+      "artists": [
+        "Grupo Bryndis"
+      ],
+      "artist_display": "Grupo Bryndis",
+      "url": "https://www.songkick.com/concerts/43527542-grupo-bryndis-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-27",
+      "source": "songkick",
+      "artists": [
+        "Carolina Ross"
+      ],
+      "artist_display": "Carolina Ross",
+      "url": "https://www.songkick.com/concerts/43341362-carolina-ross-at-lunario-del-auditorio-nacional",
+      "venue": "Lunario Del Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/80204-lunario-del-auditorio-nacional",
+      "location": "Lunario Del Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-27",
+      "source": "songkick",
+      "artists": [
+        "Ara Malikian"
+      ],
+      "artist_display": "Ara Malikian",
+      "url": "https://www.songkick.com/concerts/43400065-ara-malikian-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-28",
+      "source": "songkick",
+      "artists": [
+        "Kenia Os"
+      ],
+      "artist_display": "Kenia Os",
+      "url": "https://www.songkick.com/concerts/43552831-kenia-os-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-28",
+      "source": "songkick",
+      "artists": [
+        "Allison"
+      ],
+      "artist_display": "Allison",
+      "url": "https://www.songkick.com/concerts/43575189-allison-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-29",
+      "source": "songkick",
+      "artists": [
+        "Caifanes"
+      ],
+      "artist_display": "Caifanes",
+      "url": "https://www.songkick.com/concerts/43557521-caifanes-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-29",
+      "source": "songkick",
+      "artists": [
+        "Diego El Cigala"
+      ],
+      "artist_display": "Diego El Cigala",
+      "url": "https://www.songkick.com/concerts/43567301-diego-el-cigala-at-teatro-de-la-ciudad-esperanza-iris",
+      "venue": "Teatro de la Ciudad Esperanza Iris",
+      "venue_url": "https://www.songkick.com/venues/2182854-teatro-de-la-ciudad-esperanza-iris",
+      "location": "Teatro de la Ciudad Esperanza Iris,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-05-29",
+      "source": "songkick",
+      "artists": [
+        "Diem"
+      ],
+      "artist_display": "Diem",
+      "url": "https://www.songkick.com/concerts/43554613-diem-at-foro-la-paz",
+      "venue": "Foro La Paz",
+      "venue_url": "https://www.songkick.com/venues/4471031-foro-la-paz",
+      "location": "Foro La Paz,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-02",
+      "source": "songkick",
+      "artists": [
+        "Kalimba"
+      ],
+      "artist_display": "Kalimba",
+      "url": "https://www.songkick.com/concerts/43571848-kalimba-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-03",
+      "source": "songkick",
+      "artists": [
+        "Within Temptation"
+      ],
+      "artist_display": "Within Temptation",
+      "url": "https://www.songkick.com/concerts/43544321-within-temptation-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-03",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43561383-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-05",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43561378-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-05",
+      "source": "songkick",
+      "artists": [
+        "Beth Gibbons"
+      ],
+      "artist_display": "Beth Gibbons",
+      "url": "https://www.songkick.com/concerts/43522652-beth-gibbons-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-05",
+      "source": "songkick",
+      "artists": [
+        "Lasso"
+      ],
+      "artist_display": "Lasso",
+      "url": "https://www.songkick.com/concerts/43536270-lasso-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-06",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43566300-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-06",
+      "source": "songkick",
+      "artists": [
+        "EquilibriumSense of Noise"
+      ],
+      "artist_display": "EquilibriumSense of Noise",
+      "url": "https://www.songkick.com/concerts/43466979-equilibrium-at-gato-calavera",
+      "venue": "Gato Calavera",
+      "venue_url": "https://www.songkick.com/venues/1385981-gato-calavera",
+      "location": "Gato Calavera,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-09",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43569873-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-09",
+      "source": "songkick",
+      "artists": [
+        "Midnight Generation"
+      ],
+      "artist_display": "Midnight Generation",
+      "url": "https://www.songkick.com/concerts/43504159-midnight-generation-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-09",
+      "source": "songkick",
+      "artists": [
+        "Gloria Gaynor"
+      ],
+      "artist_display": "Gloria Gaynor",
+      "url": "https://www.songkick.com/concerts/43566024-gloria-gaynor-at-hipodromo-de-las-americas",
+      "venue": "Hipódromo de las Américas",
+      "venue_url": "https://www.songkick.com/venues/753726-hipodromo-de-las-americas",
+      "location": "Hipódromo de las Américas,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-11",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43569882-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-12",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43569876-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-12",
+      "source": "songkick",
+      "artists": [
+        "Blnko"
+      ],
+      "artist_display": "Blnko",
+      "url": "https://www.songkick.com/concerts/43560939-blnko-at-pabellon-del-palacio-de-los-deportes",
+      "venue": "Pabellón del Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/1551083-pabellon-del-palacio-de-los-deportes",
+      "location": "Pabellón del Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-14",
+      "source": "songkick",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.songkick.com/concerts/43580411-luis-miguel-at-estadio-gnp-seguros",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-16",
+      "source": "songkick",
+      "artists": [
+        "She Past Away"
+      ],
+      "artist_display": "She Past Away",
+      "url": "https://www.songkick.com/concerts/43519101-she-past-away-at-auditorio-bb",
+      "venue": "Auditorio BB",
+      "venue_url": "https://www.songkick.com/venues/1683588-auditorio-bb",
+      "location": "Auditorio BB,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-16",
+      "source": "songkick",
+      "artists": [
+        "Edwin Luna y La Trakalosa de Monterrey"
+      ],
+      "artist_display": "Edwin Luna y La Trakalosa de Monterrey",
+      "url": "https://www.songkick.com/concerts/43358704-edwin-luna-y-la-trakalosa-de-monterrey-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-19",
+      "source": "songkick",
+      "artists": [
+        "Rubytates"
+      ],
+      "artist_display": "Rubytates",
+      "url": "https://www.songkick.com/concerts/43484749-rubytates-at-teatro-metropolitan",
+      "venue": "Teatro Metropólitan",
+      "venue_url": "https://www.songkick.com/venues/44395-teatro-metropolitan",
+      "location": "Teatro Metropólitan,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-06-20",
+      "source": "songkick",
+      "artists": [
+        "Congreso de Metanoia México 2027Metanoia"
+      ],
+      "artist_display": "Congreso de Metanoia México 2027Metanoia",
+      "url": "https://www.songkick.com/festivals/3812028-congreso-de-metanoia-mexico/id/43493497-congreso-de-metanoia-mxico-2027",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-08",
+      "source": "songkick",
+      "artists": [
+        "La Oreja de Van Gogh"
+      ],
+      "artist_display": "La Oreja de Van Gogh",
+      "url": "https://www.songkick.com/concerts/43454724-la-oreja-de-van-gogh-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-09",
+      "source": "songkick",
+      "artists": [
+        "La Oreja de Van Gogh"
+      ],
+      "artist_display": "La Oreja de Van Gogh",
+      "url": "https://www.songkick.com/concerts/43454722-la-oreja-de-van-gogh-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-10",
+      "source": "songkick",
+      "artists": [
+        "La Oreja de Van Gogh"
+      ],
+      "artist_display": "La Oreja de Van Gogh",
+      "url": "https://www.songkick.com/concerts/43479818-la-oreja-de-van-gogh-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-10",
+      "source": "songkick",
+      "artists": [
+        "Sho-Hai"
+      ],
+      "artist_display": "Sho-Hai",
+      "url": "https://www.songkick.com/concerts/43498122-shohai-at-pabellon-del-palacio-de-los-deportes",
+      "venue": "Pabellón del Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/1551083-pabellon-del-palacio-de-los-deportes",
+      "location": "Pabellón del Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-24",
+      "source": "songkick",
+      "artists": [
+        "Victor García"
+      ],
+      "artist_display": "Victor García",
+      "url": "https://www.songkick.com/concerts/43387597-victor-garcia-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-07-31",
+      "source": "songkick",
+      "artists": [
+        "Thrice"
+      ],
+      "artist_display": "Thrice",
+      "url": "https://www.songkick.com/concerts/43582103-thrice-at-circo-volador",
+      "venue": "Circo Volador",
+      "venue_url": "https://www.songkick.com/venues/49859-circo-volador",
+      "location": "Circo Volador,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-08-07",
+      "source": "songkick",
+      "artists": [
+        "La Banda el Recodo"
+      ],
+      "artist_display": "La Banda el Recodo",
+      "url": "https://www.songkick.com/concerts/43566291-la-banda-el-recodo-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-08-14",
+      "source": "songkick",
+      "artists": [
+        "Gothminister"
+      ],
+      "artist_display": "Gothminister",
+      "url": "https://www.songkick.com/concerts/43566133-gothminister-at-fuck-off-room",
+      "venue": "FÜCK OFF ROOM",
+      "venue_url": "https://www.songkick.com/venues/4540201-fuck-off-room",
+      "location": "FÜCK OFF ROOM,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-08-28",
+      "source": "songkick",
+      "artists": [
+        "Sharif"
+      ],
+      "artist_display": "Sharif",
+      "url": "https://www.songkick.com/concerts/43557108-sharif-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-08-30",
+      "source": "songkick",
+      "artists": [
+        "Scorpions"
+      ],
+      "artist_display": "Scorpions",
+      "url": "https://www.songkick.com/concerts/43219124-scorpions-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-07",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43512878-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-07",
+      "source": "songkick",
+      "artists": [
+        "Cazzu"
+      ],
+      "artist_display": "Cazzu",
+      "url": "https://www.songkick.com/concerts/43555019-cazzu-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-08",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43512882-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-08",
+      "source": "songkick",
+      "artists": [
+        "Cazzu"
+      ],
+      "artist_display": "Cazzu",
+      "url": "https://www.songkick.com/concerts/43555021-cazzu-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-10",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43512886-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-11",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43520746-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-11",
+      "source": "songkick",
+      "artists": [
+        "GACKT"
+      ],
+      "artist_display": "GACKT",
+      "url": "https://www.songkick.com/concerts/43545280-gackt-at-la-maraka",
+      "venue": "La Maraka",
+      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
+      "location": "La Maraka,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-11",
+      "source": "songkick",
+      "artists": [
+        "Ordo Rosarius Equilibrio"
+      ],
+      "artist_display": "Ordo Rosarius Equilibrio",
+      "url": "https://www.songkick.com/concerts/43538076-ordo-rosarius-equilibrio-at-foro-bizarro",
+      "venue": "Foro Bizarro",
+      "venue_url": "https://www.songkick.com/venues/3229244-foro-bizarro",
+      "location": "Foro Bizarro,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-12",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43520757-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-14",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43520755-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-14",
+      "source": "songkick",
+      "artists": [
+        "Sienna Spiro"
+      ],
+      "artist_display": "Sienna Spiro",
+      "url": "https://www.songkick.com/concerts/43474815-sienna-spiro-at-pepsi-center-wtc",
+      "venue": "Pepsi Center WTC",
+      "venue_url": "https://www.songkick.com/venues/1774303-pepsi-center-wtc",
+      "location": "Pepsi Center WTC,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-17",
+      "source": "songkick",
+      "artists": [
+        "Alex Ubago"
+      ],
+      "artist_display": "Alex Ubago",
+      "url": "https://www.songkick.com/concerts/43550187-alex-ubago-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-09-18",
+      "source": "songkick",
+      "artists": [
+        "Ozzfest 2027"
+      ],
+      "artist_display": "Ozzfest 2027",
+      "url": "https://www.songkick.com/festivals/1324-ozzfest/id/43502368-ozzfest-2027",
+      "venue": "Estadio GNP Seguros",
+      "venue_url": "https://www.songkick.com/venues/33578-estadio-gnp-seguros",
+      "location": "Estadio GNP Seguros,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-02",
+      "source": "songkick",
+      "artists": [
+        "Daniel Boaventura"
+      ],
+      "artist_display": "Daniel Boaventura",
+      "url": "https://www.songkick.com/concerts/43525585-daniel-boaventura-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-07",
+      "source": "songkick",
+      "artists": [
+        "Raul Ornelas"
+      ],
+      "artist_display": "Raul Ornelas",
+      "url": "https://www.songkick.com/concerts/43378859-raul-ornelas-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-12",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43527543-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-13",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43527540-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-15",
+      "source": "songkick",
+      "artists": [
+        "Rels B"
+      ],
+      "artist_display": "Rels B",
+      "url": "https://www.songkick.com/concerts/43552827-rels-b-at-palacio-de-los-deportes",
+      "venue": "Palacio de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/31907-palacio-de-los-deportes",
+      "location": "Palacio de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-15",
+      "source": "songkick",
+      "artists": [
+        "M2M"
+      ],
+      "artist_display": "M2M",
+      "url": "https://www.songkick.com/concerts/43469657-m2m-at-la-maraka",
+      "venue": "La Maraka",
+      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
+      "location": "La Maraka,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-15",
+      "source": "songkick",
+      "artists": [
+        "Areskuuja"
+      ],
+      "artist_display": "Areskuuja",
+      "url": "https://www.songkick.com/concerts/43437271-areskuuja-at-teatro-de-la-ciudad-de-mexico",
+      "venue": "Teatro De La Ciudad De México",
+      "venue_url": "https://www.songkick.com/venues/770141-teatro-de-la-ciudad-de-mexico",
+      "location": "Teatro De La Ciudad De México,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-16",
+      "source": "songkick",
+      "artists": [
+        "M2M"
+      ],
+      "artist_display": "M2M",
+      "url": "https://www.songkick.com/concerts/43469658-m2m-at-la-maraka",
+      "venue": "La Maraka",
+      "venue_url": "https://www.songkick.com/venues/1076291-la-maraka",
+      "location": "La Maraka,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-22",
+      "source": "songkick",
+      "artists": [
+        "This is Michael"
+      ],
+      "artist_display": "This is Michael",
+      "url": "https://www.songkick.com/concerts/43457819-this-is-michael-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-10-23",
+      "source": "songkick",
+      "artists": [
+        "Eros Ramazzotti"
+      ],
+      "artist_display": "Eros Ramazzotti",
+      "url": "https://www.songkick.com/concerts/42579505-eros-ramazzotti-at-arena-cdmx",
+      "venue": "Arena CDMX",
+      "venue_url": "https://www.songkick.com/venues/1649258-arena-cdmx",
+      "location": "Arena CDMX,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-11-12",
+      "source": "songkick",
+      "artists": [
+        "Don Omar"
+      ],
+      "artist_display": "Don Omar",
+      "url": "https://www.songkick.com/concerts/43527527-don-omar-at-estadio-ciudad-de-los-deportes",
+      "venue": "Estadio Ciudad de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
+      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-11-14",
+      "source": "songkick",
+      "artists": [
+        "Don Omar"
+      ],
+      "artist_display": "Don Omar",
+      "url": "https://www.songkick.com/concerts/43527528-don-omar-at-estadio-ciudad-de-los-deportes",
+      "venue": "Estadio Ciudad de los Deportes",
+      "venue_url": "https://www.songkick.com/venues/4464658-estadio-ciudad-de-los-deportes",
+      "location": "Estadio Ciudad de los Deportes,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-12-09",
+      "source": "songkick",
+      "artists": [
+        "Jesse & Joy"
+      ],
+      "artist_display": "Jesse & Joy",
+      "url": "https://www.songkick.com/concerts/43504164-jesse-and-joy-at-auditorio-nacional",
+      "venue": "Auditorio Nacional",
+      "venue_url": "https://www.songkick.com/venues/34183-auditorio-nacional",
+      "location": "Auditorio Nacional,Mexico City, Mexico"
+    },
+    {
+      "date": "2027-12-31",
+      "source": "songkick",
+      "artists": [
+        "MAGNUSON"
+      ],
+      "artist_display": "MAGNUSON",
+      "url": "https://www.songkick.com/concerts/43458378-magnuson-at-teatro-blanquita",
+      "venue": "Teatro Blanquita",
+      "venue_url": "https://www.songkick.com/venues/1025021-teatro-blanquita",
+      "location": "Teatro Blanquita,Mexico City, Mexico"
     }
   ]
 }

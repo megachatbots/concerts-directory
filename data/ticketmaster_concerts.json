@@ -1,164 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-15T00:37:32.105673Z",
-  "total_concerts": 325,
+  "scraped_at": "2026-12-18T12:00:20.675112Z",
+  "total_concerts": 320,
   "concerts": [
-    {
-      "date": "2026-12-14",
-      "source": "ticketmaster",
-      "artists": [
-        "Los Van Van"
-      ],
-      "artist_display": "Los Van Van",
-      "url": "https://www.ticketmaster.com.mx/los-van-van-el-tren-de-mexico-14-12-2026/event/3D006550C926B651",
-      "ticket_url": "https://www.ticketmaster.com.mx/los-van-van-el-tren-de-mexico-14-12-2026/event/3D006550C926B651",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "source": "ticketmaster",
-      "artists": [
-        "Coro Gay Ciudad de México"
-      ],
-      "artist_display": "Coro Gay Ciudad de México",
-      "url": "https://www.ticketmaster.com.mx/la-misteriosa-flama-de-la-reina-mexico-15-12-2026/event/3D006529EF348130",
-      "ticket_url": "https://www.ticketmaster.com.mx/la-misteriosa-flama-de-la-reina-mexico-15-12-2026/event/3D006529EF348130",
-      "venue": "Teatro de la Ciudad Esperanza Iris",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "source": "ticketmaster",
-      "artists": [
-        "Edgar Oceransky"
-      ],
-      "artist_display": "Edgar Oceransky",
-      "url": "https://www.ticketmaster.com.mx/edgar-oceransky-origenes-2-mexico-15-12-2026/event/3D0064FFBEA8623A",
-      "ticket_url": "https://www.ticketmaster.com.mx/edgar-oceransky-origenes-2-mexico-15-12-2026/event/3D0064FFBEA8623A",
-      "venue": "El Cantoral ",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "World",
-        "Trova"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "source": "ticketmaster",
-      "artists": [
-        "Clubz"
-      ],
-      "artist_display": "Clubz",
-      "url": "https://www.ticketmaster.com.mx/clubz-texturas-en-vivo-ciudad-de-mexico-15-12-2026/event/3D00654ED65F9E82",
-      "ticket_url": "https://www.ticketmaster.com.mx/clubz-texturas-en-vivo-ciudad-de-mexico-15-12-2026/event/3D00654ED65F9E82",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "source": "ticketmaster",
-      "artists": [
-        "Moenia"
-      ],
-      "artist_display": "Moenia",
-      "url": "https://www.ticketmaster.com.mx/moenia-mexico-15-12-2026/event/3D0064F6872A1773",
-      "ticket_url": "https://www.ticketmaster.com.mx/moenia-mexico-15-12-2026/event/3D0064F6872A1773",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "source": "ticketmaster",
-      "artists": [
-        "MANÁ"
-      ],
-      "artist_display": "MANÁ",
-      "url": "https://www.ticketmaster.com.mx/mana-ciudad-de-mexico-16-12-2026/event/140064CADB43C782",
-      "ticket_url": "https://www.ticketmaster.com.mx/mana-ciudad-de-mexico-16-12-2026/event/140064CADB43C782",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "source": "ticketmaster",
-      "artists": [
-        "Paulina Goto"
-      ],
-      "artist_display": "Paulina Goto",
-      "url": "https://www.ticketmaster.com.mx/paulina-goto-en-cdmx-ciudad-de-mexico-16-12-2026/event/3D0065070623936F",
-      "ticket_url": "https://www.ticketmaster.com.mx/paulina-goto-en-cdmx-ciudad-de-mexico-16-12-2026/event/3D0065070623936F",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "source": "ticketmaster",
-      "artists": [
-        "MANÁ"
-      ],
-      "artist_display": "MANÁ",
-      "url": "https://www.ticketmaster.com.mx/mana-ciudad-de-mexico-17-12-2026/event/140064C3B8549F95",
-      "ticket_url": "https://www.ticketmaster.com.mx/mana-ciudad-de-mexico-17-12-2026/event/140064C3B8549F95",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "source": "ticketmaster",
-      "artists": [
-        "Alive, una fiesta en el tiempo"
-      ],
-      "artist_display": "Alive, una fiesta en el tiempo",
-      "url": "https://www.ticketmaster.com.mx/alive-una-fiesta-en-el-tiempo-ciudad-de-mexico-17-12-2026/event/3D006584F89BB769",
-      "ticket_url": "https://www.ticketmaster.com.mx/alive-una-fiesta-en-el-tiempo-ciudad-de-mexico-17-12-2026/event/3D006584F89BB769",
-      "venue": "Foro Stelaris Fiesta Americana Reforma",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "source": "ticketmaster",
-      "artists": [
-        "Maelo Ruiz",
-        "Willie González"
-      ],
-      "artist_display": "Maelo Ruiz, Willie González",
-      "url": "https://www.ticketmaster.com.mx/maelo-ruiz-y-willie-gonzalez-mexico-17-12-2026/event/3D0064D6C95A391A",
-      "ticket_url": "https://www.ticketmaster.com.mx/maelo-ruiz-y-willie-gonzalez-mexico-17-12-2026/event/3D0064D6C95A391A",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-12-18",
       "source": "ticketmaster",
@@ -1782,6 +1627,21 @@
       ]
     },
     {
+      "date": "2027-02-18",
+      "source": "ticketmaster",
+      "artists": [
+        "Tren a Marte - Do You Remember"
+      ],
+      "artist_display": "Tren a Marte - Do You Remember",
+      "url": "https://www.ticketmaster.com.mx/tren-a-marte-do-you-remember-mexico-18-02-2027/event/3D006591E5C2A2B2",
+      "ticket_url": "https://www.ticketmaster.com.mx/tren-a-marte-do-you-remember-mexico-18-02-2027/event/3D006591E5C2A2B2",
+      "venue": "Foro Red Access",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
@@ -2207,9 +2067,10 @@
       "date": "2027-02-25",
       "source": "ticketmaster",
       "artists": [
-        "La Roux"
+        "La Roux",
+        "Kyle Dion"
       ],
-      "artist_display": "La Roux",
+      "artist_display": "La Roux, Kyle Dion",
       "url": "https://www.ticketmaster.com.mx/la-roux-the-old-flames-tour-mexico-25-02-2027/event/1400652FD029A446",
       "ticket_url": "https://www.ticketmaster.com.mx/la-roux-the-old-flames-tour-mexico-25-02-2027/event/1400652FD029A446",
       "venue": "Pabellón del Palacio de los Deportes",
@@ -2324,6 +2185,22 @@
       "ticket_url": "https://www.ticketmaster.com.mx/depedro-mexico-27-02-2027/event/3D0065548599222A",
       "venue": "Foro Puebla",
       "location": "Mexico, Ciudad de México, Mexico",
+      "tags": [
+        "Rock",
+        "Pop"
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "source": "ticketmaster",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist_display": "Tame Impala",
+      "url": "https://www.ticketmaster.com.mx/tame-impala-deadbeat-tour-ciudad-de-mexico-27-02-2027/event/1400656AC19917B0",
+      "ticket_url": "https://www.ticketmaster.com.mx/tame-impala-deadbeat-tour-ciudad-de-mexico-27-02-2027/event/1400656AC19917B0",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Rock",
         "Pop"
@@ -2734,6 +2611,23 @@
       ]
     },
     {
+      "date": "2027-03-12",
+      "source": "ticketmaster",
+      "artists": [
+        "Macy Gray",
+        "Joan Osborne"
+      ],
+      "artist_display": "Macy Gray, Joan Osborne",
+      "url": "https://www.ticketmaster.com.mx/joan-osborne-y-macy-gray-mexico-12-03-2027/event/3D00658F847611CF",
+      "ticket_url": "https://www.ticketmaster.com.mx/joan-osborne-y-macy-gray-mexico-12-03-2027/event/3D00658F847611CF",
+      "venue": "La Maraka",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Rock",
+        "Pop"
+      ]
+    },
+    {
       "date": "2027-03-13",
       "source": "ticketmaster",
       "artists": [
@@ -3044,6 +2938,21 @@
       "tags": [
         "World",
         "Flamenco"
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "source": "ticketmaster",
+      "artists": [
+        "Yuri & Lucero"
+      ],
+      "artist_display": "Yuri & Lucero",
+      "url": "https://www.ticketmaster.com.mx/yuri-lucero-ciudad-de-mexico-19-03-2027/event/3D006584881D2A32",
+      "ticket_url": "https://www.ticketmaster.com.mx/yuri-lucero-ciudad-de-mexico-19-03-2027/event/3D006584881D2A32",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Ballads/Romantic"
       ]
     },
     {
@@ -4136,21 +4045,6 @@
       ]
     },
     {
-      "date": "2027-05-15",
-      "source": "ticketmaster",
-      "artists": [
-        "Nicho Hinojosa"
-      ],
-      "artist_display": "Nicho Hinojosa",
-      "url": "https://www.ticketmaster.com.mx/nicho-hinojosa-y-platanito-mexico-15-05-2027/event/3D0065898EBC35C5",
-      "ticket_url": "https://www.ticketmaster.com.mx/nicho-hinojosa-y-platanito-mexico-15-05-2027/event/3D0065898EBC35C5",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
       "date": "2027-05-16",
       "source": "ticketmaster",
       "artists": [
@@ -4177,6 +4071,22 @@
       "ticket_url": "https://www.ticketmaster.com.mx/hija-de-la-luna-homenaje-a-mexico-20-05-2027/event/140064D8852F249E",
       "venue": "Teatro Metropolitan",
       "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-05-21",
+      "source": "ticketmaster",
+      "artists": [
+        "Ricky Montgomery"
+      ],
+      "artist_display": "Ricky Montgomery",
+      "url": "https://www.ticketmaster.com.mx/ricky-montgomeryupgrade-your-lucky-day-no-ciudad-de-mexico-21-05-2027/event/3D00658BDDB3AAB6",
+      "ticket_url": "https://www.ticketmaster.com.mx/ricky-montgomeryupgrade-your-lucky-day-no-ciudad-de-mexico-21-05-2027/event/3D00658BDDB3AAB6",
+      "venue": "El Lunario del Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Pop",
         "Electro Pop"
@@ -4590,6 +4500,21 @@
       "artist_display": "Luis Miguel",
       "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
       "ticket_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-12-06-2027/event/14006567BEC095DA",
+      "venue": "Estadio GNP Seguros",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
+      ]
+    },
+    {
+      "date": "2027-06-14",
+      "source": "ticketmaster",
+      "artists": [
+        "Luis Miguel"
+      ],
+      "artist_display": "Luis Miguel",
+      "url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
+      "ticket_url": "https://www.ticketmaster.com.mx/luis-miguel-ciudad-de-mexico-14-06-2027/event/1400658F863D2FAF",
       "venue": "Estadio GNP Seguros",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
@@ -5120,10 +5045,10 @@
       "date": "2027-12-09",
       "source": "ticketmaster",
       "artists": [
-        "Jesse & Joy",
+        "&Joy",
         "Joy"
       ],
-      "artist_display": "Jesse & Joy, Joy",
+      "artist_display": "&Joy, Joy",
       "url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-the-christmas-ciudad-de-mexico-09-12-2027/event/3D006565F53B0877",
       "ticket_url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-the-christmas-ciudad-de-mexico-09-12-2027/event/3D006565F53B0877",
       "venue": "Auditorio Nacional",
