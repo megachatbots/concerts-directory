@@ -1,87 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-18T12:00:20.675112Z",
-  "total_concerts": 320,
+  "scraped_at": "2026-12-19T11:31:05.286991Z",
+  "total_concerts": 316,
   "concerts": [
-    {
-      "date": "2026-12-18",
-      "source": "ticketmaster",
-      "artists": [
-        "División Minúscula"
-      ],
-      "artist_display": "División Minúscula",
-      "url": "https://www.ticketmaster.com.mx/division-minuscula-ciudad-de-mexico-18-12-2026/event/1400652BB34DA704",
-      "ticket_url": "https://www.ticketmaster.com.mx/division-minuscula-ciudad-de-mexico-18-12-2026/event/1400652BB34DA704",
-      "venue": "Palacio de los Deportes",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Alternative Rock"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "source": "ticketmaster",
-      "artists": [
-        "Fernando Delgadillo"
-      ],
-      "artist_display": "Fernando Delgadillo",
-      "url": "https://www.ticketmaster.com.mx/fernando-delgadillo-el-caminante-ciudad-de-mexico-18-12-2026/event/3D006467A58829ED",
-      "ticket_url": "https://www.ticketmaster.com.mx/fernando-delgadillo-el-caminante-ciudad-de-mexico-18-12-2026/event/3D006467A58829ED",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "World",
-        "Trova"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "source": "ticketmaster",
-      "artists": [
-        "San Francisco Disco Band"
-      ],
-      "artist_display": "San Francisco Disco Band",
-      "url": "https://www.ticketmaster.com.mx/san-francisco-disco-band-la-mejor-mexico-18-12-2026/event/3D0064F88FF92A51",
-      "ticket_url": "https://www.ticketmaster.com.mx/san-francisco-disco-band-la-mejor-mexico-18-12-2026/event/3D0064F88FF92A51",
-      "venue": "Foro Red Access",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Dance/Electronic",
-        "Amapiano"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "source": "ticketmaster",
-      "artists": [
-        "Nicho Hinojosa"
-      ],
-      "artist_display": "Nicho Hinojosa",
-      "url": "https://www.ticketmaster.com.mx/nicho-hinojosa-en-concierto-ciudad-de-mexico-18-12-2026/event/3D0065458FA8234F",
-      "ticket_url": "https://www.ticketmaster.com.mx/nicho-hinojosa-en-concierto-ciudad-de-mexico-18-12-2026/event/3D0065458FA8234F",
-      "venue": "Foro Stelaris Fiesta Americana Reforma",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "source": "ticketmaster",
-      "artists": [
-        "Maelo Ruiz"
-      ],
-      "artist_display": "Maelo Ruiz",
-      "url": "https://www.ticketmaster.com.mx/maelo-ruiz-y-willie-gonzalez-mexico-18-12-2026/event/3D0064D6C5653789",
-      "ticket_url": "https://www.ticketmaster.com.mx/maelo-ruiz-y-willie-gonzalez-mexico-18-12-2026/event/3D0064D6C5653789",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-12-19",
       "source": "ticketmaster",
@@ -96,21 +18,6 @@
       "location": "México, Ciudad de México, Mexico",
       "tags": [
         "World"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "ticketmaster",
-      "artists": [
-        "T3R Elemento"
-      ],
-      "artist_display": "T3R Elemento",
-      "url": "https://www.ticketmaster.com.mx/t3r-elemento-mexico-19-12-2026/event/14006551D425E714",
-      "ticket_url": "https://www.ticketmaster.com.mx/t3r-elemento-mexico-19-12-2026/event/14006551D425E714",
-      "venue": "Pepsi Center",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
       ]
     },
     {
@@ -389,6 +296,22 @@
       "tags": [
         "Pop",
         "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "source": "ticketmaster",
+      "artists": [
+        "Omar Courtz"
+      ],
+      "artist_display": "Omar Courtz",
+      "url": "https://www.ticketmaster.com.mx/omar-courtz-ciudad-de-mexico-15-01-2027/event/1400658BC7CFBA06",
+      "ticket_url": "https://www.ticketmaster.com.mx/omar-courtz-ciudad-de-mexico-15-01-2027/event/1400658BC7CFBA06",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Trap"
       ]
     },
     {
@@ -1160,6 +1083,18 @@
         "Pop",
         "Electro Pop"
       ]
+    },
+    {
+      "date": "2027-02-05",
+      "source": "ticketmaster",
+      "artists": [
+        "Ana Sofi W"
+      ],
+      "artist_display": "Ana Sofi W",
+      "url": "https://www.ticketmaster.com.mx/mg-con-ana-sofi-w-no-ciudad-de-mexico-05-02-2027/event/3D0065928BDD394D",
+      "ticket_url": "https://www.ticketmaster.com.mx/mg-con-ana-sofi-w-no-ciudad-de-mexico-05-02-2027/event/3D0065928BDD394D",
+      "venue": "El Lunario del Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico"
     },
     {
       "date": "2027-02-05",
@@ -2988,22 +2923,6 @@
       ]
     },
     {
-      "date": "2027-03-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Kid Francescoli"
-      ],
-      "artist_display": "Kid Francescoli",
-      "url": "https://www.ticketmaster.com.mx/kid-francescoli-a-kind-wave-tour-mexico-21-03-2027/event/3D006497BA5F837D",
-      "ticket_url": "https://www.ticketmaster.com.mx/kid-francescoli-a-kind-wave-tour-mexico-21-03-2027/event/3D006497BA5F837D",
-      "venue": "Foro Puebla",
-      "location": "Mexico, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
       "date": "2027-03-22",
       "source": "ticketmaster",
       "artists": [
@@ -3443,6 +3362,21 @@
       "tags": [
         "Dance/Electronic",
         "Amapiano"
+      ]
+    },
+    {
+      "date": "2027-04-16",
+      "source": "ticketmaster",
+      "artists": [
+        "T3R Elemento"
+      ],
+      "artist_display": "T3R Elemento",
+      "url": "https://www.ticketmaster.com.mx/t3r-elemento-mexico-16-04-2027/event/14006551D425E714",
+      "ticket_url": "https://www.ticketmaster.com.mx/t3r-elemento-mexico-16-04-2027/event/14006551D425E714",
+      "venue": "Pepsi Center",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
       ]
     },
     {
