@@ -1,136 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-19T11:31:05.286991Z",
-  "total_concerts": 316,
+  "scraped_at": "2026-12-23T13:08:53.445953Z",
+  "total_concerts": 309,
   "concerts": [
-    {
-      "date": "2026-12-19",
-      "source": "ticketmaster",
-      "artists": [
-        "Frente Cumbiero",
-        "Sonido Gallo Negro"
-      ],
-      "artist_display": "Frente Cumbiero, Sonido Gallo Negro",
-      "url": "https://www.ticketmaster.com.mx/sonido-gallo-negro-y-frente-cumbiero-mexico-19-12-2026/event/1400653CE0C399A0",
-      "ticket_url": "https://www.ticketmaster.com.mx/sonido-gallo-negro-y-frente-cumbiero-mexico-19-12-2026/event/1400653CE0C399A0",
-      "venue": "Auditorio BB",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "World"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "ticketmaster",
-      "artists": [
-        "The King Experience — Elvis Presley"
-      ],
-      "artist_display": "The King Experience — Elvis Presley",
-      "url": "https://www.ticketmaster.com.mx/the-king-experience-elvis-presley-by-mexico-19-12-2026/event/3D006564C2549C80",
-      "ticket_url": "https://www.ticketmaster.com.mx/the-king-experience-elvis-presley-by-mexico-19-12-2026/event/3D006564C2549C80",
-      "venue": "Foro Red Access",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "ticketmaster",
-      "artists": [
-        "Fernando Delgadillo y Alejandro Filio"
-      ],
-      "artist_display": "Fernando Delgadillo y Alejandro Filio",
-      "url": "https://www.ticketmaster.com.mx/fernando-delgadillo-y-alejandro-filio-mexico-19-12-2026/event/3D0063618C1B3C80",
-      "ticket_url": "https://www.ticketmaster.com.mx/fernando-delgadillo-y-alejandro-filio-mexico-19-12-2026/event/3D0063618C1B3C80",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "World",
-        "Trova"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "source": "ticketmaster",
-      "artists": [
-        "Deja Vu Retro Experience"
-      ],
-      "artist_display": "Deja Vu Retro Experience",
-      "url": "https://www.ticketmaster.com.mx/deja-vu-retro-show-ciudad-de-mexico-19-12-2026/event/3D00656CBFAD83CC",
-      "ticket_url": "https://www.ticketmaster.com.mx/deja-vu-retro-show-ciudad-de-mexico-19-12-2026/event/3D00656CBFAD83CC",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Navidad con The Beatles"
-      ],
-      "artist_display": "Navidad con The Beatles",
-      "url": "https://www.ticketmaster.com.mx/navidad-con-the-beatles-con-el-mexico-20-12-2026/event/1400643BA31B10C9",
-      "ticket_url": "https://www.ticketmaster.com.mx/navidad-con-the-beatles-con-el-mexico-20-12-2026/event/1400643BA31B10C9",
-      "venue": "Teatro Tepeyac",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Oldies & Classics"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Academia de Música del Palacio de Minería",
-        "Sinfónica de Minería"
-      ],
-      "artist_display": "Academia de Música del Palacio de Minería, Sinfónica de Minería",
-      "url": "https://www.ticketmaster.com.mx/navidad-sinfonica-mexico-20-12-2026/event/14006550D04FEA75",
-      "ticket_url": "https://www.ticketmaster.com.mx/navidad-sinfonica-mexico-20-12-2026/event/14006550D04FEA75",
-      "venue": "Pepsi Center",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Family",
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Navidad con The Beatles"
-      ],
-      "artist_display": "Navidad con The Beatles",
-      "url": "https://www.ticketmaster.com.mx/navidad-con-the-beatles-con-el-mexico-20-12-2026/event/1400643BA4D33A4B",
-      "ticket_url": "https://www.ticketmaster.com.mx/navidad-con-the-beatles-con-el-mexico-20-12-2026/event/1400643BA4D33A4B",
-      "venue": "Teatro Tepeyac",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Rock",
-        "Oldies & Classics"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "source": "ticketmaster",
-      "artists": [
-        "Javiera Mena"
-      ],
-      "artist_display": "Javiera Mena",
-      "url": "https://www.ticketmaster.com.mx/javiera-mena-20-anos-esquemas-juveniles-ciudad-de-mexico-20-12-2026/event/3D0064F0ABE643C8",
-      "ticket_url": "https://www.ticketmaster.com.mx/javiera-mena-20-anos-esquemas-juveniles-ciudad-de-mexico-20-12-2026/event/3D0064F0ABE643C8",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-12-23",
       "source": "ticketmaster",
@@ -343,6 +216,22 @@
       "tags": [
         "Pop",
         "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "source": "ticketmaster",
+      "artists": [
+        "Omar Courtz"
+      ],
+      "artist_display": "Omar Courtz",
+      "url": "https://www.ticketmaster.com.mx/omar-courtz-ciudad-de-mexico-16-01-2027/event/14006590F15FB52D",
+      "ticket_url": "https://www.ticketmaster.com.mx/omar-courtz-ciudad-de-mexico-16-01-2027/event/14006590F15FB52D",
+      "venue": "Palacio de los Deportes",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Hip-Hop/Rap",
+        "Trap"
       ]
     },
     {
@@ -1502,16 +1391,17 @@
       "date": "2027-02-14",
       "source": "ticketmaster",
       "artists": [
-        "Jesse y Joy",
-        "Joy"
+        "Joy",
+        "&Joy"
       ],
-      "artist_display": "Jesse y Joy, Joy",
+      "artist_display": "Joy, &Joy",
       "url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-el-amor-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "ticket_url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-el-amor-ciudad-de-mexico-14-02-2027/event/3D006550C8B7B593",
       "venue": "Auditorio Nacional",
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
-        "Latin"
+        "Pop",
+        "Electro Pop"
       ]
     },
     {
