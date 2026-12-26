@@ -1,24 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-23T13:08:53.445953Z",
-  "total_concerts": 309,
+  "scraped_at": "2026-12-26T12:28:52.599859Z",
+  "total_concerts": 319,
   "concerts": [
-    {
-      "date": "2026-12-23",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-23-12-2026/event/3D00657A88282381",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-23-12-2026/event/3D00657A88282381",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
     {
       "date": "2026-12-26",
       "source": "ticketmaster",
@@ -248,6 +233,21 @@
       "tags": [
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "source": "ticketmaster",
+      "artists": [
+        "NEO 5 La Matrix del Retro"
+      ],
+      "artist_display": "NEO 5 La Matrix del Retro",
+      "url": "https://www.ticketmaster.com.mx/neo-5-la-matrix-del-retro-mexico-16-01-2027/event/3D006592A3695ED6",
+      "ticket_url": "https://www.ticketmaster.com.mx/neo-5-la-matrix-del-retro-mexico-16-01-2027/event/3D006592A3695ED6",
+      "venue": "Foro Red Access",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -1313,6 +1313,21 @@
       "date": "2027-02-13",
       "source": "ticketmaster",
       "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-13-02-2027/event/3D006590C2E46E4E",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-13-02-2027/event/3D006590C2E46E4E",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "source": "ticketmaster",
+      "artists": [
         "Hilary Duff"
       ],
       "artist_display": "Hilary Duff",
@@ -1385,6 +1400,21 @@
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Ballads/Romantic"
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "source": "ticketmaster",
+      "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-14-02-2027/event/3D006590C39F6F03",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-14-02-2027/event/3D006590C39F6F03",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -1549,6 +1579,23 @@
       "date": "2027-02-19",
       "source": "ticketmaster",
       "artists": [
+        "Joy",
+        "&Joy"
+      ],
+      "artist_display": "Joy, &Joy",
+      "url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-el-amor-ciudad-de-mexico-19-02-2027/event/3D006592B7768093",
+      "ticket_url": "https://www.ticketmaster.com.mx/joy-ex-jesse-joy-el-amor-ciudad-de-mexico-19-02-2027/event/3D006592B7768093",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Pop",
+        "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "source": "ticketmaster",
+      "artists": [
         "Bohemia 94"
       ],
       "artist_display": "Bohemia 94",
@@ -1654,6 +1701,21 @@
       "tags": [
         "Dance/Electronic",
         "Amapiano"
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "source": "ticketmaster",
+      "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-20-02-2027/event/3D006590C3A06F05",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-20-02-2027/event/3D006590C3A06F05",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -1794,6 +1856,21 @@
       "tags": [
         "Dance/Electronic",
         "Amapiano"
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "source": "ticketmaster",
+      "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-21-02-2027/event/3D006590C3A16F09",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-21-02-2027/event/3D006590C3A16F09",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -2003,6 +2080,21 @@
       "date": "2027-02-27",
       "source": "ticketmaster",
       "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-27-02-2027/event/3D006590C3A16F0B",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-27-02-2027/event/3D006590C3A16F0B",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "date": "2027-02-27",
+      "source": "ticketmaster",
+      "artists": [
         "Depedro"
       ],
       "artist_display": "Depedro",
@@ -2092,6 +2184,21 @@
       "tags": [
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "date": "2027-02-28",
+      "source": "ticketmaster",
+      "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-28-02-2027/event/3D006590C3A26F0D",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-28-02-2027/event/3D006590C3A26F0D",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -2283,6 +2390,21 @@
       "date": "2027-03-06",
       "source": "ticketmaster",
       "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-06-03-2027/event/3D006590C3A26F11",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-06-03-2027/event/3D006590C3A26F11",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "source": "ticketmaster",
+      "artists": [
         "El Trono De Mexico"
       ],
       "artist_display": "El Trono De Mexico",
@@ -2370,6 +2492,21 @@
       "location": "México, Ciudad de México, Mexico",
       "tags": [
         "Ballads/Romantic"
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "source": "ticketmaster",
+      "artists": [
+        "Agosto"
+      ],
+      "artist_display": "Agosto",
+      "url": "https://www.ticketmaster.com.mx/agosto-mexico-07-03-2027/event/3D006590C3A36F14",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-07-03-2027/event/3D006590C3A36F14",
+      "venue": "Teatro Xola Julio Prieto",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -4863,6 +5000,22 @@
       "tags": [
         "Pop",
         "Electro Pop"
+      ]
+    },
+    {
+      "date": "2027-11-10",
+      "source": "ticketmaster",
+      "artists": [
+        "Stewart Copeland"
+      ],
+      "artist_display": "Stewart Copeland",
+      "url": "https://www.ticketmaster.com.mx/police-deranged-for-orchestra-world-tour-ciudad-de-mexico-10-11-2027/event/3D0065858C333260",
+      "ticket_url": "https://www.ticketmaster.com.mx/police-deranged-for-orchestra-world-tour-ciudad-de-mexico-10-11-2027/event/3D0065858C333260",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Rock",
+        "Pop"
       ]
     },
     {
