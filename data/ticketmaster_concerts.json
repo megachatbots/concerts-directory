@@ -1,39 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-26T12:28:52.599859Z",
-  "total_concerts": 319,
+  "scraped_at": "2026-12-28T15:39:25.044365Z",
+  "total_concerts": 317,
   "concerts": [
-    {
-      "date": "2026-12-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Panteon Rococo"
-      ],
-      "artist_display": "Panteon Rococo",
-      "url": "https://www.ticketmaster.com.mx/panteon-rococo-ciudad-de-mexico-26-12-2026/event/140064E39C485ADC",
-      "ticket_url": "https://www.ticketmaster.com.mx/panteon-rococo-ciudad-de-mexico-26-12-2026/event/140064E39C485ADC",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "source": "ticketmaster",
-      "artists": [
-        "Panteon Rococo"
-      ],
-      "artist_display": "Panteon Rococo",
-      "url": "https://www.ticketmaster.com.mx/panteon-rococo-zona-de-discapacidad-auditiva-ciudad-de-mexico-26-12-2026/event/140064E1B4BB557C",
-      "ticket_url": "https://www.ticketmaster.com.mx/panteon-rococo-zona-de-discapacidad-auditiva-ciudad-de-mexico-26-12-2026/event/140064E1B4BB557C",
-      "venue": "Estadio GNP Seguros",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2026-12-28",
       "source": "ticketmaster",
@@ -1313,11 +1283,11 @@
       "date": "2027-02-13",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-13-02-2027/event/3D006590C2E46E4E",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-13-02-2027/event/3D006590C2E46E4E",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-13-02-2027/event/3D006590C2E46E4E",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-13-02-2027/event/3D006590C2E46E4E",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -1406,11 +1376,11 @@
       "date": "2027-02-14",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-14-02-2027/event/3D006590C39F6F03",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-14-02-2027/event/3D006590C39F6F03",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-14-02-2027/event/3D006590C39F6F03",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-14-02-2027/event/3D006590C39F6F03",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -1707,11 +1677,11 @@
       "date": "2027-02-20",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-20-02-2027/event/3D006590C3A06F05",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-20-02-2027/event/3D006590C3A06F05",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-20-02-2027/event/3D006590C3A06F05",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-20-02-2027/event/3D006590C3A06F05",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -1862,11 +1832,11 @@
       "date": "2027-02-21",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-21-02-2027/event/3D006590C3A16F09",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-21-02-2027/event/3D006590C3A16F09",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-21-02-2027/event/3D006590C3A16F09",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-21-02-2027/event/3D006590C3A16F09",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -2080,11 +2050,11 @@
       "date": "2027-02-27",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-27-02-2027/event/3D006590C3A16F0B",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-27-02-2027/event/3D006590C3A16F0B",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-27-02-2027/event/3D006590C3A16F0B",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-27-02-2027/event/3D006590C3A16F0B",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -2190,11 +2160,11 @@
       "date": "2027-02-28",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-28-02-2027/event/3D006590C3A26F0D",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-28-02-2027/event/3D006590C3A26F0D",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-28-02-2027/event/3D006590C3A26F0D",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-28-02-2027/event/3D006590C3A26F0D",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -2390,11 +2360,11 @@
       "date": "2027-03-06",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-06-03-2027/event/3D006590C3A26F11",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-06-03-2027/event/3D006590C3A26F11",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-06-03-2027/event/3D006590C3A26F11",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-06-03-2027/event/3D006590C3A26F11",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
@@ -2498,11 +2468,11 @@
       "date": "2027-03-07",
       "source": "ticketmaster",
       "artists": [
-        "Agosto"
+        "AGOSTO. Condado de Osage De Tracy Letts"
       ],
-      "artist_display": "Agosto",
-      "url": "https://www.ticketmaster.com.mx/agosto-mexico-07-03-2027/event/3D006590C3A36F14",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-mexico-07-03-2027/event/3D006590C3A36F14",
+      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
+      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-07-03-2027/event/3D006590C3A36F14",
+      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-07-03-2027/event/3D006590C3A36F14",
       "venue": "Teatro Xola Julio Prieto",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
