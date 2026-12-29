@@ -1,24 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-28T15:39:25.044365Z",
-  "total_concerts": 317,
+  "scraped_at": "2026-12-29T14:35:45.404301Z",
+  "total_concerts": 318,
   "concerts": [
-    {
-      "date": "2026-12-28",
-      "source": "ticketmaster",
-      "artists": [
-        "El Gran Showman (The Greatest Showman) Movie Concert"
-      ],
-      "artist_display": "El Gran Showman (The Greatest Showman) Movie Concert",
-      "url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-12-2026/event/3D006584934E3C1B",
-      "ticket_url": "https://www.ticketmaster.com.mx/el-gran-showman-the-greatest-showman-mexico-28-12-2026/event/3D006584934E3C1B",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
     {
       "date": "2026-12-30",
       "source": "ticketmaster",
@@ -1200,6 +1185,21 @@
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Latin"
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "source": "ticketmaster",
+      "artists": [
+        "Joseph Amado"
+      ],
+      "artist_display": "Joseph Amado",
+      "url": "https://www.ticketmaster.com.mx/joseph-amado-mexico-11-02-2027/event/3D006598C0672C87",
+      "ticket_url": "https://www.ticketmaster.com.mx/joseph-amado-mexico-11-02-2027/event/3D006598C0672C87",
+      "venue": "Mambo Cafe Insurgentes",
+      "location": "México, Ciudad de México, Mexico",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -4221,6 +4221,21 @@
       "tags": [
         "Rock",
         "Alternative Rock"
+      ]
+    },
+    {
+      "date": "2027-05-28",
+      "source": "ticketmaster",
+      "artists": [
+        "Caifanes"
+      ],
+      "artist_display": "Caifanes",
+      "url": "https://www.ticketmaster.com.mx/caifanes-ciudad-de-mexico-28-05-2027/event/3D006583055FD8EC",
+      "ticket_url": "https://www.ticketmaster.com.mx/caifanes-ciudad-de-mexico-28-05-2027/event/3D006583055FD8EC",
+      "venue": "Auditorio Nacional",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Latin"
       ]
     },
     {
