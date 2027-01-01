@@ -1,39 +1,9 @@
 {
   "source": "ticketmaster",
   "metro_area": "Mexico City",
-  "scraped_at": "2026-12-29T14:35:45.404301Z",
-  "total_concerts": 318,
+  "scraped_at": "2027-01-01T14:32:23.924433Z",
+  "total_concerts": 308,
   "concerts": [
-    {
-      "date": "2026-12-30",
-      "source": "ticketmaster",
-      "artists": [
-        "Harry Potter Concierto Tributo Audiovisual"
-      ],
-      "artist_display": "Harry Potter Concierto Tributo Audiovisual",
-      "url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-30-12-2026/event/3D00658388BB2D19",
-      "ticket_url": "https://www.ticketmaster.com.mx/harry-potter-concierto-tributo-audiovisual-mexico-30-12-2026/event/3D00658388BB2D19",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "source": "ticketmaster",
-      "artists": [
-        "Esto Sí es Despecho: Myriam - Natalia Sosa- Aranza - Sheyla"
-      ],
-      "artist_display": "Esto Sí es Despecho: Myriam - Natalia Sosa- Aranza - Sheyla",
-      "url": "https://www.ticketmaster.com.mx/esto-si-es-despecho-show-cena-mexico-31-12-2026/event/3D0065139509247A",
-      "ticket_url": "https://www.ticketmaster.com.mx/esto-si-es-despecho-show-cena-mexico-31-12-2026/event/3D0065139509247A",
-      "venue": "La Maraka",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Latin"
-      ]
-    },
     {
       "date": "2027-01-10",
       "source": "ticketmaster",
@@ -330,6 +300,22 @@
       ]
     },
     {
+      "date": "2027-01-21",
+      "source": "ticketmaster",
+      "artists": [
+        "Fangoria"
+      ],
+      "artist_display": "Fangoria",
+      "url": "https://www.ticketmaster.com.mx/fangoria-after-party-ciudad-de-mexico-21-01-2027/event/3D00659CC947252C",
+      "ticket_url": "https://www.ticketmaster.com.mx/fangoria-after-party-ciudad-de-mexico-21-01-2027/event/3D00659CC947252C",
+      "venue": "KILENS",
+      "location": "Ciudad de México, Ciudad de México, Mexico",
+      "tags": [
+        "Rock",
+        "Pop"
+      ]
+    },
+    {
       "date": "2027-01-22",
       "source": "ticketmaster",
       "artists": [
@@ -472,9 +458,9 @@
       "date": "2027-01-24",
       "source": "ticketmaster",
       "artists": [
-        "Strangehuman"
+        " STRANGEHUMAN"
       ],
-      "artist_display": "Strangehuman",
+      "artist_display": " STRANGEHUMAN",
       "url": "https://www.ticketmaster.com.mx/strangehuman-mexico-24-01-2027/event/1400655DE4F6E788",
       "ticket_url": "https://www.ticketmaster.com.mx/strangehuman-mexico-24-01-2027/event/1400655DE4F6E788",
       "venue": "Teatro Metropolitan",
@@ -1199,7 +1185,7 @@
       "venue": "Mambo Cafe Insurgentes",
       "location": "México, Ciudad de México, Mexico",
       "tags": [
-        "Other"
+        "Ballads/Romantic"
       ]
     },
     {
@@ -1283,21 +1269,6 @@
       "date": "2027-02-13",
       "source": "ticketmaster",
       "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-13-02-2027/event/3D006590C2E46E4E",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-13-02-2027/event/3D006590C2E46E4E",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2027-02-13",
-      "source": "ticketmaster",
-      "artists": [
         "Hilary Duff"
       ],
       "artist_display": "Hilary Duff",
@@ -1370,21 +1341,6 @@
       "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2027-02-14",
-      "source": "ticketmaster",
-      "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-14-02-2027/event/3D006590C39F6F03",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-14-02-2027/event/3D006590C39F6F03",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -1677,21 +1633,6 @@
       "date": "2027-02-20",
       "source": "ticketmaster",
       "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-20-02-2027/event/3D006590C3A06F05",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-20-02-2027/event/3D006590C3A06F05",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2027-02-20",
-      "source": "ticketmaster",
-      "artists": [
         "Festival Urbano",
         "C-Kan"
       ],
@@ -1826,21 +1767,6 @@
       "tags": [
         "Dance/Electronic",
         "Amapiano"
-      ]
-    },
-    {
-      "date": "2027-02-21",
-      "source": "ticketmaster",
-      "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-21-02-2027/event/3D006590C3A16F09",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-21-02-2027/event/3D006590C3A16F09",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -2050,21 +1976,6 @@
       "date": "2027-02-27",
       "source": "ticketmaster",
       "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-27-02-2027/event/3D006590C3A16F0B",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-27-02-2027/event/3D006590C3A16F0B",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2027-02-27",
-      "source": "ticketmaster",
-      "artists": [
         "Depedro"
       ],
       "artist_display": "Depedro",
@@ -2154,21 +2065,6 @@
       "tags": [
         "Rock",
         "Pop"
-      ]
-    },
-    {
-      "date": "2027-02-28",
-      "source": "ticketmaster",
-      "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-28-02-2027/event/3D006590C3A26F0D",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-28-02-2027/event/3D006590C3A26F0D",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -2360,21 +2256,6 @@
       "date": "2027-03-06",
       "source": "ticketmaster",
       "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-06-03-2027/event/3D006590C3A26F11",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-06-03-2027/event/3D006590C3A26F11",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "date": "2027-03-06",
-      "source": "ticketmaster",
-      "artists": [
         "El Trono De Mexico"
       ],
       "artist_display": "El Trono De Mexico",
@@ -2462,21 +2343,6 @@
       "location": "México, Ciudad de México, Mexico",
       "tags": [
         "Ballads/Romantic"
-      ]
-    },
-    {
-      "date": "2027-03-07",
-      "source": "ticketmaster",
-      "artists": [
-        "AGOSTO. Condado de Osage De Tracy Letts"
-      ],
-      "artist_display": "AGOSTO. Condado de Osage De Tracy Letts",
-      "url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-07-03-2027/event/3D006590C3A36F14",
-      "ticket_url": "https://www.ticketmaster.com.mx/agosto-condado-de-osage-de-tracy-mexico-07-03-2027/event/3D006590C3A36F14",
-      "venue": "Teatro Xola Julio Prieto",
-      "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -4002,22 +3868,6 @@
       "ticket_url": "https://www.ticketmaster.com.mx/hija-de-la-luna-homenaje-a-mexico-20-05-2027/event/140064D8852F249E",
       "venue": "Teatro Metropolitan",
       "location": "México, Ciudad de México, Mexico",
-      "tags": [
-        "Pop",
-        "Electro Pop"
-      ]
-    },
-    {
-      "date": "2027-05-21",
-      "source": "ticketmaster",
-      "artists": [
-        "Ricky Montgomery"
-      ],
-      "artist_display": "Ricky Montgomery",
-      "url": "https://www.ticketmaster.com.mx/ricky-montgomeryupgrade-your-lucky-day-no-ciudad-de-mexico-21-05-2027/event/3D00658BDDB3AAB6",
-      "ticket_url": "https://www.ticketmaster.com.mx/ricky-montgomeryupgrade-your-lucky-day-no-ciudad-de-mexico-21-05-2027/event/3D00658BDDB3AAB6",
-      "venue": "El Lunario del Auditorio Nacional",
-      "location": "Ciudad de México, Ciudad de México, Mexico",
       "tags": [
         "Pop",
         "Electro Pop"
